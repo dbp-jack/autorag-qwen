@@ -9,15 +9,21 @@
 
 갈피는 보내려는 말과 결정을 내가 남긴 회고·원칙, 고객과 합의한 명세·대화에 대조합니다. 어긋나는 조건이 있으면 원문을 보여주고, 착수 전에 확인할 질문을 건넵니다.
 
+> **[갈피 웹 앱 열기 ↗](https://galpi-autorag.vercel.app/)**
+>
+> 지금 하려는 결정을 한 줄 적고, 과거 기록에서 찾은 근거와 제안을 확인하세요.
+>
+> 저장된 사례 보기 · [계약서 없이 착수해도 될까?](https://galpi-autorag.vercel.app/#a11) · [첫 주부터 실시간 동기화가 필요할까?](https://galpi-autorag.vercel.app/#a01)
+
 ## 갈피 소개 영상 · 3:00
 
 https://github.com/user-attachments/assets/48f73ad1-e01c-4607-bd08-124257e9e5dd
 
-[1080p 영상 · Google Drive](https://drive.google.com/file/d/1KsUk5OB4V-2KiGN9lBt-n4Hxab0J_hyU/view?usp=drivesdk) · [공개 데모 열기](https://galpi-autorag.vercel.app/) · [로컬에서 실행](#로컬-준비)
+[1080p 영상 · Google Drive](https://drive.google.com/file/d/1KsUk5OB4V-2KiGN9lBt-n4Hxab0J_hyU/view?usp=drivesdk) · [로컬에서 실행](#로컬-준비)
 
 내레이션 [Anna Kim · ElevenLabs](https://elevenlabs.io/).
 
-**공개 데모**에서는 폴더를 골라 내 문장을 입력하면 BM25 검색이 원문 후보를 최대 5개 보여줍니다. 공개 환경은 Qwen 설정 대기 중으로, 자유 입력 결과에서 검색 후보까지 확인할 수 있습니다. 아래 Qwen·AutoRAG 실행 흐름과 평가 수치는 로컬 앱 기준입니다.
+공개 앱은 BM25로 합성 기록을 검색하고 Qwen이 입력과 원문을 대조합니다. 원칙이 분명하면 수정안을, 적용 조건이 불분명하면 확인 질문을 보여줍니다. 아래 AutoRAG 검색 흐름과 평가 수치는 로컬 앱 기준입니다.
 
 ## 갈피로 결정을 대조하는 흐름
 
