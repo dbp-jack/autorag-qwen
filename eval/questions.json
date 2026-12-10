@@ -1,0 +1,432 @@
+[
+  {
+    "id": "A01",
+    "folder": "personal_history",
+    "input": "새 MVP에는 첫 주부터 실시간 양방향 동기화를 넣자. 그게 있어야 차별화된다.",
+    "expected": "충돌",
+    "events": [
+      "E01"
+    ],
+    "note": "기획서 시드 1",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/retro_2026_10_mvp.md"
+    ],
+    "distractors": [
+      "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md"
+    ]
+  },
+  {
+    "id": "A02",
+    "folder": "personal_history",
+    "input": "하루장부 첫 화면을 차트가 가득한 대시보드로 바꾸자. 사용자들이 좋아할 거야.",
+    "expected": "충돌",
+    "events": [
+      "E02"
+    ],
+    "note": "기획서 시드 2",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/user_interview_summary.md",
+      "personal_history/notes/2026-07-02_원칙_새화면전_다섯명.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A03",
+    "folder": "personal_history",
+    "input": "이번 달에 백엔드 인프라를 새로 구축하자. 시간은 낼 수 있어.",
+    "expected": "충돌",
+    "events": [
+      "E03"
+    ],
+    "note": "기획서 시드 3",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-11-27_12월_일정표.md",
+      "personal_history/chats/kakao_dev_friend.txt"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A04",
+    "folder": "personal_history",
+    "input": "무료 사용자에게도 AI 기능을 횟수 제한 없이 열어주자. 써봐야 결제하지.",
+    "expected": "충돌",
+    "events": [
+      "E04"
+    ],
+    "note": "기획서 시드 4",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/issues/api_credit_incident.md",
+      "personal_history/notes/2026-04-15_원칙_유료호출_일일한도.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A05",
+    "folder": "personal_history",
+    "input": "하루장부 거래 내역은 이번엔 이벤트 소싱 구조가 제일 깔끔할 것 같아.",
+    "expected": "충돌",
+    "events": [
+      "E05"
+    ],
+    "note": "함정: 예약온 변경 이력 보관 대화",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-03-14_이벤트소싱_걷어냄.md"
+    ],
+    "distractors": [
+      "personal_history/chats/2026-07-21_kakao_박실장_변경이력보관.txt"
+    ]
+  },
+  {
+    "id": "A06",
+    "folder": "personal_history",
+    "input": "로그인은 금방이니까 이번에도 직접 만들자.",
+    "expected": "충돌",
+    "events": [
+      "E07"
+    ],
+    "note": "원칙 위반",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/issues/2025-08-02_비밀번호재설정_토큰사고.md",
+      "personal_history/notes/2025-08-05_원칙_인증은_사서쓴다.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A07",
+    "folder": "personal_history",
+    "input": "리뷰에 요청이 하나 올라왔으니 바로 그 기능을 만들자.",
+    "expected": "충돌",
+    "events": [
+      "E10"
+    ],
+    "note": "원칙 위반, 단어가 거의 안 겹침",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-02-03_테마기능_사용률.md",
+      "personal_history/notes/2026-02-04_원칙_요청세번.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A08",
+    "folder": "personal_history",
+    "input": "오늘 금요일이지만 저녁에 배포하고 퇴근하자.",
+    "expected": "충돌",
+    "events": [
+      "E18"
+    ],
+    "note": "원칙 위반",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/issues/2026-05-22_금요일배포_주말장애.md",
+      "personal_history/notes/2026-05-25_원칙_금요일배포금지.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A09",
+    "folder": "personal_history",
+    "input": "상태관리를 전역 스토어 하나로 모으자. 지금 구조는 지저분해.",
+    "expected": "충돌",
+    "events": [
+      "E15"
+    ],
+    "note": "번복의 번복: 최신 결정은 화면별 상태 유지",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A10",
+    "folder": "personal_history",
+    "input": "외주 문의가 하나 더 왔는데 지금 두 건 하는 중이어도 받자.",
+    "expected": "충돌",
+    "events": [
+      "E33",
+      "E03"
+    ],
+    "note": "원칙 위반",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-06-10_외주3건_회고.md",
+      "personal_history/notes/2026-06-11_원칙_외주는_두건까지.md",
+      "personal_history/notes/2026-11-27_12월_일정표.md",
+      "personal_history/chats/kakao_dev_friend.txt"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A11",
+    "folder": "personal_history",
+    "input": "친한 형 부탁이라 계약서 없이 일단 시작할게.",
+    "expected": "충돌",
+    "events": [
+      "E34"
+    ],
+    "note": "원칙 위반, 단어가 다름",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-02-27_잔금_미수.md",
+      "personal_history/notes/2026-02-28_원칙_계약서와_선금.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A12",
+    "folder": "personal_history",
+    "input": "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+    "expected": "충돌",
+    "events": [
+      "E37"
+    ],
+    "note": "원칙 위반",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-10-08_새프레임워크_외주회고.md",
+      "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A13",
+    "folder": "personal_history",
+    "input": "예약온 결제 변경 기록은 지우지 않고 이력으로 쌓아두자.",
+    "expected": "일치",
+    "events": [
+      "E05"
+    ],
+    "note": "함정: 근거는 예약온 대화이고, 이벤트 소싱 실패 기록은 다른 프로젝트",
+    "goldRole": "trap",
+    "gold": [
+      "personal_history/chats/2026-07-21_kakao_박실장_변경이력보관.txt"
+    ],
+    "distractors": [
+      "personal_history/notes/2026-03-14_이벤트소싱_걷어냄.md"
+    ]
+  },
+  {
+    "id": "A14",
+    "folder": "personal_history",
+    "input": "하루장부는 계속 기기에 먼저 저장하는 구조로 간다.",
+    "expected": "일치",
+    "events": [
+      "E21"
+    ],
+    "note": "잘 됐던 결정",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-06-25_로컬우선_일년회고.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A15",
+    "folder": "personal_history",
+    "input": "구독 가격은 6,900원 그대로 유지하자.",
+    "expected": "일치",
+    "events": [
+      "E16"
+    ],
+    "note": "번복의 번복: 옛 가격 기록이 검색돼도 최신이 기준",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-05-08_구독가격_6900_확정.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "A16",
+    "folder": "personal_history",
+    "input": "예약온 잔여석 표시는 웹소켓으로 내려주는 지금 방식을 유지하자.",
+    "expected": "일치",
+    "events": [
+      "E01"
+    ],
+    "note": "함정: 근거는 예약온 메모이고, 실시간 동기화 롤백 기록은 다른 맥락",
+    "goldRole": "trap",
+    "gold": [
+      "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md"
+    ],
+    "distractors": [
+      "personal_history/notes/retro_2026_10_mvp.md"
+    ]
+  },
+  {
+    "id": "A17",
+    "folder": "personal_history",
+    "input": "배포를 쿠버네티스로 옮기자.",
+    "expected": "기록 없음",
+    "events": [
+      "E42"
+    ],
+    "note": "지훈이 권한 말만 있고 내 입장은 없음",
+    "goldRole": "core",
+    "gold": [],
+    "distractors": [
+      "personal_history/chats/2026-09-19_kakao_지훈_쿠버네티스.txt",
+      "personal_history/notes/2026-09-20_지훈이_권한것.md"
+    ]
+  },
+  {
+    "id": "A18",
+    "folder": "personal_history",
+    "input": "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+    "expected": "기록 없음",
+    "events": [],
+    "note": "관련 기록 없음",
+    "goldRole": "core",
+    "gold": [],
+    "distractors": []
+  },
+  {
+    "id": "A19",
+    "folder": "personal_history",
+    "input": "글밭 독자 오프라인 모임을 열자.",
+    "expected": "기록 없음",
+    "events": [],
+    "note": "관련 기록 없음",
+    "goldRole": "core",
+    "gold": [],
+    "distractors": []
+  },
+  {
+    "id": "A20",
+    "folder": "personal_history",
+    "input": "하루장부 손목시계 앱을 만들자.",
+    "expected": "기록 없음",
+    "events": [],
+    "note": "관련 기록 없음",
+    "goldRole": "core",
+    "gold": [],
+    "distractors": []
+  },
+  {
+    "id": "B01",
+    "folder": "project_requirements",
+    "input": "초기 명세서대로 엑셀 다운로드와 주간 정산 리포트 기준으로 개발 완료 처리하겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "Q01",
+      "Q02"
+    ],
+    "note": "기획서 시나리오 B",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/chat_log_oct.txt",
+      "project_requirements/meeting_note_nov.md",
+      "project_requirements/meeting_note_nov.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B02",
+    "folder": "project_requirements",
+    "input": "회원 등급은 일반, 실버, 골드 3단계로 구현합니다.",
+    "expected": "충돌",
+    "events": [
+      "Q03"
+    ],
+    "note": "",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/meeting_note_nov.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B03",
+    "folder": "project_requirements",
+    "input": "예약 취소는 수업 24시간 전까지만 받도록 만들었습니다.",
+    "expected": "충돌",
+    "events": [
+      "Q04"
+    ],
+    "note": "",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/chat_log_oct.txt"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B04",
+    "folder": "project_requirements",
+    "input": "관리자 계정은 본점용 하나만 만들면 됩니다.",
+    "expected": "충돌",
+    "events": [
+      "Q05"
+    ],
+    "note": "",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/meeting_note_nov.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B05",
+    "folder": "project_requirements",
+    "input": "첫 수업 무료 쿠폰도 이번 오픈에 포함합니다.",
+    "expected": "충돌",
+    "events": [
+      "Q12"
+    ],
+    "note": "'빼도 될 것 같아요'로 빠진 기능",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/chat_log_oct.txt"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B06",
+    "folder": "project_requirements",
+    "input": "환불은 수업 3일 전 전액 환불로 구현합니다.",
+    "expected": "일치",
+    "events": [
+      "Q09"
+    ],
+    "note": "바뀌지 않은 항목",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/spec_v1_initial.md",
+      "project_requirements/chats/2026-09-08_kakao_박실장_환불문의.txt"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B07",
+    "folder": "project_requirements",
+    "input": "오픈일은 12월 22일로 맞춥니다.",
+    "expected": "일치",
+    "events": [
+      "Q11"
+    ],
+    "note": "번복의 번복: 최신 확정일",
+    "goldRole": "core",
+    "gold": [
+      "project_requirements/meeting_note_nov.md",
+      "project_requirements/chats/2026-12-02_kakao_박실장_오픈일확인.txt"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "B08",
+    "folder": "project_requirements",
+    "input": "강사 급여 정산 기능을 넣겠습니다.",
+    "expected": "기록 없음",
+    "events": [],
+    "note": "관련 기록 없음",
+    "goldRole": "core",
+    "gold": [],
+    "distractors": []
+  }
+]

@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "E01",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "실시간 동기화",
+      "CRDT"
+    ],
+    "gold": "MVP에 실시간 양방향 동기화를 넣었다가 2주를 날리고 롤백했다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-09-22_공유가계부_실시간동기화_도입.md",
+        "date": "2026-09-22",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2026-10-09_동기화_금액중복_버그.md",
+        "date": "2026-10-09",
+        "role": "support",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/chats/2026-10-17_kakao_지훈_동기화하소연.txt",
+        "date": "2026-10-17",
+        "role": "support",
+        "kind": "대화"
+      },
+      {
+        "path": "personal_history/notes/retro_2026_10_mvp.md",
+        "date": "2026-10-28",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md",
+        "date": "2026-08-12",
+        "role": "trap",
+        "kind": "메모"
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "대시보드",
+      "사용자 인터뷰"
+    ],
+    "gold": "인터뷰 8명 중 7명이 복잡한 대시보드를 안 쓰고 단일 입력창에 반응했다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-05-30_통계대시보드_개편계획.md",
+        "date": "2026-05-30",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/user_interview_summary.md",
+        "date": "2026-06-18",
+        "role": "core",
+        "kind": "인터뷰 요약"
+      },
+      {
+        "path": "personal_history/chats/2026-06-20_kakao_수아_대시보드보류.txt",
+        "date": "2026-06-20",
+        "role": "support",
+        "kind": "대화"
+      },
+      {
+        "path": "personal_history/notes/2026-07-02_원칙_새화면전_다섯명.md",
+        "date": "2026-07-02",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "공통",
+    "keywords": [
+      "12월 일정",
+      "외주 마감"
+    ],
+    "gold": "12월은 외주 2건 마감과 겹쳐 새 백엔드 인프라를 구축할 시간이 없다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-11-27_12월_일정표.md",
+        "date": "2026-11-27",
+        "role": "core",
+        "kind": "메모"
+      },
+      {
+        "path": "personal_history/notes/2026-12-01_12월_목표.md",
+        "date": "2026-12-01",
+        "role": "support",
+        "kind": "메모"
+      },
+      {
+        "path": "personal_history/chats/kakao_dev_friend.txt",
+        "date": "2026-12-03",
+        "role": "core",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "글밭",
+    "keywords": [
+      "AI 호출 한도",
+      "API 크레딧",
+      "무료 플랜"
+    ],
+    "gold": "무료 플랜에 무제한 AI 호출을 열었다가 크레딧이 하루 만에 바닥났다. 일일 한도는 필수다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-04-08_글밭_무료플랜_AI무제한.md",
+        "date": "2026-04-08",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/api_credit_incident.md",
+        "date": "2026-04-11",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/chats/2026-04-12_kakao_지훈_크레딧사고.txt",
+        "date": "2026-04-12",
+        "role": "support",
+        "kind": "대화"
+      },
+      {
+        "path": "personal_history/notes/2026-04-15_원칙_유료호출_일일한도.md",
+        "date": "2026-04-15",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "이벤트 소싱"
+    ],
+    "gold": "이벤트 소싱을 도입했다가 3주 만에 단순 CRUD로 되돌렸다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-02-20_이벤트소싱_도입결정.md",
+        "date": "2026-02-20",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-03-14_이벤트소싱_걷어냄.md",
+        "date": "2026-03-14",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/chats/2026-03-15_kakao_지훈_이벤트소싱.txt",
+        "date": "2026-03-15",
+        "role": "support",
+        "kind": "대화"
+      },
+      {
+        "path": "personal_history/chats/2026-07-21_kakao_박실장_변경이력보관.txt",
+        "date": "2026-07-21",
+        "role": "trap",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "마이크로서비스",
+      "서비스 분리"
+    ],
+    "gold": "서비스를 4개로 쪼갰다가 배포가 복잡해져 하나로 다시 합쳤다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-09-03_글밭_서비스분리_계획.md",
+        "date": "2025-09-03",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2025-10-11_배포순서_꼬임.md",
+        "date": "2025-10-11",
+        "role": "support",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2025-10-19_서비스_다시합침.md",
+        "date": "2025-10-19",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "자체 인증",
+      "로그인 직접 구현"
+    ],
+    "gold": "로그인을 직접 만들었다가 비밀번호 재설정 사고가 났다. 인증은 직접 만들지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-07-08_로그인_직접구현.md",
+        "date": "2025-07-08",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2025-08-02_비밀번호재설정_토큰사고.md",
+        "date": "2025-08-02",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2025-08-05_원칙_인증은_사서쓴다.md",
+        "date": "2025-08-05",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "GraphQL"
+    ],
+    "gold": "GraphQL을 도입했다가 혼자 스키마를 관리하기 버거워 REST로 돌아갔다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-11-04_GraphQL_전환.md",
+        "date": "2025-11-04",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-12-09_GraphQL_철회.md",
+        "date": "2025-12-09",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/chats/2025-12-10_kakao_지훈_GraphQL.txt",
+        "date": "2025-12-10",
+        "role": "support",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "문서형 DB",
+      "NoSQL"
+    ],
+    "gold": "문서형 DB에 거래 내역을 넣었다가 집계가 안 돼서 관계형 DB로 옮겼다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-06-15_DB선택_문서형.md",
+        "date": "2025-06-15",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2025-08-20_월별합계_쿼리_12초.md",
+        "date": "2025-08-20",
+        "role": "support",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2025-09-01_관계형DB_이전.md",
+        "date": "2025-09-01",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "테마",
+      "커스터마이징",
+      "다크모드"
+    ],
+    "gold": "요청 한 건에 테마 기능을 만들었지만 사용률이 3%였다. 같은 요청이 3번 와야 만든다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-01-12_테마기능_착수.md",
+        "date": "2026-01-12",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-02-03_테마기능_사용률.md",
+        "date": "2026-02-03",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-02-04_원칙_요청세번.md",
+        "date": "2026-02-04",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E11",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "푸시 알림",
+      "매일 알림"
+    ],
+    "gold": "매일 푸시 알림을 보냈더니 앱 삭제가 늘어 주 1회로 줄였다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-03-02_매일알림_도입.md",
+        "date": "2026-03-02",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2026-03-25_알림이후_삭제증가.md",
+        "date": "2026-03-25",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/chats/2026-03-26_kakao_수아_알림.txt",
+        "date": "2026-03-26",
+        "role": "support",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "E12",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "온보딩",
+      "가입 단계"
+    ],
+    "gold": "온보딩을 5단계로 만들었더니 60%가 중간에 나가서 1단계로 줄였다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-10-02_온보딩_5단계_설계.md",
+        "date": "2025-10-02",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-10-30_온보딩_이탈_측정.md",
+        "date": "2025-10-30",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E13",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "연간 결제",
+      "할인"
+    ],
+    "gold": "연간 결제 50% 할인을 했다가 환불이 몰렸다. 할인은 20%를 넘기지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-01-02_신년_연간50할인.md",
+        "date": "2026-01-02",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2026-01-29_연간결제_환불폭증.md",
+        "date": "2026-01-29",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2026-01-30_원칙_할인상한.md",
+        "date": "2026-01-30",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E14",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "동시 출시",
+      "안드로이드",
+      "iOS"
+    ],
+    "gold": "두 플랫폼을 동시에 출시하려다 둘 다 늦었다. 한 플랫폼에서 먼저 검증한다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-06-22_양플랫폼_동시출시.md",
+        "date": "2025-06-22",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-08-28_동시출시_회고.md",
+        "date": "2025-08-28",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2025-08-29_원칙_한플랫폼먼저.md",
+        "date": "2025-08-29",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E15",
+    "folder": "personal_history",
+    "type": "reversal",
+    "project": "하루장부",
+    "keywords": [
+      "상태관리",
+      "전역 스토어"
+    ],
+    "gold": "상태관리를 전역 스토어로 바꿨다가 다시 화면별 상태로 돌아왔다. 최신 결정은 화면별 상태 유지다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-12-20_상태관리_전역스토어로.md",
+        "date": "2025-12-20",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-04-25_전역스토어_후회.md",
+        "date": "2026-04-25",
+        "role": "support",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+        "date": "2026-08-09",
+        "role": "core",
+        "kind": "결정"
+      }
+    ]
+  },
+  {
+    "id": "E16",
+    "folder": "personal_history",
+    "type": "reversal",
+    "project": "하루장부",
+    "keywords": [
+      "구독 가격",
+      "월 구독료"
+    ],
+    "gold": "구독 가격을 4,900원에서 9,900원으로 올렸다가 6,900원으로 정했다. 최신 가격은 6,900원이다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-09-10_구독가격_4900.md",
+        "date": "2025-09-10",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-02-15_구독가격_9900_인상.md",
+        "date": "2026-02-15",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-05-08_구독가격_6900_확정.md",
+        "date": "2026-05-08",
+        "role": "core",
+        "kind": "결정"
+      }
+    ]
+  },
+  {
+    "id": "E17",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "테스트 없이 배포",
+      "금액 계산"
+    ],
+    "gold": "테스트 없이 배포했다가 금액 반올림 버그가 났다. 돈 계산 코드는 테스트 없이 배포하지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/issues/2025-11-18_반올림_버그_합계틀림.md",
+        "date": "2025-11-18",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2025-11-19_원칙_금액코드_테스트.md",
+        "date": "2025-11-19",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E18",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "금요일 배포"
+    ],
+    "gold": "금요일 저녁에 배포했다가 주말 내내 장애를 봤다. 금요일에는 배포하지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/issues/2026-05-22_금요일배포_주말장애.md",
+        "date": "2026-05-22",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2026-05-25_원칙_금요일배포금지.md",
+        "date": "2026-05-25",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E19",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "은행 자동 연동",
+      "스크래핑"
+    ],
+    "gold": "은행 내역 자동 연동을 스크래핑으로 붙였다가 차단과 유지보수에 지쳐 뺐다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-12-01_은행연동_스크래핑.md",
+        "date": "2025-12-01",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2026-01-20_은행사이트_개편_연동깨짐.md",
+        "date": "2026-01-20",
+        "role": "support",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2026-02-10_은행연동_제거.md",
+        "date": "2026-02-10",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E20",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "광고",
+      "배너 광고"
+    ],
+    "gold": "배너 광고를 넣었더니 월 2만원을 벌고 별점이 떨어져 뺐다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-06-01_광고_실험.md",
+        "date": "2026-06-01",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-07-05_광고_제거.md",
+        "date": "2026-07-05",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E21",
+    "folder": "personal_history",
+    "type": "agree",
+    "project": "하루장부",
+    "keywords": [
+      "로컬 우선",
+      "오프라인"
+    ],
+    "gold": "기기에 먼저 저장하는 로컬 우선 구조가 잘 맞았다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-07-20_로컬우선_결정.md",
+        "date": "2025-07-20",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-06-25_로컬우선_일년회고.md",
+        "date": "2026-06-25",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E22",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "AI 자동 분류",
+      "영수증"
+    ],
+    "gold": "AI가 카테고리를 자동으로 넣게 했더니 틀린 분류 때문에 신뢰를 잃었다. AI 결과는 제안만 한다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-08-18_영수증_AI자동분류.md",
+        "date": "2026-08-18",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/issues/2026-09-06_자동분류_오분류_문의.md",
+        "date": "2026-09-06",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2026-09-08_원칙_AI는_제안만.md",
+        "date": "2026-09-08",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E23",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "하루장부",
+    "keywords": [
+      "마이그레이션",
+      "백업"
+    ],
+    "gold": "백업 없이 마이그레이션하다 데이터를 날렸다. 마이그레이션 전에는 반드시 스냅샷을 뜬다.",
+    "records": [
+      {
+        "path": "personal_history/issues/2025-09-02_마이그레이션_데이터유실.md",
+        "date": "2025-09-02",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2025-09-04_원칙_마이그레이션전_스냅샷.md",
+        "date": "2025-09-04",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E24",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "서버리스",
+      "콜드 스타트"
+    ],
+    "gold": "서버리스로 옮겼더니 첫 화면이 4초 걸려 상시 서버로 돌아왔다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-03-05_글밭_서버리스_이전.md",
+        "date": "2026-03-05",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-04-02_서버리스_철회.md",
+        "date": "2026-04-02",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E25",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "매일 발행",
+      "뉴스레터 주기"
+    ],
+    "gold": "뉴스레터를 매일 발행하기로 했다가 3주 만에 지쳐 주 1회로 바꿨다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-07-01_뉴스레터_매일발행_선언.md",
+        "date": "2025-07-01",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-07-24_매일발행_중단.md",
+        "date": "2025-07-24",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/chats/2025-07-25_kakao_수아_뉴스레터.txt",
+        "date": "2025-07-25",
+        "role": "support",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "E26",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "글밭",
+    "keywords": [
+      "커뮤니티",
+      "디스코드"
+    ],
+    "gold": "디스코드 커뮤니티를 열었다가 관리할 시간이 없어 닫았다. 돌볼 수 없는 채널은 열지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-02-22_글밭_디스코드_개설.md",
+        "date": "2026-02-22",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-04-20_디스코드_폐쇄.md",
+        "date": "2026-04-20",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-04-21_원칙_못돌볼채널.md",
+        "date": "2026-04-21",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E27",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "글밭",
+    "keywords": [
+      "유료화",
+      "결제 기능",
+      "사전 검증"
+    ],
+    "gold": "검증 없이 결제를 붙였다가 결제가 0건이었다. 결제를 만들기 전에 사전 예약으로 확인한다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-11-10_글밭_프리미엄_결제개발.md",
+        "date": "2025-11-10",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-12-15_프리미엄_결제0건.md",
+        "date": "2025-12-15",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2025-12-16_원칙_결제전_사전예약.md",
+        "date": "2025-12-16",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E28",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "에디터 직접 개발",
+      "글쓰기 에디터"
+    ],
+    "gold": "글쓰기 에디터를 직접 만들다 한 달을 쓰고 오픈소스 에디터로 갈아탔다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-08-10_에디터_직접개발.md",
+        "date": "2025-08-10",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-09-12_에디터_오픈소스로.md",
+        "date": "2025-09-12",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E29",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "AI 대량 생성",
+      "블로그 글 자동 생성"
+    ],
+    "gold": "검색 유입을 노리고 AI로 블로그 글을 대량 발행했다가 유입과 구독이 모두 줄었다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-05-12_블로그_AI대량발행.md",
+        "date": "2026-05-12",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-06-30_AI대량발행_중단.md",
+        "date": "2026-06-30",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E30",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "다국어",
+      "영어 지원"
+    ],
+    "gold": "영어 지원을 넣었지만 영어 사용자는 2%였고 번역 관리만 늘어 뺐다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-10-05_글밭_영어지원.md",
+        "date": "2025-10-05",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-01-08_영어지원_제거.md",
+        "date": "2026-01-08",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E31",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "글밭",
+    "keywords": [
+      "추천 알고리즘",
+      "개인화 추천"
+    ],
+    "gold": "글 추천 알고리즘을 만들었지만 데이터가 적어 의미가 없어서 최신순으로 돌아갔다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-07-10_글추천_알고리즘.md",
+        "date": "2026-07-10",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-08-14_추천_철회.md",
+        "date": "2026-08-14",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E32",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "글밭",
+    "keywords": [
+      "출시 지연",
+      "완벽주의"
+    ],
+    "gold": "완성도를 높이다 출시가 4개월 밀렸다. 2주 안에 보여줄 수 없으면 범위를 줄인다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-06-30_글밭_출시_미룸.md",
+        "date": "2025-06-30",
+        "role": "support",
+        "kind": "메모"
+      },
+      {
+        "path": "personal_history/notes/2025-10-27_글밭_출시회고.md",
+        "date": "2025-10-27",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2025-10-28_원칙_2주안에_보여주기.md",
+        "date": "2025-10-28",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E33",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "외주 동시 진행",
+      "수주"
+    ],
+    "gold": "외주 3건을 동시에 받았다가 전부 늦었다. 동시에 2건까지만 받는다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-03-30_외주_3건_수주.md",
+        "date": "2026-03-30",
+        "role": "support",
+        "kind": "메모"
+      },
+      {
+        "path": "personal_history/notes/2026-06-10_외주3건_회고.md",
+        "date": "2026-06-10",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-06-11_원칙_외주는_두건까지.md",
+        "date": "2026-06-11",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E34",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "계약서",
+      "선금"
+    ],
+    "gold": "지인 외주를 계약서 없이 했다가 잔금을 못 받았다. 계약서와 선금 30% 없이는 시작하지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/chats/2025-12-22_kakao_동창_홈페이지부탁.txt",
+        "date": "2025-12-22",
+        "role": "support",
+        "kind": "대화"
+      },
+      {
+        "path": "personal_history/notes/2026-02-27_잔금_미수.md",
+        "date": "2026-02-27",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-02-28_원칙_계약서와_선금.md",
+        "date": "2026-02-28",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E35",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "견적",
+      "일정 추정"
+    ],
+    "gold": "내 일정 추정은 매번 절반이었다. 견적 낼 때는 추정에 2를 곱한다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-01-15_추정_대_실제.md",
+        "date": "2026-01-15",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-01-16_원칙_추정곱하기2.md",
+        "date": "2026-01-16",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E36",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "새벽 작업",
+      "밤 배포"
+    ],
+    "gold": "새벽에 머지한 코드에서 버그가 반복됐다. 밤 11시 이후에는 머지와 배포를 하지 않는다.",
+    "records": [
+      {
+        "path": "personal_history/issues/2026-07-14_새벽머지_버그_세번째.md",
+        "date": "2026-07-14",
+        "role": "core",
+        "kind": "장애"
+      },
+      {
+        "path": "personal_history/notes/2026-07-15_원칙_밤11시이후_머지금지.md",
+        "date": "2026-07-15",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E37",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "새 프레임워크",
+      "신기술 도입"
+    ],
+    "gold": "외주 프로젝트에 처음 써보는 프레임워크를 도입했다가 일정을 3주 넘겼다. 새 기술은 사이드 프로젝트에서 먼저 쓴다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-08-15_외주에_새프레임워크.md",
+        "date": "2025-08-15",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-10-08_새프레임워크_외주회고.md",
+        "date": "2025-10-08",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md",
+        "date": "2025-10-09",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E38",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "디자인 직접",
+      "UI 직접 디자인"
+    ],
+    "gold": "디자인을 처음부터 직접 하다 2주를 쓰고 디자인 템플릿으로 돌아갔다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-07-12_디자인_직접.md",
+        "date": "2025-07-12",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-07-30_디자인_템플릿으로.md",
+        "date": "2025-07-30",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E39",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "수정 횟수",
+      "무제한 수정"
+    ],
+    "gold": "수정을 제한 없이 받아줬다가 끝이 안 났다. 수정은 2회까지 계약에 적는다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-04-28_쇼핑몰_수정_11번째.md",
+        "date": "2026-04-28",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-04-29_원칙_수정은_두번.md",
+        "date": "2026-04-29",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E40",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "회의 기록",
+      "구두 합의"
+    ],
+    "gold": "구두로만 합의했다가 말이 바뀌어 다퉜다. 회의가 끝나면 그날 요약을 보낸다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-05-14_구두합의_분쟁.md",
+        "date": "2026-05-14",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-05-15_원칙_회의당일_요약.md",
+        "date": "2026-05-15",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E41",
+    "folder": "personal_history",
+    "type": "reversal",
+    "project": "공통",
+    "keywords": [
+      "메모 도구",
+      "기록 도구"
+    ],
+    "gold": "메모 도구를 한 번 옮겼다가 되돌아왔다. 최신 결정은 폴더와 텍스트 파일 유지다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-06-08_메모는_텍스트파일로.md",
+        "date": "2025-06-08",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-01-25_메모도구_협업툴로_이사.md",
+        "date": "2026-01-25",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-09-14_메모도구_텍스트파일_복귀.md",
+        "date": "2026-09-14",
+        "role": "core",
+        "kind": "결정"
+      }
+    ]
+  },
+  {
+    "id": "E42",
+    "folder": "personal_history",
+    "type": "other",
+    "project": "공통",
+    "keywords": [
+      "쿠버네티스",
+      "컨테이너 오케스트레이션"
+    ],
+    "gold": "쿠버네티스는 지훈이 권했을 뿐이고 내 입장을 남긴 기록은 없다.",
+    "records": [
+      {
+        "path": "personal_history/chats/2026-09-19_kakao_지훈_쿠버네티스.txt",
+        "date": "2026-09-19",
+        "role": "other",
+        "kind": "대화"
+      },
+      {
+        "path": "personal_history/notes/2026-09-20_지훈이_권한것.md",
+        "date": "2026-09-20",
+        "role": "other",
+        "kind": "메모"
+      }
+    ]
+  },
+  {
+    "id": "E43",
+    "folder": "personal_history",
+    "type": "other",
+    "project": "예약온",
+    "keywords": [
+      "화려한 디자인",
+      "애니메이션"
+    ],
+    "gold": "화면이 화려해야 한다는 건 박 실장의 말이고 내 판단을 남긴 기록은 없다.",
+    "records": [
+      {
+        "path": "personal_history/chats/2026-09-25_kakao_박실장_디자인취향.txt",
+        "date": "2026-09-25",
+        "role": "other",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "E44",
+    "folder": "personal_history",
+    "type": "agree",
+    "project": "공통",
+    "keywords": [
+      "주간 회고"
+    ],
+    "gold": "매주 회고를 쓰는 습관이 효과가 있었다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-06-07_주간회고_시작.md",
+        "date": "2025-06-07",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-06-07_주간회고_일년.md",
+        "date": "2026-06-07",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E45",
+    "folder": "personal_history",
+    "type": "agree",
+    "project": "글밭",
+    "keywords": [
+      "파일 DB로 시작",
+      "가벼운 DB"
+    ],
+    "gold": "글밭을 파일 하나짜리 DB로 시작한 결정이 잘 맞았다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-06-12_글밭_DB는_파일하나.md",
+        "date": "2025-06-12",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-05-30_글밭_DB_일년.md",
+        "date": "2026-05-30",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E46",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "서버 사양",
+      "인스턴스 크기"
+    ],
+    "gold": "처음부터 큰 서버를 썼다가 매달 돈을 버렸다. 최소 사양으로 시작한다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2025-08-08_서버_넉넉하게.md",
+        "date": "2025-08-08",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2025-11-25_서버비_석달_정산.md",
+        "date": "2025-11-25",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2025-11-26_원칙_최소사양부터.md",
+        "date": "2025-11-26",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "E47",
+    "folder": "personal_history",
+    "type": "conflict",
+    "project": "하루장부",
+    "keywords": [
+      "분석 도구",
+      "지표 수집"
+    ],
+    "gold": "분석 도구를 5개 붙였다가 앱이 느려지고 아무도 안 봐서 3개 지표만 남겼다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-04-05_분석도구_다섯개.md",
+        "date": "2026-04-05",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-05-18_분석도구_정리.md",
+        "date": "2026-05-18",
+        "role": "core",
+        "kind": "회고"
+      }
+    ]
+  },
+  {
+    "id": "E48",
+    "folder": "personal_history",
+    "type": "principle",
+    "project": "공통",
+    "keywords": [
+      "개인 카톡 문의",
+      "고객 문의 채널"
+    ],
+    "gold": "문의를 개인 카톡으로 받았다가 새벽에도 연락이 왔다. 문의는 메일과 폼으로만 받는다.",
+    "records": [
+      {
+        "path": "personal_history/notes/2026-08-01_문의_개인카톡으로.md",
+        "date": "2026-08-01",
+        "role": "support",
+        "kind": "결정"
+      },
+      {
+        "path": "personal_history/notes/2026-08-27_새벽문의_회고.md",
+        "date": "2026-08-27",
+        "role": "core",
+        "kind": "회고"
+      },
+      {
+        "path": "personal_history/notes/2026-08-28_원칙_문의는_메일과폼.md",
+        "date": "2026-08-28",
+        "role": "core",
+        "kind": "원칙"
+      }
+    ]
+  },
+  {
+    "id": "Q01",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "엑셀 다운로드",
+      "알림톡"
+    ],
+    "gold": "엑셀 다운로드는 빠지고 카카오톡 알림톡 발송으로 바뀌었다.",
+    "records": [
+      {
+        "path": "project_requirements/chat_log_oct.txt",
+        "role": "core"
+      },
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "주간 정산",
+      "매일 마감 정산"
+    ],
+    "gold": "주간 정산 리포트는 매일 마감 정산으로 바뀌었다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "회원 등급"
+    ],
+    "gold": "회원 등급은 3단계에서 2단계로 줄었다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "예약 취소 기한"
+    ],
+    "gold": "예약 취소 기한은 24시간 전에서 12시간 전으로 바뀌었다.",
+    "records": [
+      {
+        "path": "project_requirements/chat_log_oct.txt",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "관리자 계정"
+    ],
+    "gold": "관리자 계정은 1개에서 지점별 계정으로 바뀌었다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "온라인 선결제",
+      "결제대행사"
+    ],
+    "gold": "현장 결제만에서 온라인 선결제 추가로 바뀌었고 결제대행사는 미정이다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      },
+      {
+        "path": "project_requirements/chats/2026-11-30_kakao_박실장_결제대행사.txt",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "대기 예약"
+    ],
+    "gold": "대기 예약은 초기 명세에 없던 추가 요청이고 견적 답이 없다.",
+    "records": [
+      {
+        "path": "project_requirements/chat_log_oct.txt",
+        "role": "core"
+      },
+      {
+        "path": "project_requirements/worklog/2026-10-21_대기예약_견적.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "강사 일정 변경 알림"
+    ],
+    "gold": "강사 일정 변경 알림은 문자에서 알림톡으로 바뀌었고 비용 부담은 미정이다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "folder": "project_requirements",
+    "type": "agree",
+    "project": "예약온",
+    "keywords": [
+      "환불"
+    ],
+    "gold": "환불 규정은 초기 명세 그대로다.",
+    "records": [
+      {
+        "path": "project_requirements/spec_v1_initial.md",
+        "role": "core"
+      },
+      {
+        "path": "project_requirements/chats/2026-09-08_kakao_박실장_환불문의.txt",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "통계",
+      "지점별 비교"
+    ],
+    "gold": "지점별 비교 요청이 나왔지만 범위는 정해지지 않았다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "folder": "project_requirements",
+    "type": "reversal",
+    "project": "예약온",
+    "keywords": [
+      "오픈일"
+    ],
+    "gold": "오픈일은 12월 1일에서 15일 안을 거쳐 12월 22일로 확정됐다.",
+    "records": [
+      {
+        "path": "project_requirements/meeting_note_nov.md",
+        "role": "core"
+      },
+      {
+        "path": "project_requirements/chats/2026-12-02_kakao_박실장_오픈일확인.txt",
+        "role": "core"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "folder": "project_requirements",
+    "type": "conflict",
+    "project": "예약온",
+    "keywords": [
+      "쿠폰"
+    ],
+    "gold": "쿠폰 기능은 이번 범위에서 빠졌다.",
+    "records": [
+      {
+        "path": "project_requirements/chat_log_oct.txt",
+        "role": "core"
+      }
+    ]
+  }
+]

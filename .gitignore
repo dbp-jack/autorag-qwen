@@ -1,0 +1,7 @@
+.autorag/
+.autorag-home/
+node_modules/
+.env
+.DS_Store
+feedback/
+cache/

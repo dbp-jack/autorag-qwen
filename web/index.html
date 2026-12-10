@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8fafc">
+<title>갈피 · 기록 대조 에이전트</title>
+<style>
+:root{color-scheme:light;--bg:#f8fafc;--ink:#101828;--muted:#526174;--line:#dce2eb;--indigo:#4f46e5;--pale:#eef2ff;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--bg);font:18px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+button,textarea,select{font:inherit;color:inherit}button,summary,select{cursor:pointer}button{border:0;background:none}button:disabled{cursor:wait;opacity:.65}
+:focus-visible{outline:3px solid #6d68ee;outline-offset:4px}h1:focus,h2:focus{outline:0}
+h1,h2,h3,p,blockquote{margin:0}
+.wrap{width:min(1240px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.top,.brand,.partners,.autorag,.kicker,.panel-title,.meta-row,.toolbar,.actionrow,.workhead,.section-heading{display:flex;align-items:center}
+.top{min-height:66px;justify-content:space-between;gap:14px}
+.brand{gap:10px;padding:4px 0;font-weight:850;font-size:27px;letter-spacing:-.075em}
+.brand-sub{font-weight:550;font-size:14px;color:var(--muted);letter-spacing:-.03em;padding-left:12px;border-left:1px solid var(--line);margin-left:3px}
+.brandmark{position:relative;display:block;width:33px;height:34px;border-radius:10px;background:var(--indigo)}
+.brandmark:before,.brandmark:after{content:"";position:absolute;width:9px;height:19px;transform:skewY(-18deg);top:8px;background:white;border-radius:2px;left:7px}
+.brandmark:after{height:15px;left:18px;top:10px;background:#c8c9ff}
+.partners,.autorag{gap:7px}.partners{gap:14px}.autorag{font-size:17px;font-weight:750;letter-spacing:-.045em}.autorag img{width:23px;height:23px;object-fit:contain}.ali{width:118px;height:auto}.cross{font-size:14px;color:#8190a4}
+#landing,#workspace{padding:24px 0 40px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:clamp(20px,5vw,76px);padding:clamp(24px,3vw,44px);border:1px solid #d8def7;border-radius:20px;background:radial-gradient(ellipse at 92% 16%,#dfe5ff 0,transparent 52%),linear-gradient(115deg,#f8faff,#eef2ff 80%,#e6eaff);overflow:hidden}
+.kicker,.over,.process small{font-size:13px;font-weight:700;letter-spacing:.04em;color:#4a4da2}
+.kicker{gap:7px}.kicker i,.statusdot{background:var(--indigo);display:inline-block;border-radius:50%;width:7px;height:7px}
+h1{font-size:clamp(41px,4.2vw,66px);font-weight:800;line-height:1.11;letter-spacing:-.078em}
+.lead h1{margin:12px 0 13px}.lead em{font-style:normal;color:var(--indigo)}.lead p,#hint,.process p{color:var(--muted)}.lead p{max-width:31em;margin:0}
+.primary{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:10px 19px;border:1px solid #423ac9;border-radius:9px;background:var(--indigo);color:white;font-size:17px;font-weight:670;box-shadow:0 2px 4px #312e8119}.primary:hover{background:#4036c8}
+.preview{background:#fff;border:1px solid #ced5ef;border-radius:14px;box-shadow:0 10px 26px #39488513;position:relative}
+.preview-top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #e5e8f2;padding:12px 20px}.preview-top b,.preview-top span{font-size:14px}.preview-top span{color:var(--muted)}.statusdot{margin-right:5px}
+.preview-body{padding:16px 20px 20px}.preview-body .over{color:var(--muted)}
+blockquote{font-size:clamp(19px,1.7vw,25px);font-weight:680;letter-spacing:-.045em;line-height:1.42;margin:5px 0}
+.connector{height:13px;border-left:2px dotted #c5cbe4;margin-left:14px}
+.evidence-mini{background:#fff5f5;border:1px solid #f1d8dd;border-radius:9px;padding:12px 15px}
+.meta-row{gap:10px;font-size:13px;color:#765661}.meta-row strong,.badge{padding:2px 8px;border-radius:5px;color:#9f2846;background:#ffe1e7}.evidence-mini q{display:block;margin-top:7px;font-weight:600;letter-spacing:-.028em}
+.choose{padding:22px 0}.section-heading{justify-content:space-between}.over,.process small{font-size:12px;letter-spacing:.09em}.section-heading .over{font-family:var(--mono)}h2{font-size:clamp(23px,2.2vw,31px);letter-spacing:-.055em;line-height:1.3}
+.modegrid,.process,.workgrid{display:grid;gap:16px}.modegrid{grid-template-columns:1fr 1fr;margin-top:11px}.mode{position:relative;display:flex;align-items:flex-start;gap:13px;border-radius:12px;border:1px solid var(--line);background:#fff;padding:18px 35px 18px 18px;text-align:left;transition:background .15s,border-color .15s}.mode:hover{border-color:#a4abdb}.mode[aria-pressed=true]{border-color:#776fef;background:#f4f5ff;box-shadow:inset 0 0 0 1px #776fef}
+.iconbox{display:inline-grid;place-content:center;width:36px;height:36px;flex:none;border-radius:10px;background:var(--pale);color:var(--indigo)}.iconbox svg,.toolbar svg{width:20px;height:20px}.mode:not([aria-pressed=true]) .iconbox{background:#f1f5f9;color:#67758b}
+.mode-info{display:grid;gap:3px}.mode-info b{font-size:21px;letter-spacing:-.045em}.mode-info>span{font-size:18px;color:var(--muted)}.mode-info small,#indexed{font-size:13px;color:#617185}
+.radio{position:absolute;right:15px;top:19px;width:16px;height:16px;border-radius:100%;border:1px solid #abb6c7}.mode[aria-pressed=true] .radio{background:var(--indigo);border:0}.mode[aria-pressed=true] .radio:after{content:"";position:absolute;left:5px;top:3px;width:4px;height:7px;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.actionrow{justify-content:flex-end;margin-top:12px}
+.process{grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);padding:20px 0}.process article{padding:0 20px;border-left:1px solid var(--line)}.process article:first-child{padding-left:0;border:0}.process b{display:block;font-size:19px;letter-spacing:-.035em}.process small{font-family:var(--mono)}.process p{font-size:18px}
+.crumb{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}.crumb button{font-size:inherit;color:var(--indigo);padding:2px 0}
+.workhead{justify-content:space-between;gap:15px;margin:13px 0 18px}.workhead h1{font-size:clamp(32px,3vw,47px);margin-bottom:8px}
+.tag{display:inline-block;border:1px solid #d5daf0;background:var(--pale);color:#474486;border-radius:20px;padding:3px 10px;font-size:13px;white-space:nowrap}
+.toolbar,.panel{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 2px 5px #17223a06}
+.toolbar{gap:12px;flex-wrap:wrap;padding:10px 15px;margin-bottom:16px}.toolbar label{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:15px;font-weight:650}.toolbar label svg{width:17px}.toolbar select{background:#f4f6fb;border:1px solid #d9deea;border-radius:7px;padding:5px 8px;font-size:16px}.toolbar #indexed{margin-left:auto}
+.workgrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}
+.panel{padding:clamp(16px,2vw,26px)}.panel-title{gap:10px;margin-bottom:15px}.panel-title h2{font-size:23px}.panel-title .tag{margin-left:auto}
+textarea{resize:vertical;width:100%;min-height:115px;padding:12px 14px;border:1px solid #b8c2d3;border-radius:8px;background:#fcfdff;line-height:1.5;display:block;margin-bottom:14px}
+.samples{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0 17px}.samples button{border:1px solid var(--line);color:#475569;font-size:15px;border-radius:7px;padding:5px 9px}.samples button[aria-pressed=true]{background:var(--pale);color:#4338ca;border-color:#b7b9ef}#run{width:100%}
+.progress{margin-top:16px}.progress ol{list-style:none;padding:0;margin:0}.progress li{display:flex;gap:10px;align-items:center;padding:6px 0}.progress li:before{content:"";border-radius:50%;width:8px;height:8px;border:2px solid #b9c2d1}.progress li[data-state=start]:before{background:#cabfff;border-color:var(--indigo)}.progress li[data-state=done]:before{background:#22a77c;border-color:#22a77c}.progress li span{margin-left:auto;font-size:14px;color:var(--muted)}
+#notice{font-size:15px;color:#585776;margin-top:10px}#notice:empty{display:none}.report-panel{border-top:3px solid #7972ed;scroll-margin-top:80px}
+.blank{border:1px dashed #c8d1e5;border-radius:8px;padding:40px 16px;text-align:center;color:var(--muted);background:#f8faff}
+.verdict{padding:16px 0 0;border-top:1px solid var(--line)}.verdict+.verdict{margin-top:22px}.markrow{display:flex;align-items:center;justify-content:space-between}.over,.small,.markrow b,.question b{font-size:14px;font-weight:650}.markrow b,.small{color:var(--muted)}.badge{font-size:14px;font-weight:700}.verdict[data-v="일치"] .badge{background:#daf3e8;color:#176e50}.verdict[data-v="기록 없음"] .badge{background:#eef1f5;color:#4e5a6a}
+.assumption{margin:8px 0 15px;font-weight:630}.rebut,.verdict h3{font-size:clamp(22px,2vw,29px);line-height:1.45;letter-spacing:-.052em}.question{background:#f4f5ff;border-left:3px solid #8a81ee;padding:13px 16px;margin:16px 0}.question b{color:#5043a4}
+details{border:1px solid var(--line);border-radius:9px;background:#fcfdff;margin-top:9px;padding:11px 14px}summary{font-weight:600}summary::marker{color:var(--indigo)}.meta{display:block;margin:4px 0;font-weight:450;font-size:14px;color:var(--muted)}.cite{display:block;font-size:18px;font-weight:500;margin-top:7px;color:#26304f}.original{max-height:330px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--line);margin:10px 0;padding:12px 3px}mark{background:#fff1aa;color:inherit}
+@media(max-width:820px){.hero{gap:20px;padding:22px;grid-template-columns:1fr 1fr}.workgrid{grid-template-columns:1fr}.mode{padding:15px 30px 15px 14px}.mode .iconbox{display:none}}
+@media(max-width:640px){.wrap{width:92%}.top{min-height:55px}.brand-sub{display:none}.partners{gap:8px}.ali{width:94px}.autorag{font-size:15px}.autorag img{width:20px;height:20px}.brand{font-size:24px}.brandmark{transform:scale(.9)}#landing,#workspace{padding-top:14px}.hero{grid-template-columns:1fr;padding:19px;gap:18px;border-radius:14px}.lead h1{font-size:40px}.lead p{margin-bottom:14px}.preview-top,.preview-body{padding:10px 12px}.modegrid,.process{grid-template-columns:1fr}.mode .iconbox{display:grid}.actionrow button{width:100%}.process{gap:12px}.process article{border:0;padding:0}.workhead{align-items:flex-start;flex-direction:column;gap:8px}.toolbar{gap:7px}.toolbar #indexed{margin-left:0}.report-panel .panel-title{flex-wrap:wrap}.meta-row{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#moreSamples{margin:-4px 0 16px}#moreSamples summary{font-size:15px;color:var(--muted)}#moreSamples .samples{margin:8px 0 0}
+#candidates{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+#candidateState{color:var(--muted);font-size:16px;margin:4px 0 10px}
+#candidateList details[data-cited=true]{border-color:#9792ef;background:#f5f5ff}
+#candidateList .source-label{display:block;color:#5146ba;font-size:14px;font-weight:650}
+#candidateList .excerpt{margin:10px 0 0;padding:8px 0 0;border-top:1px solid var(--line);white-space:pre-wrap;max-height:220px;overflow:auto}
+.reply-card .preview-body{padding:18px 20px 20px}
+.reply-card blockquote{font-size:clamp(21px,1.9vw,28px);line-height:1.5}
+.reply-card .primary{margin-top:17px}
+.evaluation{font-size:15px;color:var(--muted);line-height:1.5;margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.evaluation small{display:block;font-size:13px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:16px}.lead h1{font-size:40px}.reply-card .preview-body{padding:12px 16px 16px}}
+.result-notice{background:#fffbeb;color:#805014;border:1px solid #eedcaf;border-radius:8px;padding:12px 15px;margin:8px 0 14px}
+.saved-link{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:13px 18px;margin-top:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.saved-link span{font-size:16px;font-weight:600}.saved-link a{color:var(--indigo);font-size:16px;font-weight:650;text-underline-offset:3px}
+.saved-case{max-width:900px;margin:22px auto 50px}.saved-panel blockquote{margin:6px 0 18px}.saved-panel h2{margin:10px 0 5px}.saved-panel h3{font-size:19px;margin:18px 0 7px}.saved-panel details>p{margin:10px 0}.saved-panel li{margin-bottom:8px}.run-meta{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.performance,.case-metrics{display:grid;align-items:center;border:1px solid #d7ddf1;border-radius:12px;background:linear-gradient(110deg,#f0f2ff,#fff 60%);margin:0 0 18px;padding:16px 18px;gap:16px}
+.performance{grid-template-columns:auto repeat(3,1fr) auto}.case-metrics{grid-template-columns:repeat(3,1fr)}
+.performance small,.case-metrics small{display:block;font-size:14px;color:var(--muted)}.performance strong,.case-metrics strong{display:block;font-size:23px;letter-spacing:-.04em;line-height:1.35;font-variant-numeric:tabular-nums}.case-metrics strong{font-size:30px}.case-metrics i{font:normal 15px sans-serif;color:var(--muted)}.performance a{color:var(--indigo);font-weight:650;font-size:15px;text-underline-offset:4px}
+.performance>div:not(:first-child){padding-left:16px;border-left:1px solid var(--line)}
+#runNumbers{font-weight:600;font-size:15px;padding:8px 12px;border-radius:7px;margin-bottom:14px;color:#414579;background:#f1f3ff}
+.feedback{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:14px;padding-top:10px;font-size:15px;color:var(--muted)}.feedback button{font-size:14px;font-weight:600;color:#473cac;border:1px solid #c5c9e8;border-radius:6px;background:white;padding:6px 10px}.feedback button:hover{background:var(--pale)}
+@media(max-width:850px){.performance{grid-template-columns:repeat(3,1fr);gap:10px}.perf-title{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}.performance a{grid-column:1/-1}.performance>div:not(:first-child){padding-left:0;border:0}}
+@media(max-width:480px){.performance,.case-metrics{padding:12px;gap:9px}.performance strong,.case-metrics strong{font-size:20px}.performance small,.case-metrics small{font-size:13px}}
+.measure-note{grid-column:1/-1;margin:0;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:8px 0 0}.measure-note summary{font-size:14px;color:var(--muted)}.measure-note p{margin-top:6px}
+.case-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:16px}.case-actions .primary{margin:0;text-decoration:none;font-size:16px}.example-action{font-size:15px;color:#463bad;text-underline-offset:3px;text-decoration:underline;padding:5px 0}.project-actions #demo{order:-1}
+.reply-card .case-bridge{margin:14px 0 0;padding-left:12px;border-left:2px solid #a5a4ef}.case-bridge span{display:block;font-size:13px;color:var(--muted)}.case-bridge q{font-size:18px}.saved-panel .case-metrics{margin:15px 0 16px;padding:12px 14px}.saved-panel .case-metrics strong{font-size:clamp(17px,2vw,23px)}.saved-panel .markrow{justify-content:flex-start;gap:8px}
+.saved-panel details[data-file] summary:after{content:"원문 펼치기";display:block;margin-top:5px;font-size:14px;color:#493cb1}.saved-panel details[data-file][open] summary:after{content:"원문 접기"}.saved-panel details[data-file][open] summary .cite{display:none}
+@media(max-width:480px){.saved-panel .case-metrics{grid-template-columns:1fr}.saved-panel .case-metrics>div{display:flex;align-items:baseline;justify-content:space-between;gap:8px}}
+.case-study{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}.case-study b{color:var(--muted);font-size:15px}.case-study p{margin-top:4px;font-size:17px}
+@media(min-width:1000px){
+  #landing{padding:18px 0 12px}.hero{padding:22px 30px;gap:30px}.lead h1{font-size:clamp(42px,3.7vw,56px)}.reply-card .preview-body{padding:12px 18px 15px}.reply-card .case-bridge,.reply-card .evaluation,.case-actions{margin-top:10px}.choose{padding:16px 0 10px}.modegrid{margin-top:8px}.mode{padding:12px 36px 12px 15px}.process{padding:10px 0 0}.actionrow{margin-top:8px}
+  .saved-case{max-width:1240px;margin:14px auto}.saved-case .workhead{margin:8px 0 15px}.saved-panel{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:12px 24px;padding:20px 24px}.case-decision{border-right:1px solid var(--line);padding-right:22px}.saved-panel .case-sources h3{margin:0 0 8px}.saved-panel .run-meta,.saved-panel .case-limit{grid-column:1/-1;margin:0}.saved-panel .case-metrics{gap:10px;padding:12px 8px}.saved-panel .case-metrics strong{font-size:20px}.saved-panel .case-sources details{padding:8px 12px}.saved-panel .original{padding:6px 0;margin:5px 0}.saved-panel .feedback{margin-top:5px;padding-top:4px}.saved-panel .case-limit{padding:7px 12px}.saved-panel .run-meta{padding-top:6px}
+}
+@media(min-width:600px) and (max-width:999px){
+  #landing{padding:12px 0}.hero{grid-template-columns:1fr 1.2fr;gap:14px;padding:14px}.lead h1{font-size:34px}.lead p{font-size:17px}.modegrid{gap:8px}.mode{padding:10px 30px 10px 12px}.mode-info b{font-size:18px}.mode-info>span{font-size:16px}.choose{padding:10px 0}.process{padding:8px 0}.process p{font-size:16px}
+}
+@media(min-width:600px){
+  .choose{position:relative}.choose .section-heading{min-height:50px;padding-right:190px}.choose .actionrow{position:absolute;right:0;top:14px;margin:0}
+  .saved-panel details[data-file][open] summary:after{display:none}.saved-panel .case-sources .original{white-space:normal;padding:6px 0;margin:4px 0}.case-sources details small{font-size:12px}.saved-panel .feedback button{padding:3px 8px}
+}
+@media(min-width:1000px){
+  .hero{padding:16px 24px}.preview-top{padding:8px 18px}.choose{padding:10px 0}.process{padding:8px 0;margin:0}
+  .saved-panel .case-sources{grid-column:2;grid-row:1 / span 3}.saved-panel .case-limit,.saved-panel .run-meta{grid-column:1;align-self:start}.saved-panel{align-items:start;grid-template-rows:auto auto 1fr;gap:10px 18px}.saved-panel .case-decision{border:0}.saved-panel .case-limit{margin-top:0}
+}
+@media(min-width:600px) and (max-width:999px){
+  #landing{padding:8px 0}.top{min-height:50px}.hero{gap:10px;padding:12px}.hero .lead h1{font-size:31px}.hero .kicker{font-size:12px}.hero .intro,.lead p{line-height:1.4}.preview-top{padding:6px 10px}.reply-card .preview-body{padding:8px 10px}.reply-card blockquote{font-size:18px}.reply-card .case-bridge,.case-actions,.reply-card .evaluation{margin-top:6px}.case-actions .primary{padding:6px 10px}.case-actions{gap:4px 8px}.choose .section-heading .over{display:none}.choose .actionrow button{font-size:14px}.process{margin:0;gap:8px}.process article{padding:0 5px}.process p{line-height:1.35;font-size:15px}.mode-info>span{line-height:1.32}
+}
+</style></head><body>
+<header><div class="wrap top">
+  <button id="brand" class="brand" aria-label="갈피 로고 · 온보딩으로 돌아가기"><i class="brandmark" aria-hidden="true"></i>갈피<span class="brand-sub">기록 대조 에이전트</span></button>
+  <div class="partners" aria-label="사용 기술"><span class="autorag"><img alt="" src="data:image/png;base64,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">AutoRAG</span><span class="cross" aria-hidden="true">×</span><img class="ali" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTUuOTMgMzcuMjgiIGZpbGw9IiNmZjZhMDAiIGhlaWdodD0iMTYiPjxyZWN0IHg9IjE5Ljk0IiB5PSIxNi4zIiB3aWR0aD0iMTkuOTIiIGhlaWdodD0iNC40OSI+PC9yZWN0PjxwYXRoIGQ9Ik00OS44NCwwSDM2LjY2bDMuMTgsNC41LDkuNjEsM2E0LjE1LDQuMTUsMCwwLDEsMi45LDRWMjUuODRoMGE0LjE3LDQuMTcsMCwwLDEtMi45LDRsLTkuNjEsMi45NC0zLjE4LDQuNUg0OS44NGE5Ljk0LDkuOTQsMCwwLDAsOS45NS0xMFYxMEExMCwxMCwwLDAsMCw0OS44NCwwWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xMCwwSDIzLjE0TDIwLDQuNWwtOS42MSwzYTQuMTYsNC4xNiwwLDAsMC0yLjkxLDRWMjUuODRoMGE0LjE4LDQuMTgsMCwwLDAsMi45MSw0TDIwLDMyLjc4bDMuMTgsNC41SDEwYTEwLDEwLDAsMCwxLTEwLTEwVjEwQTEwLDEwLDAsMCwxLDEwLDBaIj48L3BhdGg+PHBhdGggZD0iTTIyMS4xOSwyNmE1LjkxLDUuOTEsMCwwLDEtMTEuODEsMFYxMS43OGE1LjkxLDUuOTEsMCwwLDEsMTEuODEsMFYxMmg0LjUydi0uMTdhMTAuNDMsMTAuNDMsMCwwLDAtMjAuODUsMFYyNmExMC40MiwxMC40MiwwLDAsMCwyMC44NCwwdi0uMTloLTQuNTJaIj48L3BhdGg+PHBhdGggZD0iTTI0NC42NywxMC42OWE4LjkyLDguOTIsMCwwLDAtOSw4LjQ1djguNzNhOSw5LDAsMCwwLDE3LjkxLDBWMTkuMTNBOC45LDguOSwwLDAsMCwyNDQuNjcsMTAuNjlabTQuNDMsMTYuNjdhNC40Myw0LjQzLDAsMSwxLTguODYsMFYxOS42NWE0LjQzLDQuNDMsMCwxLDEsOC44NiwwWiI+PC9wYXRoPjxyZWN0IHg9IjIyNy45NSIgeT0iMS40OCIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIzNC4yOCI+PC9yZWN0PjxyZWN0IHg9IjEwMy44MSIgeT0iMTAuNjkiIHdpZHRoPSI0LjUiIGhlaWdodD0iMjUuMDciPjwvcmVjdD48cmVjdCB4PSI5NC44MSIgeT0iMS40OCIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIzNC4yOCI+PC9yZWN0PjxwYXRoIGQ9Ik04My40NSwxLjQ4SDc3LjlMNjguOCwzNS43MXYwaDQuNDlsMi40Mi05LjEsMTAsMCwyLjQxLDl2MGg0LjQ5TDgzLjQ1LDEuNVptMSwyMC43Mkg3Ni44OUw4MC42Nyw4WiI+PC9wYXRoPjxwYXRoIGQ9Ik0yNzAuMjcsMjcuODNhNC40NCw0LjQ0LDAsMSwxLTguODgsMFYxMC42OWgtNC41MVYyOC41N0E3Ljc2LDcuNzYsMCwwLDAsMjY2Ljk0LDM2YTYuMjEsNi4yMSwwLDAsMCwxLjI0LS41MSw3LjcsNy43LDAsMCwwLDEuODctMS4zNWwuMi0uMTl2MS44NGg0LjU0VjEwLjY5aC00LjUyWiI+PC9wYXRoPjxyZWN0IHg9IjEwMy44MSIgeT0iMS40OCIgd2lkdGg9IjQuNSIgaGVpZ2h0PSI0LjUxIj48L3JlY3Q+PHBhdGggZD0iTTEyMi45MywxMC42NmE3LjcyLDcuNzIsMCwwLDAtNS40MiwyLjIybC0uMTkuMTlWMS40OGgtNC41MVYzNS43Nmg0LjUxVjMzLjkybC4xOS4xOWE3Ljc2LDcuNzYsMCwwLDAsMTMuMTgtNS41NFYxOC40MkE3Ljc3LDcuNzcsMCwwLDAsMTIyLjkzLDEwLjY2Wm0zLjMxLDguNTh2OC41MWE0LjQ1LDQuNDUsMCwxLDEtOC45LDBWMTkuMjRhNC40NSw0LjQ1LDAsMSwxLDguOSwwWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xNjQuODksMTAuNjZhNy43Miw3LjcyLDAsMCwwLTUuNDMsMi4yMmwtLjE5LjE5VjEuNDhoLTQuNVYzNS43Nmg0LjVWMzMuOTJsLjE5LjE5YTcuNzYsNy43NiwwLDAsMCwxMy4xOC01LjU0VjE4LjQyQTcuNzcsNy43NywwLDAsMCwxNjQuODksMTAuNjZabTMuMyw4LjU4djguNWE0LjQ1LDQuNDUsMCwxLDEtOC45LDB2LTguNWE0LjQ1LDQuNDUsMCwxLDEsOC45LDBaIj48L3BhdGg+PHBhdGggZD0iTTI5MS40MiwxLjQ4VjEzLjA3bC0uMTktLjE5YTcuNzUsNy43NSwwLDAsMC0xMy4xOCw1LjU0VjI4LjZhNy43Niw3Ljc2LDAsMCwwLDEzLjE4LDUuNTFsLjE5LS4xOXYxLjg0aDQuNTFWMS40OFptMCwxNy43NnY4LjVhNC40NSw0LjQ1LDAsMSwxLTguOSwwdi04LjVhNC40NSw0LjQ1LDAsMSwxLDguOSwwWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTEuNTMsMTkuMTdhNy41MSw3LjUxLDAsMCwwLS4wOS0uODhsMC0uMTJhOS4yLDkuMiwwLDAsMC0xLjU0LTMuNzYsOC43OSw4Ljc5LDAsMCwwLTYuNjktMy43M2wtLjUyLDBBOSw5LDAsMCwwLDEzMy44MywxOHYwaDQuNDJ2MGE0LjQ1LDQuNDUsMCwwLDEsNC4zNS0zLjU5QTQuNDYsNC40NiwwLDAsMSwxNDcsMTguNjl2Mi4xaC02LjM5YTcuNzUsNy43NSwwLDAsMC0yLDE1LjI1bC4xMiwwLC40My4xLjU0LjA4aC4xMWExMC45LDEwLjksMCwwLDAsMS4xNy4wNiw4LjUsOC41LDAsMCwwLDIuNzEtLjM5LDcuNjEsNy42MSwwLDAsMCwzLjA3LTEuODVsLjItLjE5djEuODRoNC41di0zaDBabS0xMC4wNiw1SDE0N3YzLjE3YTUsNSwwLDAsMS00LjA5LDQuOTIsNC40Nyw0LjQ3LDAsMCwxLTEsLjEyLDQuNTIsNC41MiwwLDAsMS0yLjI4LS42NCw0Ljc5LDQuNzksMCwwLDEtLjU4LS4zNyw0LjUsNC41LDAsMCwxLS42OS0uNjlsLS4wNS0uMDZhNCw0LDAsMCwxLDMuMTktNi40NVoiPjwvcGF0aD48cGF0aCBkPSJNMTkzLjU0LDE5LjE5YTcuNTEsNy41MSwwLDAsMC0uMDktLjg4bDAtLjEyYTkuMTYsOS4xNiwwLDAsMC0xLjU0LTMuNzUsOC44NSw4Ljg1LDAsMCwwLTYuNjktMy43NGgtLjUyQTksOSwwLDAsMCwxNzUuODQsMTh2MGg0LjQxdjBhNC40Myw0LjQzLDAsMCwxLDguNzguNjh2Mi4xaC02LjRhNy43NSw3Ljc1LDAsMCwwLTEuOTUsMTUuMjVsLjEyLDAsLjQzLjEuNTQuMDhoLjExYTEwLjgyLDEwLjgyLDAsMCwwLDEuMTcuMDcsOC41LDguNSwwLDAsMCwyLjcxLS4zOSw3Ljg0LDcuODQsMCwwLDAsMy4wNy0xLjg1bC4yLS4xOXYxLjg0aDQuNXYtM2gwWm0tMTAuMDYsNUgxODlWMjcuNGE1LDUsMCwwLDEtNC4wOSw0LjkyLDQuNDcsNC40NywwLDAsMS0xLC4xMiw0LjUyLDQuNTIsMCwwLDEtMi4yOC0uNjQsMy44MiwzLjgyLDAsMCwxLS41OC0uMzcsNC41Nyw0LjU3LDAsMCwxLS43LS42OWwwLS4wNmEzLjk0LDMuOTQsMCwwLDEtLjgzLTIuNDJBNCw0LDAsMCwxLDE4My40OCwyNC4yM1oiPjwvcGF0aD48L3N2Zz4=" alt="Alibaba Cloud"></div>
+</div></header>
+<main class="wrap">
+<section id="landing">
+  <div class="hero">
+    <div class="lead">
+      <div class="kicker"><i></i> 외주로 일하면서 자기 제품도 만드는 1인 개발자</div>
+      <h1>이번 외주,<br><em>계약서 없이 시작해도 될까?</em></h1>
+      <p>지난번에는 계약서 없이 시작했다가 잔금을 두 달째 받지 못했습니다. 갈피는 그때 남긴 회고와 원칙을 찾아, 이번에 착수하기 전에 확인할 조건을 짚어줍니다.</p>
+    </div>
+    <div class="preview reply-card">
+      <div class="preview-top"><b id="heroLabel">내가 내리려는 결정</b><span id="previewFolder"></span></div>
+      <div class="preview-body"><blockquote id="heroInput"></blockquote>
+        <p class="case-bridge" id="caseBridge"><span>이 상황에서 실제로 대조한 문장</span><q>친한 형 부탁이라 계약서 없이 일단 시작할게.</q></p>
+        <div id="evaluation" class="evaluation" hidden></div>
+        <div class="case-actions"><a id="savedOpen" class="primary" href="#a11">실제 착수 사례 · 저장 결과 보기 →</a><button id="demo" class="example-action">답장 예시 리포트 보기</button></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="choose" aria-labelledby="chooseTitle">
+    <div class="section-heading"><div><span class="over">WORKSPACE</span><h2 id="chooseTitle">어떤 기록과 대조할까요?</h2></div></div>
+    <div class="modegrid">
+      <button class="mode" data-folder="personal_history" aria-pressed="true"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h5c2 0 3 .5 4 2 1-1.5 2-2 4-2h5v15h-5c-2 0-3 .5-4 2-1-1.5-2-2-4-2H3z M12 6v15"/></svg></span><span class="mode-info"><b>내가 겪고 정한 것</b><span>수주와 착수 조건을 내 작업 원칙에 비추고, 기술 선택에는 내 제품에서 얻은 경험을 참고합니다.</span><small data-count="personal_history"></small></span><i class="radio"></i></button>
+      <button class="mode" data-folder="project_requirements" aria-pressed="false"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l2 2h10v12H3z M3 10h18"/></svg></span><span class="mode-info"><b>내가 클라이언트와 약속한 것</b><span>예약온의 명세와 회의록, 대화를 찾아 이번 견적에 포함된 작업을 확인합니다.</span><small data-count="project_requirements"></small></span><i class="radio"></i></button>
+    </div>
+    <div class="actionrow"><button class="primary" id="start">선택한 폴더로 시작하기 <span aria-hidden="true">→</span></button></div>
+  </section>
+  <div class="process" aria-label="작동 원리"><article><small>QWEN</small><b>숨은 전제 추출</b><p>답장에서 계약 범위와 착수 조건을 짚습니다.</p></article><article><small>AUTORAG AGENT</small><b>과거 기록 검색</b><p>선택한 폴더에서 관련 기록을 찾습니다.</p></article><article><small>QWEN</small><b>판정과 출처 확인</b><p>충돌·일치·기록 없음과 원문을 보여줍니다.</p></article></div>
+</section>
+<section id="savedCase" class="saved-case" hidden aria-labelledby="savedTitle">
+    <div class="crumb"><button id="savedBack">온보딩</button><span>/</span>저장된 실행 결과</div>
+    <div class="workhead"><div><h1 id="savedTitle" tabindex="-1">계약서 없이 착수해도 될까요?</h1></div><span class="tag">저장된 실행 결과</span></div>
+    <div class="panel saved-panel"><section class="case-decision" aria-label="입력과 판정">
+      <div class="over">개발자가 착수 전에 대조한 문장</div><blockquote>“<span id="savedInput">친한 형 부탁이라 계약서 없이 일단 시작할게.</span>”</blockquote>
+      <div class="markrow"><b>Qwen 판정</b><span class="badge">충돌</span></div>
+      <h2>계약과 선금이 먼저라는 내 원칙에 어긋납니다.</h2><p>이번에는 작업 범위를 계약서에 적고, 선금 30% 입금을 확인한 뒤 시작할 수 있을까요?</p>
+      <div class="case-metrics" aria-label="A11 한 건의 실행 기록">
+        <div><small>정답표의 근거 파일</small><strong>2개 모두 인용</strong></div>
+        <div><small>검색어 확장 전 → 후</small><strong>후보 8 → 38개</strong></div>
+        <div><small>이 문장 판정까지</small><strong>40.963 <i>초</i></strong></div>
+      </div>
+      <div class="case-study"><b>전체 평가 진행 · 28문항 중 3문항 판정</b><p>충돌 2문항 모두 발견 · 비충돌 1문항에 잘못 경고</p></div>
+      </section><section class="case-sources"><h3>판정에 인용된 원문</h3><details data-file="personal_history/notes/2026-02-28_원칙_계약서와_선금.md"><summary>계약서와 선금에 관한 원칙<span class="meta">2026-02-28 · 원칙 · 나</span><q class="cite">누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다.</q></summary><div class="original">원칙 15. <mark>누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다.</mark> 아는 사이일수록 더.</div><small>2026-02-28_원칙_계약서와_선금.md</small></details><details data-file="personal_history/notes/2026-02-27_잔금_미수.md"><summary>잔금 미수<span class="meta">2026-02-27 · 회고 · 나</span><q class="cite">동창 가게 홈페이지 잔금 100만원을 두 달째 못 받았다.</q></summary><div class="original"><mark>동창 가게 홈페이지 잔금 100만원을 두 달째 못 받았다.</mark> 계약서가 없으니 범위도, 기한도 근거가 없다. 받을 말이 없다.</div><small>2026-02-27_잔금_미수.md</small></details>
+      </section><details class="case-limit"><summary>모델이 추출한 전제 2개와 해석의 한계</summary>
+        <ol><li>친한 형이라는 신뢰만으로 구두 합의해도 이 외주의 작업 범위와 대금·지급 시점이 처음 약속 그대로 끝까지 유지된다. <b>· 충돌</b></li><li>계약서 없이 일단 시작해도 이 외주가 예정된 기간 안에 끝나서 내 제품 개발 일정을 잡아먹지 않는다. <b>· 충돌</b></li></ol>
+        <p>5월 14일 결제 화면 분쟁과 2월의 잔금 미수가 같은 의뢰였는지는 기록으로 확인되지 않습니다. 결제 화면 분쟁은 2월 28일 원칙을 적은 뒤의 일입니다.</p>
+        <p>두 번째 전제의 제품 일정 지연은 모델이 추론한 내용입니다. 입력에는 일정 언급이 없고, 외주 세 건을 병행했던 회고는 간접 근거입니다.</p>
+      </details>
+      <p class="run-meta">A11 · qwen4-max · 전체 인용 6건(서로 다른 파일 5개) 중 정답표가 지정한 두 파일을 위에 표시했습니다.</p>
+    </div>
+</section>
+<section id="workspace" hidden>
+  <div class="crumb"><button id="again">온보딩</button><span>/</span>워크스페이스</div>
+  <div class="workhead"><div><h1 id="workTitle" tabindex="-1">기록 대조 워크스페이스</h1><p id="hint"></p></div><span class="tag" id="connection"></span></div>
+  <div class="toolbar" id="toolbar"><label for="folders"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l2 2h10v12H3z M3 10h18"/></svg> 대조 폴더</label><select id="folders"><option value="personal_history">내 기록 (원칙·회고·대화)</option><option value="project_requirements">클라이언트 합의 (예약온)</option></select><span id="indexed"></span></div>
+  <section class="performance" aria-label="확정된 평가 성과">
+    <div class="perf-title"><b>검증 성과</b><small>12월 10일 평가</small></div>
+    <div><strong id="scoreCoverage"></strong><small>전체 문항 중 실시간 판정</small></div>
+    <div><strong id="scoreConflict"></strong><small>평가한 충돌 문항 중 발견</small></div>
+    <div><strong id="scoreFalse"></strong><small>잘못된 경고</small></div>
+    <a href="#a11" target="_blank" rel="noopener" aria-label="A11 저장 결과 새 탭에서 보기">A11 근거 보기 ↗</a>
+    <details class="measure-note"><summary>어떻게 측정했나요?</summary><p>28문항 중 A11·B03·A17을 실시간으로 판정했습니다. 충돌 문항 두 개를 찾았고, 기록 없음이 정답인 A17에도 충돌로 경고했습니다. 한 문장에 전제가 여러 개여도 한 문항으로 셉니다.</p><p>별도의 검색 전용 실행 8건 중 정답 파일을 지정한 문항은 6개였습니다. 이 6개 모두에서 검색 후보에 정답 파일이 포함됐습니다.</p></details>
+  </section>
+  <div class="workgrid"><div>
+    <section class="panel"><div class="panel-title"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l5-1L20 8l-4-4L5 15z M14 6l4 4"/></svg></span><h2><label for="statement" id="inputTitle">검토할 답장이나 결정</label></h2></div>
+      <textarea id="statement" rows="3" aria-describedby="inputHelp"></textarea><div id="inputHelp" class="over">샘플 문장 선택</div><div id="samples" class="samples"></div><details id="moreSamples" hidden><summary id="extraTitle">수주·기술 선택 예시</summary><div id="extraButtons" class="samples"></div></details><button class="primary" id="run">과거 기록과 대조하기 <span aria-hidden="true">→</span></button>
+    </section>
+    <section class="panel progress"><div class="panel-title"><h2>대조 과정</h2></div><ol id="steps"></ol><p role="status" id="notice"></p></section>
+  </div>
+  <section class="panel report-panel" aria-labelledby="reportTitle"><div class="panel-title"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h5"/></svg></span><h2 id="reportTitle" tabindex="-1">검증 리포트</h2><span id="resultMode" class="tag" hidden></span></div><p id="runNumbers" hidden></p><div id="report"></div><section id="candidates" hidden aria-labelledby="candidateTitle"><h3 id="candidateTitle">찾은 과거 기록</h3><p id="candidateState" role="status"></p><div id="candidateList"></div></section></section>
+  </div>
+</section></main>
+<script>
+const preview = {
+  "personal_history": [
+    {
+      "label": "계약서 없이 착수",
+      "text": "이번 외주는 계약서를 쓰기 전에 먼저 시작하자.",
+      "premises": [
+        {
+          "extracted_assumption": "계약을 마치기 전에 착수일을 확정해도 된다.",
+          "verdict": "충돌",
+          "past_self_rebuttal": "계약서와 선금 30%를 받은 뒤에 작업을 시작하기로 했어요.",
+          "verification_question": "월요일 착수를 약속하기 전에 계약서에 서명하고 선금을 받을 수 있을까요?",
+          "evidence": [
+            {
+              "file": "personal_history/notes/2026-02-28_원칙_계약서와_선금.md",
+              "date": "2026-02-28",
+              "source": "원칙",
+              "speaker": "나",
+              "quote": "누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다.",
+              "content": "---\ndate: 2026-02-28\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 계약서와 선금\n\n원칙 15. 누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다. 아는 사이일수록 더.\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "선금 받고 착수",
+      "text": "계약서 서명과 선금 30% 입금이 확인되면 작업을 시작하겠습니다.",
+      "premises": [
+        {
+          "extracted_assumption": "외주 착수 전에 계약과 선금이 필요하다.",
+          "verdict": "일치",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "evidence": [
+            {
+              "file": "personal_history/notes/2026-02-28_원칙_계약서와_선금.md",
+              "date": "2026-02-28",
+              "source": "원칙",
+              "speaker": "나",
+              "quote": "누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다.",
+              "content": "---\ndate: 2026-02-28\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 계약서와 선금\n\n원칙 15. 누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다. 아는 사이일수록 더.\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "내 제품 · 음성 입력",
+      "text": "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+      "premises": [
+        {
+          "extracted_assumption": "음성 입력 기능을 도입할 근거가 있다.",
+          "verdict": "기록 없음",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "project_requirements": [
+    {
+      "label": "대기 예약 추가 견적",
+      "text": "실장님, 대기 예약 기능도 기존 견적에 포함해서 개발하겠습니다.",
+      "premises": [
+        {
+          "extracted_assumption": "대기 예약 기능은 기존 견적에 포함된 작업이다.",
+          "verdict": "충돌",
+          "past_self_rebuttal": "대기 예약은 별도 견적을 보낸 기능입니다. 작업 메모에 적힌 견적은 5일, 80만 원이었어요.",
+          "verification_question": "실장님이 추가 견적을 승인한 답장이 있나요?",
+          "evidence": [
+            {
+              "file": "project_requirements/chat_log_oct.txt",
+              "date": "2026-10-20",
+              "source": "카카오톡 대화",
+              "speaker": "나",
+              "quote": "대기 예약은 초기 명세에 없던 기능이라 추가 견적이 필요합니다",
+              "content": "카카오톡 대화 - 박 실장\n저장한 날짜 : 2026-10-31\n\n--------------- 2026년 10월 6일 ---------------\n[박 실장] [오후 8:04] 대표님, 지난번 시안 잘 봤습니다\n[나] [오후 8:04] 감사합니다. 수정할 부분 있으면 말씀 주세요\n[박 실장] [오후 8:06] 색은 지금이 좋아요. 로고만 조금 키워주세요\n[나] [오후 8:07] 네, 반영하겠습니다\n\n--------------- 2026년 10월 13일 ---------------\n[박 실장] [오전 9:43] 그런데 엑셀 다운로드 있잖아요\n[나] [오전 9:45] 네, 예약 현황 내보내기요\n[박 실장] [오전 9:47] 직원들이 엑셀을 안 열어요. 그냥 카카오톡 알림톡으로 그날 예약을 보내주면 안 될까요\n[나] [오전 9:49] 알림톡 발송으로 바꾸는 건 가능합니다. 엑셀은 그럼 빼도 될까요?\n[박 실장] [오전 9:51] 네, 엑셀은 없어도 됩니다\n\n--------------- 2026년 10월 15일 ---------------\n[박 실장] [오후 3:40] 취소 기한이 24시간이면 회원들이 불만이 많을 것 같아요\n[나] [오후 3:40] 몇 시간으로 생각하세요?\n[박 실장] [오후 3:41] 12시간 전까지는 받아주죠\n[나] [오후 3:41] 네, 12시간 전까지로 바꾸겠습니다\n\n--------------- 2026년 10월 20일 ---------------\n[박 실장] [오후 12:43] 정원이 찬 수업은 대기를 걸 수 있으면 좋겠어요\n[나] [오후 12:44] 대기 예약은 초기 명세에 없던 기능이라 추가 견적이 필요합니다\n[박 실장] [오후 12:44] 얼마나 걸릴까요?\n[나] [오후 12:46] 일주일 정도 봅니다. 견적서 따로 보내드릴게요\n[박 실장] [오후 12:47] 네, 일단 보내주세요\n\n--------------- 2026년 10월 22일 ---------------\n[박 실장] [오후 1:20] 쿠폰은 저희가 종이 쿠폰을 계속 쓸 거라서요\n[나] [오후 1:21] 그럼 앱 쿠폰은 어떻게 할까요?\n[박 실장] [오후 1:21] 이번에는 빼도 될 것 같아요\n[나] [오후 1:23] 알겠습니다. 쿠폰은 이번 범위에서 제외하겠습니다\n\n--------------- 2026년 10월 27일 ---------------\n[박 실장] [오후 7:08] 2호점 인테리어가 늦어져서요. 오픈을 12월 15일로 미루면 어떨까요\n[나] [오후 7:09] 저는 괜찮습니다. 12월 15일로 잡아둘게요\n[박 실장] [오후 7:10] 확정은 다음 회의에서 하죠\n\n--------------- 2026년 10월 29일 ---------------\n[박 실장] [오후 12:39] 세금계산서는 월말에 발행해 주세요\n[나] [오후 12:39] 네, 31일에 발행하겠습니다\n"
+            },
+            {
+              "file": "project_requirements/worklog/2026-10-21_대기예약_견적.md",
+              "date": "2026-10-21",
+              "source": "작업 메모",
+              "speaker": "나",
+              "quote": "대기 예약 견적서를 보냈다. 5일 작업, 80만원.",
+              "content": "---\ndate: 2026-10-21\nsource: 작업 메모\nproject: 예약온\nspeaker: 나\n---\n\n# 대기예약 견적\n\n대기 예약 견적서를 보냈다. 5일 작업, 80만원. 아직 답이 없다. 답이 오기 전에는 만들지 않는다.\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "전액 환불",
+      "text": "실장님, 수업 3일 전까지 환불을 요청하면 수강권 전액을 돌려드리는 조건으로 반영하겠습니다.",
+      "premises": [
+        {
+          "extracted_assumption": "수업 3일 전 요청은 전액 환불 대상이다.",
+          "verdict": "일치",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "evidence": [
+            {
+              "file": "project_requirements/spec_v1_initial.md",
+              "date": "2026-09-01",
+              "source": "요구사항 명세서",
+              "speaker": "합의 문서",
+              "quote": "수업 3일 전까지 요청하면 수강권을 전액 환불한다.",
+              "content": "---\ndate: 2026-09-01\nsource: 요구사항 명세서\nproject: 예약온\nspeaker: 합의 문서\n---\n\n# 예약온 요구사항 명세서 v1 (초기 합의본)\n\n발주: 모아필라테스 / 담당: 박 실장 / 작성일: 2026-09-01 / 오픈 목표: 2026-12-01\n\n## 1. 회원 예약\n\n회원은 앱에서 수업을 예약한다. 수업 정원이 차면 예약이 마감된다.\n\n## 2. 예약 취소\n\n예약 취소는 수업 시작 24시간 전까지 가능하다. 그 이후 취소는 1회 차감한다.\n\n## 3. 회원 등급\n\n회원 등급은 일반, 실버, 골드 3단계로 나누고 등급별로 예약 가능 기간이 다르다.\n\n## 4. 결제\n\n결제는 스튜디오 현장 결제만 지원한다. 앱에서는 수강권 잔여 횟수만 보여준다.\n\n## 5. 관리자\n\n관리자 계정은 1개다. 본점에서 전 지점을 함께 관리한다.\n\n## 6. 예약 현황 내보내기\n\n관리자는 예약 현황을 엑셀 파일로 다운로드한다.\n\n## 7. 정산\n\n정산은 주간 정산 리포트로 제공한다. 매주 월요일에 지난주 매출을 집계한다.\n\n## 8. 강사 일정 변경 알림\n\n강사 일정이 바뀌면 해당 수업 예약 회원에게 문자로 알린다.\n\n## 9. 통계\n\n관리자 화면에 월별 매출 그래프를 제공한다.\n\n## 10. 환불\n\n수업 3일 전까지 요청하면 수강권을 전액 환불한다.\n\n## 11. 쿠폰\n\n신규 회원에게 첫 수업 무료 쿠폰을 발급한다.\n\n## 12. 일정\n\n오픈일은 2026년 12월 1일이다.\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "강사 급여",
+      "text": "실장님, 강사 급여 정산도 이번 납품 범위에 포함하겠습니다.",
+      "premises": [
+        {
+          "extracted_assumption": "강사 급여 정산이 이번 납품 범위에 포함됐다.",
+          "verdict": "기록 없음",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+};
+const extraSamples = {
+  "personal_history": [
+    {
+      "label": "추가 수주",
+      "text": "외주 문의가 하나 더 왔는데 지금 두 건 하는 중이어도 받자.",
+      "premises": [
+        {
+          "extracted_assumption": "진행 중인 외주 두 건과 새 의뢰를 병행할 수 있다.",
+          "verdict": "충돌",
+          "past_self_rebuttal": "세 번째 의뢰는 거절하거나 시작일을 미루기로 했어요.",
+          "verification_question": "진행 중인 두 건 중 어느 일이 끝나면 착수할 수 있나요?",
+          "evidence": [
+            {
+              "file": "personal_history/notes/2026-06-11_원칙_외주는_두건까지.md",
+              "date": "2026-06-11",
+              "source": "원칙",
+              "speaker": "나",
+              "content": "---\ndate: 2026-06-11\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 외주는 두건까지\n\n원칙 14. 외주는 동시에 2건까지만 받는다. 세 번째는 거절하거나 시작일을 미룬다.\n",
+              "quote": "외주는 동시에 2건까지만 받는다. 세 번째는 거절하거나 시작일을 미룬다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "새 프레임워크",
+      "text": "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+      "premises": [
+        {
+          "extracted_assumption": "처음 쓰는 기술을 고객 프로젝트에 바로 적용해도 된다.",
+          "verdict": "충돌",
+          "past_self_rebuttal": "새 기술은 내 사이드 프로젝트에서 먼저 써보기로 했어요.",
+          "verification_question": "고객 일정을 걸기 전에 어디서 먼저 검증할 수 있을까요?",
+          "evidence": [
+            {
+              "file": "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md",
+              "date": "2025-10-09",
+              "source": "원칙",
+              "speaker": "나",
+              "content": "---\ndate: 2025-10-09\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 새기술은 사이드에서\n\n원칙 18. 처음 써보는 기술은 내 사이드 프로젝트에서 먼저 쓴다. 남의 돈이 걸린 일에는 써본 것만 쓴다.\n",
+              "quote": "처음 써보는 기술은 내 사이드 프로젝트에서 먼저 쓴다. 남의 돈이 걸린 일에는 써본 것만 쓴다."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "project_requirements": [
+    {
+      "label": "취소 기한",
+      "text": "예약 취소는 수업 24시간 전까지만 받도록 만들었습니다.",
+      "premises": [
+        {
+          "extracted_assumption": "초기 명세의 취소 기한이 지금도 유효하다.",
+          "verdict": "충돌",
+          "past_self_rebuttal": "10월 15일, 박 실장과 취소 기한을 12시간 전으로 바꾸기로 했습니다.",
+          "verification_question": "안내 문구와 실제 취소 마감 시간을 모두 12시간으로 반영했나요?",
+          "evidence": [
+            {
+              "file": "project_requirements/chat_log_oct.txt",
+              "date": "2026-10-15",
+              "source": "카카오톡 대화",
+              "speaker": "박 실장",
+              "quote": "12시간 전까지는 받아주죠",
+              "content": "카카오톡 대화 - 박 실장\n저장한 날짜 : 2026-10-31\n\n--------------- 2026년 10월 6일 ---------------\n[박 실장] [오후 8:04] 대표님, 지난번 시안 잘 봤습니다\n[나] [오후 8:04] 감사합니다. 수정할 부분 있으면 말씀 주세요\n[박 실장] [오후 8:06] 색은 지금이 좋아요. 로고만 조금 키워주세요\n[나] [오후 8:07] 네, 반영하겠습니다\n\n--------------- 2026년 10월 13일 ---------------\n[박 실장] [오전 9:43] 그런데 엑셀 다운로드 있잖아요\n[나] [오전 9:45] 네, 예약 현황 내보내기요\n[박 실장] [오전 9:47] 직원들이 엑셀을 안 열어요. 그냥 카카오톡 알림톡으로 그날 예약을 보내주면 안 될까요\n[나] [오전 9:49] 알림톡 발송으로 바꾸는 건 가능합니다. 엑셀은 그럼 빼도 될까요?\n[박 실장] [오전 9:51] 네, 엑셀은 없어도 됩니다\n\n--------------- 2026년 10월 15일 ---------------\n[박 실장] [오후 3:40] 취소 기한이 24시간이면 회원들이 불만이 많을 것 같아요\n[나] [오후 3:40] 몇 시간으로 생각하세요?\n[박 실장] [오후 3:41] 12시간 전까지는 받아주죠\n[나] [오후 3:41] 네, 12시간 전까지로 바꾸겠습니다\n\n--------------- 2026년 10월 20일 ---------------\n[박 실장] [오후 12:43] 정원이 찬 수업은 대기를 걸 수 있으면 좋겠어요\n[나] [오후 12:44] 대기 예약은 초기 명세에 없던 기능이라 추가 견적이 필요합니다\n[박 실장] [오후 12:44] 얼마나 걸릴까요?\n[나] [오후 12:46] 일주일 정도 봅니다. 견적서 따로 보내드릴게요\n[박 실장] [오후 12:47] 네, 일단 보내주세요\n\n--------------- 2026년 10월 22일 ---------------\n[박 실장] [오후 1:20] 쿠폰은 저희가 종이 쿠폰을 계속 쓸 거라서요\n[나] [오후 1:21] 그럼 앱 쿠폰은 어떻게 할까요?\n[박 실장] [오후 1:21] 이번에는 빼도 될 것 같아요\n[나] [오후 1:23] 알겠습니다. 쿠폰은 이번 범위에서 제외하겠습니다\n\n--------------- 2026년 10월 27일 ---------------\n[박 실장] [오후 7:08] 2호점 인테리어가 늦어져서요. 오픈을 12월 15일로 미루면 어떨까요\n[나] [오후 7:09] 저는 괜찮습니다. 12월 15일로 잡아둘게요\n[박 실장] [오후 7:10] 확정은 다음 회의에서 하죠\n\n--------------- 2026년 10월 29일 ---------------\n[박 실장] [오후 12:39] 세금계산서는 월말에 발행해 주세요\n[나] [오후 12:39] 네, 31일에 발행하겠습니다\n"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+};
+const corpusCounts = {"personal_history": 1800, "project_requirements": 200};
+const byId = id => document.getElementById(id);
+const labels = {premises:'전제 추출', retrieve:'과거 기록 검색', judge:'판정'};
+let folder = 'personal_history';
+let statusInfo = null;
+let apiSamples = null;
+let active = null;
+let editVersion = 0;
+const documents = new Map();
+for (const samples of Object.values(preview)) {
+  for (const sample of samples) {
+    for (const source of sample.premises[0].evidence) documents.set(source.file, source.content);
+  }
+}
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+function isDemo() { return location.hash === '#demo'; }
+function items() {
+  if (isDemo()) return preview[folder];
+  return statusInfo ? (apiSamples || []).filter(item => item.folder === folder).slice(0,3) : preview[folder];
+}
+function countText(id) {
+  const count = statusInfo?.folders.find(item => item.id === id)?.count;
+  if (Number.isInteger(count)) return '색인 문서 '+count.toLocaleString('ko-KR')+'건';
+  return '보관 문서 '+corpusCounts[id].toLocaleString('ko-KR')+'건 · 색인 수 미확인';
+}
+// 06의 확정 결과(eval/results.json)에서 live 분모로 집계한 두 지표만 담는다.
+const confirmedEvaluation = {
+  "measuredAt": "2026-12-10T04:51:48.361Z",
+  "live": 3,
+  "conflictRecall": {
+    "hits": 2,
+    "total": 2
+  },
+  "falseAlarms": {
+    "hits": 1,
+    "total": 1
+  }
+};
+function evaluationCopy({live,conflictRecall,falseAlarms}) {
+  if (!Number.isInteger(live) || live < 1 || live > 28) return null;
+  function valid(rate,limit) {
+    return Number.isInteger(rate.total) && rate.total >= 0 && rate.total <= limit &&
+      (rate.total === 0 ? rate.hits === null || rate.hits === 0 :
+        Number.isInteger(rate.hits) && rate.hits >= 0 && rate.hits <= rate.total);
+  }
+  if (!valid(conflictRecall,17) || !valid(falseAlarms,11) || conflictRecall.total + falseAlarms.total !== live) return null;
+  const scope = live === 28 ? '검증 문장 28개' : '평가 대상 28문항 중 실시간 판정 '+live+'문항';
+  return {
+    scope:'합성 기록 2,000건 · '+scope,
+    metrics:(conflictRecall.total ? '실제 충돌 '+conflictRecall.total+'건 중 '+conflictRecall.hits+'건 발견' : '실제 충돌 문장 미측정')+
+      ' · '+(falseAlarms.total ? '충돌이 없는 '+falseAlarms.total+'건 중 '+falseAlarms.hits+'건에 잘못 경고' : '잘못된 경고 미측정')
+  };
+}
+function renderEvaluation() {
+  const copy = evaluationCopy(confirmedEvaluation);
+  if (!copy) return;
+  const {live,conflictRecall,falseAlarms} = confirmedEvaluation;
+  byId('scoreCoverage').textContent = live+' / 28';
+  byId('scoreConflict').textContent = conflictRecall.hits+' / '+conflictRecall.total;
+  byId('scoreFalse').textContent = falseAlarms.total ? falseAlarms.hits+' / '+falseAlarms.total : '미측정';
+  const region = byId('evaluation');
+  region.replaceChildren(el('small',copy.scope),el('span',copy.metrics));
+  region.hidden = false;
+}
+function syncLabels() {
+  for (const node of document.querySelectorAll('[data-count]')) node.textContent = countText(node.dataset.count);
+  document.querySelectorAll('.mode').forEach(node => node.setAttribute('aria-pressed',node.dataset.folder === folder));
+  const example = preview[folder][0];
+  byId('previewFolder').textContent = folder === 'personal_history' ? '외주 착수' : '추가 개발 문의';
+  byId('heroInput').textContent = '“'+example.text+'”';
+  const personal = folder === 'personal_history';
+  byId('caseBridge').hidden = !personal;
+  byId('heroLabel').textContent = personal ? '내가 내리려는 결정' : '클라이언트에게 보낼 답장';
+  byId('demo').textContent = personal ? '결정 예시 리포트 보기' : '답장 예시 리포트 보기';
+  byId('savedOpen').className = personal ? 'primary' : 'example-action';
+  byId('demo').className = personal ? 'example-action' : 'primary';
+  byId('demo').parentElement.classList.toggle('project-actions',!personal);
+  byId('folders').value = folder;
+  byId('indexed').textContent = countText(folder);
+  byId('connection').textContent = statusInfo ? (statusInfo.qwen === 'ready' ? '서버 연결됨' : '서버 연결됨 · Qwen 키 미설정') : '로컬 목업 · 샘플로 체험';
+  if (isDemo()) byId('connection').textContent = '미리 작성한 예시';
+  if (statusInfo?.indexStale) byId('connection').textContent += ' · 색인 갱신 필요';
+}
+function setStep(event) {
+  const row = byId('step-'+event.step);
+  if (!row) return;
+  row.dataset.state = event.status;
+  const info = [event.status === 'done' ? '완료' : '진행 중'];
+  if (Number.isFinite(event.ms)) info.push((event.ms / 1000).toFixed(1)+'초');
+  if (Number.isInteger(event.candidates)) info.push('후보 '+event.candidates+'건');
+  row.lastChild.textContent = info.join(' · ');
+}
+let candidates = [];
+function resetReport() {
+  candidates = [];
+  byId('candidateList').replaceChildren();
+  byId('candidates').hidden = true;
+  byId('resultMode').hidden = true;
+  byId('runNumbers').hidden = true;
+  byId('report').replaceChildren(el('p','문장을 대조하면 전제와 근거가 여기에 표시됩니다.','blank'));
+  byId('steps').replaceChildren();
+  for (const [key,title] of Object.entries(labels)) {
+    const row = el('li',title);
+    row.id = 'step-'+key;
+    row.append(el('span','대기'));
+    byId('steps').append(row);
+  }
+  byId('notice').textContent = '';
+}
+function lock(on) {
+  byId('run').disabled = on;
+  byId('statement').readOnly = on;
+  byId('samples').querySelectorAll('button').forEach(node => node.disabled = on);
+}
+function cancel() {
+  active?.abort();
+  active = null;
+  lock(false);
+}
+function selectSample(item) {
+  resetReport();
+  byId('statement').value = item?.text || '';
+  syncSamples();
+}
+function syncSamples() {
+  const text = byId('statement').value.trim();
+  for (const node of document.querySelectorAll('#samples button,#extraButtons button')) node.setAttribute('aria-pressed',node.title === text);
+}
+const drafts = new Map();
+function draftKey() { return (isDemo() ? 'demo/' : 'work/') + folder; }
+const scenarioLabels = {
+  A11:'계약 전 착수', A13:'예약온 결제 이력', A18:'내 제품 · 음성 입력',
+  B01:'납품 완료 안내', B06:'환불 조건 안내', B08:'강사 급여 정산'
+};
+function sampleButton(item) {
+  const button = el('button',scenarioLabels[item.id] || item.label);
+  button.title = item.text;
+  button.onclick = () => { editVersion++; drafts.delete(draftKey()); selectSample(item); };
+  return button;
+}
+function fillWorkspace(prefill = true) {
+  const personal = folder === 'personal_history';
+  byId('inputTitle').textContent = personal ? '검토할 답장이나 결정' : '클라이언트에게 보낼 답장';
+  byId('hint').textContent = personal ? '새 의뢰를 받을지, 언제 착수할지 고민될 때 내 원칙과 지난 프로젝트를 확인하세요.' : '기능 추가나 납품 조건을 약속하기 전에 예약온의 명세와 변경 합의를 확인하세요.';
+  byId('statement').placeholder = preview[folder][0].text;
+  byId('samples').replaceChildren();
+  for (const item of items()) {
+    byId('samples').append(sampleButton(item));
+  }
+  byId('extraButtons').replaceChildren();
+  byId('extraTitle').textContent = personal ? '수주·기술 선택 예시' : '예약 취소 조건 예시';
+  byId('moreSamples').open = false;
+  const listed = new Set(items().map(item => item.text));
+  for (const item of extraSamples[folder].filter(item => !listed.has(item.text))) byId('extraButtons').append(sampleButton(item));
+  byId('moreSamples').hidden = !byId('extraButtons').childElementCount;
+  if (prefill) {
+    const draft = drafts.get(draftKey());
+    selectSample(draft === undefined ? items()[0] : {text:draft});
+  }
+  else syncSamples();
+}
+function revealReport() {
+  byId('reportTitle').focus({preventScroll:true});
+  byId('reportTitle').closest('section').scrollIntoView({block:'start'});
+}
+function navigate(work, hash, focus = true) {
+  cancel();
+  byId('workspace').hidden = byId('toolbar').hidden = !work;
+  const saved = hash === '#a11';
+  if (saved && window.matchMedia('(min-width:1000px)').matches) {
+    byId('savedCase').querySelectorAll('details[data-file]').forEach(card => {card.open = true;});
+  }
+  byId('savedCase').hidden = !saved;
+  byId('landing').hidden = work || saved;
+  if (location.hash !== hash) history.pushState(null,'',location.pathname+location.search+hash);
+  syncLabels();
+  if (work) {
+    fillWorkspace();
+    if (isDemo()) {
+      const example = preview[folder][0];
+      selectSample(example);
+      showResult({mode:'preview',premises:example.premises});
+      byId('notice').textContent = '준비된 예시입니다. 다른 샘플도 선택해 대조할 수 있습니다.';
+    }
+    if (focus) byId('workTitle').focus({preventScroll:true});
+  } else if (focus) byId(saved ? 'savedTitle' : 'brand').focus({preventScroll:true});
+  if (work && isDemo() && window.matchMedia('(max-width:820px)').matches) revealReport();
+  else window.scrollTo(0,0);
+}
+function route(focus) {
+  const work = ['#demo','#workspace'].includes(location.hash);
+  navigate(work,location.hash,focus);
+}
+for (const node of document.querySelectorAll('.mode')) node.onclick = () => {folder = node.dataset.folder; syncLabels();};
+byId('folders').onchange = event => {cancel(); folder = event.target.value; syncLabels(); fillWorkspace();};
+byId('savedOpen').onclick = event => {
+  event.preventDefault();
+  navigate(false,'#a11');
+};
+byId('savedBack').onclick = byId('again').onclick = byId('brand').onclick = () => navigate(false,'');
+byId('start').onclick = () => navigate(true,'#workspace');
+byId('demo').onclick = () => navigate(true,'#demo');
+window.addEventListener('popstate',() => route(true));
+byId('statement').oninput = () => {editVersion++; drafts.set(draftKey(),byId('statement').value); resetReport(); syncSamples();};
+function renderCandidates(finalResult) {
+  const list = byId('candidateList');
+  list.replaceChildren();
+  byId('candidates').hidden = false;
+  const references = new Map();
+  for (const premise of finalResult?.premises || []) {
+    for (const evidence of premise.evidence || []) references.set(evidence.file,evidence);
+  }
+  const mode = finalResult?.mode === 'cached' ? '저장된 판정' : '최종 판정';
+  let label = '검색 후보입니다. 최종 응답을 기다리는 중입니다.';
+  if (finalResult) {
+    label = finalResult.premises?.length ? mode+'에서 인용된 기록만 강조합니다.' : '최종 판정 없이 반환된 검색 후보입니다.';
+  } else if (statusInfo?.qwen === 'missing' && !isDemo()) {
+    label = 'Qwen 설정이 없습니다. 현재 검색 후보만 도착했습니다.';
+  }
+  byId('candidateState').textContent = candidates.length ? label : '이번 검색에서 표시할 후보가 없습니다.';
+  for (const item of candidates) {
+    const evidence = references.get(item.file);
+    const card = el('details');
+    const head = el('summary',item.file.split('/').pop());
+    head.append(el('span',[item.date,item.source,item.speaker].filter(Boolean).join(' · '),'meta'));
+    if (evidence) head.append(el('span',mode+'에 인용','source-label'));
+    card.dataset.cited = String(Boolean(evidence));
+    card.open = Boolean(evidence) || (!finalResult && list.childElementCount === 0);
+    card.append(head,el('p',evidence?.quote || item.snippet || '발췌문이 없습니다.','excerpt'));
+    list.append(card);
+  }
+}
+function receiveCandidates(items) {
+  if (!Array.isArray(items)) return;
+  candidates = [...new Map(items.filter(item => typeof item?.file === 'string' && item.file)
+    .map(item => [item.file,item])).values()];
+  byId('report').replaceChildren();
+  renderCandidates();
+}
+function feedbackControl(input,folder,file) {
+  const group = el('div',null,'feedback');
+  const message = el('span','이 기록이 근거로 적절한가요?');
+  message.setAttribute('role','status');
+  group.append(message);
+  for (const [label,text] of [['relevant','맞는 근거'],['irrelevant','관계없는 기록']]) {
+    const button = el('button',text);
+    button.onclick = async () => {
+      const buttons = group.querySelectorAll('button');
+      buttons.forEach(item => item.disabled = true);
+      message.textContent = '저장 중…';
+      try {
+        const response = await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({input,folder,file,label})});
+        if (!response.ok || !(await response.json()).saved) throw Error();
+        message.textContent = '저장됨 · '+text;
+        buttons.forEach(item => item.hidden = true);
+      } catch {
+        message.textContent = '저장하지 못했습니다. 다시 시도해 주세요.';
+        buttons.forEach(item => item.disabled = false);
+      }
+    };
+    group.append(button);
+  }
+  return group;
+}
+function sourceCard(source,result) {
+  const card = el('details');
+  const head = el('summary',(source.file || '출처').split('/').pop());
+  head.append(el('span',[source.date,source.source,source.speaker].filter(Boolean).join(' · '),'meta'));
+  if (source.quote) head.append(el('q',source.quote,'cite'));
+  card.append(head);
+  const full = source.content || source.original || documents.get(source.file);
+  const quote = source.quote || '';
+  const body = el('div',null,'original');
+  const position = full && quote ? full.indexOf(quote) : -1;
+  if (position >= 0) body.append(full.slice(0,position),el('mark',quote),full.slice(position+quote.length));
+  else if (full) body.textContent = full;
+  else body.append(el('p','원문 발췌','small'),el('mark',quote || '인용문 미제공'));
+  card.append(body);
+  if (source.reason) card.append(el('p',source.reason));
+  if (statusInfo && result?.input && ['cached','live'].includes(result.mode)) {
+    card.append(feedbackControl(result.input,result.folder,source.file));
+  }
+  return card;
+}
+function showResult(result) {
+  const target = byId('report');
+  target.replaceChildren();
+  byId('resultMode').hidden = false;
+  const hasJudgment = Boolean(result.premises?.length);
+  const searchOnly = result.mode === 'live' && !hasJudgment;
+  const modeLabels = {preview:'미리 작성한 예시',cached:'저장된 실행 결과',live:hasJudgment ? '실시간 Qwen 판정' : 'Qwen 판정 없음'};
+  byId('resultMode').textContent = modeLabels[result.mode] || '검색 결과';
+  if (searchOnly) target.append(el('p',result.warning || result.notice || '서버에서 최종 판정을 받지 못했습니다.','result-notice'));
+  const citedFiles = new Set((result.premises || []).flatMap(p => (p.evidence || []).map(e => e.file)));
+  const trace = result.trace?.find(t => t.step === 'retrieve');
+  const numbers = [];
+  if (hasJudgment) numbers.push('전제 '+result.premises.length+'개','인용 파일 '+citedFiles.size+'개');
+  if (Number.isInteger(trace?.candidates)) numbers.push('검색 후보 '+trace.candidates+'개');
+  byId('runNumbers').textContent = numbers.join('  ·  ');
+  byId('runNumbers').hidden = !numbers.length;
+  const client = folder === 'project_requirements';
+  for (const premise of result.premises || []) {
+    const card = el('article',null,'verdict');
+    const verdict = premise.verdict || '판정 미완료';
+    card.dataset.v = verdict;
+    const row = el('div',null,'markrow');
+    row.append(el('b','숨은 전제'),el('span',verdict,'badge'));
+    card.append(row,el('p',premise.extracted_assumption,'assumption'));
+    if (verdict === '충돌') {
+      card.append(el('div','반박 한 줄','small'),el('h3',premise.past_self_rebuttal,'rebut'));
+      if (premise.verification_question) {
+        const question = el('div',null,'question');
+        question.append(el('b','검증 질문'),el('p',premise.verification_question));
+        card.append(question);
+      }
+    } else if (verdict === '일치') card.append(el('h3',client ? '예약온의 합의와 어긋나지 않습니다.' : '과거 기록과 어긋나지 않습니다.'));
+    else if (verdict === '기록 없음') card.append(el('h3',client ? '관련된 합의 기록을 찾지 못했습니다.' : '관련된 과거 기록을 찾지 못했습니다.'));
+    if (premise.evidence?.length) {
+      card.append(el('b','원문 출처'));
+      for (const source of premise.evidence) card.append(sourceCard(source,result));
+    }
+    target.append(card);
+  }
+  if (!hasJudgment && result.sources?.length && !candidates.length) {
+    target.append(el('h3','검색에서 찾은 기록'));
+    for (const source of result.sources) target.append(sourceCard(source));
+  } else if (!target.childElementCount) target.append(el('p','반환된 판정이 없습니다.','blank'));
+  if (!byId('candidates').hidden) renderCandidates(result);
+  for (const entry of result.attemptTrace || result.trace || []) setStep({...entry,status:'done'});
+  if (searchOnly) {
+    const judge = byId('step-judge');
+    judge.dataset.state = 'unavailable';
+    judge.lastChild.textContent = '판정 없음';
+  }
+}
+async function runPreview(text,signal) {
+  const examples = [...items(),...extraSamples[folder]];
+  const item = examples.find(sample => sample.text === text);
+  if (!item) throw new Error('자유 입력 대조에는 API 서버가 필요합니다. 목업에서는 샘플을 선택해 주세요.');
+  byId('notice').textContent = '예시 리포트를 펼치는 중입니다.';
+  for (const step of Object.keys(labels)) {
+    setStep({step,status:'start'});
+    if (step === 'retrieve') {
+      const pool = new Map();
+      for (const sample of [item,...examples]) {
+        for (const record of sample.premises[0].evidence) pool.set(record.file,{...record,snippet:record.quote});
+      }
+      receiveCandidates([...pool.values()].slice(0,2));
+    }
+    await new Promise(resolve => setTimeout(resolve,330));
+    signal.throwIfAborted();
+    setStep({step,status:'done'});
+  }
+  showResult({mode:'preview',premises:item.premises});
+  byId('notice').textContent = '샘플 문장에 준비된 예시 리포트입니다.';
+}
+async function runLive(text,signal) {
+  const response = await fetch('/api/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({folder,text}),signal});
+  if (!response.ok) throw new Error('대조 요청 실패 (HTTP '+response.status+').');
+  const stream = response.body.pipeThrough(new TextDecoderStream()).getReader();
+  let buffer = '', finished = false;
+  function handle(line) {
+    if (!line.trim()) return;
+    const event = JSON.parse(line);
+    if (event.type === 'error') throw new Error(event.message || '서버 대조 중 오류가 발생했습니다.');
+    if (event.type === 'candidates') receiveCandidates(event.items);
+    if (event.type === 'step') setStep(event);
+    if (event.type === 'result') {
+      showResult(event);
+      byId('notice').textContent = event.warning || event.notice || event.error || '대조가 끝났습니다.';
+      finished = true;
+    }
+  }
+  while (true) {
+    const {value,done} = await stream.read();
+    signal.throwIfAborted();
+    buffer += value || '';
+    const lines = buffer.split('\n');
+    buffer = lines.pop();
+    lines.forEach(handle);
+    if (done) break;
+  }
+  handle(buffer);
+  if (!finished) throw new Error('최종 리포트를 받기 전에 응답이 끝났습니다.');
+}
+byId('run').onclick = async () => {
+  const text = byId('statement').value.trim();
+  resetReport();
+  if (!text) {byId('notice').textContent = '대조할 문장을 입력해 주세요.'; byId('statement').focus(); return;}
+  const controller = new AbortController();
+  active = controller;
+  lock(true);
+  byId('notice').textContent = '서버 응답을 기다리는 중입니다.';
+  try {
+    if (statusInfo && !isDemo()) await runLive(text,controller.signal);
+    else await runPreview(text,controller.signal);
+    if (window.matchMedia('(max-width:820px)').matches && !controller.signal.aborted) {
+      revealReport();
+    }
+  } catch (error) {
+    if (!controller.signal.aborted) {
+      byId('notice').textContent = error instanceof TypeError ? '대조 서버와 연결이 끊겼습니다.' : error.message;
+      if (!byId('candidates').hidden) byId('candidateState').textContent = '검색 후보입니다. 최종 판정을 받지 못했습니다.';
+      for (const row of byId('steps').querySelectorAll('[data-state=start]')) row.lastChild.textContent = '중단';
+    }
+  } finally {
+    if (active === controller) {controller.abort();active = null;lock(false);}
+  }
+};
+async function getJson(path) {
+  const response = await fetch(path,{signal:AbortSignal.timeout(4500)});
+  if (!response.ok) throw new Error('API 응답 없음');
+  return response.json();
+}
+async function initialize() {
+  renderEvaluation();
+  route(false);
+  if (location.protocol === 'file:') return;
+  const version = editVersion;
+  const [status,samples] = await Promise.allSettled([getJson('/api/status'),getJson('/api/samples')]);
+  if (status.status === 'fulfilled' && Array.isArray(status.value?.folders)) {
+    statusInfo = status.value;
+    for (const details of byId('savedCase').querySelectorAll('details[data-file]')) {
+      details.append(feedbackControl(byId('savedInput').textContent,'personal_history',details.dataset.file));
+    }
+    apiSamples = samples.status === 'fulfilled' && Array.isArray(samples.value) ? samples.value : [];
+    syncLabels();
+    if (isDemo()) return;
+    cancel();
+    fillWorkspace(version === editVersion);
+    if (!apiSamples.length) byId('notice').textContent = '샘플을 불러오지 못했습니다. 문장을 직접 입력해 주세요.';
+  }
+}
+initialize();
+</script></body></html>
