@@ -19,6 +19,11 @@ exports.samples = (req, res) => {
   res.json(samples);
 };
 
+function collectRecords(folder, query, files) {
+  collect ||= buildSearch(records);
+  return collect(folder, query, files);
+}
+
 exports.check = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).end();
@@ -28,11 +33,10 @@ exports.check = async (req, res) => {
   if (!Object.hasOwn(folderLabels, folder) || !input || input.length > 2000) {
     return res.status(400).json({ error: '폴더와 1~2000자 문장을 확인해 주세요.' });
   }
-  collect ||= buildSearch(records);
   res.setHeader('Content-Type', 'application/x-ndjson; charset=utf-8');
   const emit = row => res.write(JSON.stringify(row) + '\n');
   try {
-    emit(await check(folder, input, emit, { collect, cacheResults: false }));
+    emit(await check(folder, input, emit, { collect: collectRecords, cacheResults: false }));
   } finally {
     res.end();
   }

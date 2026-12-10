@@ -22,7 +22,7 @@ const records = manifest.map(entry => {
   if (!fs.realpathSync(abs).normalize('NFC').startsWith(data.normalize('NFC') + '/') || fs.lstatSync(abs).isSymbolicLink()) throw Error('외부 파일 경로');
   return { file, ...parseRecord(fs.readFileSync(abs, 'utf8')) };
 });
-if (records.length !== 2040 || new Set(records.map(r => r.file)).size !== 2040) throw Error('공개를 검토한 합성 기록 집합과 건수가 다릅니다.');
+if (records.length !== 2043 || new Set(records.map(r => r.file)).size !== 2043) throw Error('공개를 검토한 합성 기록 집합과 건수가 다릅니다.');
 write('lib/records.json', JSON.stringify(records));
 fs.copyFileSync(path.join(root, 'server.js'), path.join(out, 'lib/server.cjs'));
 for (const name of ['handler.cjs', 'search.cjs']) fs.copyFileSync(path.join(__dirname, name), path.join(out, 'lib', name));
@@ -35,11 +35,11 @@ function replaceOnce(from, to) {
   if (html.split(from).length !== 2) throw Error('공개 화면 생성 기준이 바뀌었습니다: ' + from.slice(0, 40));
   html = html.replace(from, () => to);
 }
-replaceOnce('<div class="case-actions">', '<p id="publicAvailability" aria-live="polite">저장된 사례와 출처를 바로 볼 수 있습니다. 자유 입력 검색의 연결 상태를 확인하고 있습니다.</p><div class="case-actions">');
+replaceOnce('<div class="onboard-meta">', '<div class="onboard-meta"><p id="publicAvailability" aria-live="polite">실시간 연결 확인 중</p>');
 replaceOnce('statusInfo = status.value;', `statusInfo = status.value;
     byId('publicAvailability').textContent = statusInfo.qwen === 'ready'
-      ? '새 문장을 입력하면 합성 기록을 검색하고 Qwen이 출처와 함께 판정합니다. 저장 사례도 바로 볼 수 있습니다.'
-      : '새 문장을 입력하면 합성 기록에서 근거 후보를 찾습니다. 현재 Qwen 판정은 미설정이며, 아래에서 이전 판정과 인용을 열 수 있습니다.';`);
+      ? '실시간 Qwen 대조 가능'
+      : '현재는 검색과 저장 사례를 사용할 수 있습니다.';`);
 replaceOnce("if (status.status === 'fulfilled' && Array.isArray(status.value?.folders)) {", `if (status.status !== 'fulfilled' || !Array.isArray(status.value?.folders)) {
     byId('publicAvailability').textContent = '현재 자유 입력 검색을 연결할 수 없습니다. 아래에서 저장 사례와 출처를 열어 주세요.';
     byId('start').disabled = true;
@@ -50,6 +50,5 @@ replaceOnce('합성 기록 평가 · 28문항', '로컬 AutoRAG 평가 · 28문�
 replaceOnce('판정 성능과 측정 방법', '로컬 AutoRAG 판정 성능과 측정 방법');
 replaceOnce("function feedbackControl(input,folder,file) {","function feedbackControl(input,folder,file) {\n  if (!statusInfo?.feedback) return document.createDocumentFragment();");
 replaceOnce("'서버 연결됨'", "'경량 검색 · Qwen 연결 설정됨'");
-html = html.replace(/<span class="autorag"><img[^>]*>[\s\S]*?<\/span>/, '<span class="autorag">BM25 검색</span>');
 write('public/index.html', html);
 console.log('공개 화면, API 3개, 서버 전용 합성 기록 ' + records.length + '건 준비 완료');
