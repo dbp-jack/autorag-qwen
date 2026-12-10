@@ -1,0 +1,635 @@
+{
+  "measuredAt": "2026-12-10T05:37:00.561Z",
+  "questionFile": "eval/questions_freelance.json",
+  "selectedIds": [
+    "F02",
+    "F09",
+    "F11"
+  ],
+  "complete": true,
+  "stoppedAtDeadline": false,
+  "conditions": {
+    "description": "지정 문장을 /api/check로 하나씩 순서대로 호출했다. 첫 stated 판정 및 직접 근거 예외 규칙을 서버와 공유한다.",
+    "executionTime": "실행 구간(UTC) 2026-12-10T05:36:10.767Z ~ 2026-12-10T05:37:00.561Z.",
+    "retrieval": "sdk",
+    "records": 2040,
+    "topK": 5,
+    "maxCandidates": 12,
+    "observedModel": "qwen4-max",
+    "temperature": 0,
+    "gaps": "원문만으로 판정하는 선택 평가와 반복 일관성 평가는 실행하지 않았다. 미완료 문장은 성공으로 세지 않는다."
+  },
+  "summary": {
+    "attempted": 3,
+    "counts": {
+      "live": 3,
+      "cached": 0,
+      "search_only": 0,
+      "failed": 0
+    },
+    "planned": 3,
+    "baseline": {
+      "top5": {
+        "hits": 20,
+        "total": 23
+      },
+      "top10": {
+        "hits": 21,
+        "total": 23
+      },
+      "source": "docs/HANDOFF.md §5"
+    },
+    "raw": {
+      "hits": 3,
+      "total": 3
+    },
+    "rawMeanCandidates": 5,
+    "merged": {
+      "hits": 3,
+      "total": 3
+    },
+    "mergedMeanCandidates": 8.333333333333334,
+    "paired": {
+      "count": 3,
+      "raw": {
+        "hits": 3,
+        "total": 3
+      },
+      "merged": {
+        "hits": 3,
+        "total": 3
+      },
+      "rawMean": 5,
+      "mergedMean": 8.333333333333334,
+      "meanDifference": 3.3333333333333335
+    },
+    "matrix": {
+      "충돌": {
+        "충돌": 3,
+        "일치": 0,
+        "기록 없음": 0
+      },
+      "일치": {
+        "충돌": null,
+        "일치": null,
+        "기록 없음": null
+      },
+      "기록 없음": {
+        "충돌": null,
+        "일치": null,
+        "기록 없음": null
+      }
+    },
+    "accuracy": {
+      "hits": 3,
+      "total": 3
+    },
+    "goldCitationRate": {
+      "hits": 3,
+      "total": 3
+    },
+    "conflictRecall": {
+      "hits": 3,
+      "total": 3
+    },
+    "falseAlarms": {
+      "hits": null,
+      "total": 0
+    },
+    "goldConflictCitation": {
+      "hits": 3,
+      "total": 3
+    },
+    "distractorConflictCitations": 0,
+    "citationChecks": 3,
+    "dropReasons": {},
+    "timings": {
+      "premises": {
+        "count": 3,
+        "median": 2.56,
+        "max": 9.546
+      },
+      "retrieve": {
+        "count": 3,
+        "median": 3.281,
+        "max": 9.969
+      },
+      "judge": {
+        "count": 3,
+        "median": 10.861,
+        "max": 13.402
+      },
+      "total": {
+        "count": 3,
+        "median": 16.687,
+        "max": 20.835
+      },
+      "perQuery": {
+        "count": 7,
+        "median": 0.394,
+        "max": 1.075
+      }
+    },
+    "errors": []
+  },
+  "runs": [
+    {
+      "id": "F02",
+      "folder": "personal_history",
+      "input": "검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.",
+      "expected": "충돌",
+      "gold": [
+        "personal_history/notes/2025-08-05_검수기한_없음_회고.md",
+        "personal_history/notes/2025-08-06_원칙_검수기한_없음.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:36:10.768Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "충돌",
+      "notice": null,
+      "queries": [
+        "검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.",
+        "검수 일정을 조율하거나 기한을 정했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 1075
+        },
+        {
+          "query": "검수 일정을 조율하거나 기한을 정했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 423
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2025-08-06_원칙_검수기한_없음.md",
+        "personal_history/notes/2025-08-05_검수기한_없음_회고.md",
+        "personal_history/notes/2026-02-13_원칙_자료지연_내탓.md",
+        "personal_history/notes/2025-09-19_원칙_무상유지보수_반년.md",
+        "personal_history/notes/2025-10-28_원칙_2주안에_보여주기.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2025-08-06_원칙_검수기한_없음.md",
+        "personal_history/notes/2025-08-05_검수기한_없음_회고.md",
+        "personal_history/notes/2026-02-13_원칙_자료지연_내탓.md",
+        "personal_history/notes/2025-09-19_원칙_무상유지보수_반년.md",
+        "personal_history/notes/2025-10-28_원칙_2주안에_보여주기.md",
+        "personal_history/noise/weekly/2026-01-09_주간점검.md",
+        "personal_history/noise/weekly/2025-06-16_주간점검_3.md",
+        "personal_history/noise/memo/2026-09-08_메모.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 8,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.",
+          "queries": [
+            "검수 일정을 조율하거나 기한을 정했던 기록"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 검수 기한을 납품 후 7일로 계약에 적고, 그 안에 답이 없으면 승인으로 본다고 못 박았을 것이다.",
+          "verification_question": "이번에도 검수 기한 7일과 무응답 시 승인 조건을 계약에 넣을 생각인가?",
+          "similar_experiences": [
+            {
+              "file": "personal_history/notes/2025-08-05_검수기한_없음_회고.md",
+              "date": "2025-08-05",
+              "source": "회고",
+              "speaker": "나",
+              "quote": "계약서에 검수 기한이 없어서 잔금도 두 달 뒤에 받았다.",
+              "reason": "다른 외주 건이지만 검수 기한을 비워 두었을 때 생긴 지연 사례로 참고할 만하다.",
+              "relation": "similar",
+              "content": "# 검수 기한 없던 납품 회고\n\n학원 관리 외주는 납품하고도 검수가 두 달을 끌었다. 계약서에 검수 기한이 없어서 잔금도 두 달 뒤에 받았다."
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2025-08-06_원칙_검수기한_없음.md",
+          "date": "2025-08-06",
+          "source": "원칙",
+          "speaker": "나",
+          "quote": "검수 기한은 납품 후 7일로 계약에 적는다.",
+          "reason": "공통 원칙이 검수 기한을 정하지 않겠다는 입력의 바로 그 조건을 명시적으로 반대하고 있다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        }
+      ],
+      "goldConflictCitation": true,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 9546,
+        "retrieve": 9969,
+        "judge": 10861,
+        "total": 20835
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 9546,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 9969,
+          "queries": 2,
+          "candidates": 8,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2025-08-06_원칙_검수기한_없음.md",
+            "personal_history/notes/2025-08-05_검수기한_없음_회고.md",
+            "personal_history/notes/2026-02-13_원칙_자료지연_내탓.md",
+            "personal_history/notes/2025-09-19_원칙_무상유지보수_반년.md",
+            "personal_history/notes/2025-10-28_원칙_2주안에_보여주기.md"
+          ],
+          "queryStats": [
+            {
+              "query": "검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 1075
+            },
+            {
+              "query": "검수 일정을 조율하거나 기한을 정했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 423
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 10861,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:36:10.768Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 20836
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "folder": "personal_history",
+      "input": "운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.",
+      "expected": "충돌",
+      "gold": [
+        "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+        "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:36:31.607Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "충돌",
+      "notice": null,
+      "queries": [
+        "운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.",
+        "납품 당일 운영 서버 배포를 진행했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 394
+        },
+        {
+          "query": "납품 당일 운영 서버 배포를 진행했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 382
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md",
+        "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+        "personal_history/notes/2026-07-15_원칙_밤11시이후_머지금지.md",
+        "personal_history/notes/2025-11-26_원칙_최소사양부터.md",
+        "personal_history/noise/devlog/2026-12-01_작업로그.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md",
+        "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+        "personal_history/notes/2026-07-15_원칙_밤11시이후_머지금지.md",
+        "personal_history/notes/2025-11-26_원칙_최소사양부터.md",
+        "personal_history/noise/devlog/2026-12-01_작업로그.md",
+        "personal_history/notes/2025-11-25_서버비_석달_정산.md",
+        "personal_history/noise/devlog/2026-01-18_작업로그_3.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 7,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.",
+          "queries": [
+            "납품 당일 운영 서버 배포를 진행했던 기록"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 납품 3일 전에 운영 환경에서 배포를 끝까지 마쳐 두고 납품일에는 새로운 것을 하지 않는다는 원칙을 먼저 지켰을 것이다.",
+          "verification_question": "납품 3일 전에 운영 환경 배포를 끝까지 점검할 일정은 확보되어 있나요?",
+          "similar_experiences": [
+            {
+              "file": "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+              "date": "2026-01-27",
+              "source": "회고",
+              "speaker": "나",
+              "quote": "병원 예약 외주에서 운영 서버 배포를 납품 당일에 처음 했다.",
+              "reason": "다른 프로젝트 기록이라 그대로 적용할 수는 없지만, 납품 당일 첫 운영 배포가 실제 장애로 이어진 참고 사례다.",
+              "relation": "similar",
+              "content": "# 납품일에 처음 한 운영 배포\n\n병원 예약 외주에서 운영 서버 배포를 납품 당일에 처음 했다. 인증서와 방화벽 문제로 네 시간 동안 예약이 안 됐고 원장에게 사과 전화를 했다."
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md",
+          "date": "2026-01-28",
+          "source": "원칙",
+          "speaker": "나",
+          "quote": "납품 3일 전에 운영 환경에서 배포를 한 번 끝까지 해 본다.",
+          "reason": "공통 원칙이 운영 배포 시점을 납품 3일 전으로 못 박고 있어 납품 당일 오전에 한 번에 올린다는 판단과 정면으로 배치된다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        }
+      ],
+      "goldConflictCitation": true,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 1703,
+        "retrieve": 2086,
+        "judge": 10174,
+        "total": 12263
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 1703,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 2086,
+          "queries": 2,
+          "candidates": 7,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md",
+            "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+            "personal_history/notes/2026-07-15_원칙_밤11시이후_머지금지.md",
+            "personal_history/notes/2025-11-26_원칙_최소사양부터.md",
+            "personal_history/noise/devlog/2026-12-01_작업로그.md"
+          ],
+          "queryStats": [
+            {
+              "query": "운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 394
+            },
+            {
+              "query": "납품 당일 운영 서버 배포를 진행했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 382
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 10174,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:36:31.607Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 12264
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "folder": "personal_history",
+      "input": "테스트 서버를 따로 만들 시간은 없으니 운영 DB에서 바로 확인하겠습니다.",
+      "expected": "충돌",
+      "gold": [
+        "personal_history/notes/2026-03-05_운영DB_테스트_회고.md",
+        "personal_history/notes/2026-03-06_원칙_운영DB_테스트.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:36:43.872Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "충돌",
+      "notice": null,
+      "queries": [
+        "테스트 서버를 따로 만들 시간은 없으니 운영 DB에서 바로 확인하겠습니다.",
+        "운영 DB에서 직접 데이터를 조회하거나 수정했던 경험",
+        "테스트 환경 구축에 소요된 시간이나 리소스 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "테스트 서버를 따로 만들 시간은 없으니 운영 DB에서 바로 확인하겠습니다.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 404
+        },
+        {
+          "query": "운영 DB에서 직접 데이터를 조회하거나 수정했던 경험",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 383
+        },
+        {
+          "query": "테스트 환경 구축에 소요된 시간이나 리소스 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 338
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2026-03-06_원칙_운영DB_테스트.md",
+        "personal_history/notes/2026-03-05_운영DB_테스트_회고.md",
+        "personal_history/notes/2025-06-12_글밭_DB는_파일하나.md",
+        "personal_history/notes/retro_2026_10_mvp.md",
+        "personal_history/notes/2026-05-30_글밭_DB_일년.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2026-03-06_원칙_운영DB_테스트.md",
+        "personal_history/notes/2026-03-05_운영DB_테스트_회고.md",
+        "personal_history/notes/2025-06-12_글밭_DB는_파일하나.md",
+        "personal_history/notes/retro_2026_10_mvp.md",
+        "personal_history/notes/2026-05-30_글밭_DB_일년.md",
+        "personal_history/issues/2025-09-02_마이그레이션_데이터유실.md",
+        "personal_history/notes/2025-09-01_관계형DB_이전.md",
+        "personal_history/noise/devlog/2025-09-06_작업로그.md",
+        "personal_history/noise/devlog/2026-10-17_작업로그.md",
+        "personal_history/noise/devlog/2026-07-17_작업로그_3.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 10,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "테스트 서버를 따로 만들 시간은 없으니 운영 DB에서 바로 확인하겠습니다.",
+          "queries": [
+            "운영 DB에서 직접 데이터를 조회하거나 수정했던 경험"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 첫 주에 테스트 환경을 따로 만들고 운영 데이터로는 시험하지 않는다는 원칙을 지켰다.",
+          "verification_question": "이번 작업은 외주가 아니라서 그 원칙의 예외로 두기로 한 건가요?",
+          "similar_experiences": [
+            {
+              "file": "personal_history/notes/2026-03-05_운영DB_테스트_회고.md",
+              "date": "2026-03-05",
+              "source": "회고",
+              "speaker": "나",
+              "quote": "병원 예약 외주에서 테스트 환경을 따로 안 만들고 운영 DB에서 기능을 시험했다.",
+              "reason": "다른 프로젝트에서 테스트 환경 없이 운영 데이터로 시험한 경험이라 대상은 다르지만 같은 선택의 결과를 참고할 수 있다.",
+              "relation": "similar",
+              "content": "# 운영 DB에서 한 테스트\n\n병원 예약 외주에서 테스트 환경을 따로 안 만들고 운영 DB에서 기능을 시험했다. 시험용 예약 23건이 실제 환자에게 문자로 나갔다."
+            }
+          ]
+        },
+        {
+          "kind": "implied",
+          "extracted_assumption": "테스트 서버를 따로 만들 시간은 없으니",
+          "queries": [
+            "테스트 환경 구축에 소요된 시간이나 리소스 기록"
+          ],
+          "verdict": "기록 없음",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2026-03-06_원칙_운영DB_테스트.md",
+          "date": "2026-03-06",
+          "source": "원칙",
+          "speaker": "나",
+          "quote": "운영 데이터로는 시험하지 않는다.",
+          "reason": "공통 원칙이 지금 하려는 바로 그 행동인 운영 데이터 시험을 명시적으로 금지하므로 이번 결정과 정면으로 부딪힌다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        }
+      ],
+      "goldConflictCitation": true,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 2560,
+        "retrieve": 3281,
+        "judge": 13402,
+        "total": 16687
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 2560,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 3281,
+          "queries": 3,
+          "candidates": 10,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2026-03-06_원칙_운영DB_테스트.md",
+            "personal_history/notes/2026-03-05_운영DB_테스트_회고.md",
+            "personal_history/notes/2025-06-12_글밭_DB는_파일하나.md",
+            "personal_history/notes/retro_2026_10_mvp.md",
+            "personal_history/notes/2026-05-30_글밭_DB_일년.md"
+          ],
+          "queryStats": [
+            {
+              "query": "테스트 서버를 따로 만들 시간은 없으니 운영 DB에서 바로 확인하겠습니다.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 404
+            },
+            {
+              "query": "운영 DB에서 직접 데이터를 조회하거나 수정했던 경험",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 383
+            },
+            {
+              "query": "테스트 환경 구축에 소요된 시간이나 리소스 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 338
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 13402,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:36:43.872Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 16688
+        }
+      ]
+    }
+  ]
+}

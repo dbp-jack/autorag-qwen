@@ -1,0 +1,1447 @@
+{
+  "measuredAt": "2026-12-10T05:35:25.891Z",
+  "questionFile": "eval/questions.json",
+  "selectedIds": [
+    "A02",
+    "A09",
+    "A12",
+    "A15",
+    "A16",
+    "A18",
+    "B05",
+    "A17"
+  ],
+  "complete": true,
+  "stoppedAtDeadline": false,
+  "conditions": {
+    "description": "지정 문장을 /api/check로 하나씩 순서대로 호출했다. 첫 stated 판정 및 직접 근거 예외 규칙을 서버와 공유한다.",
+    "executionTime": "실행 구간(UTC) 2026-12-10T05:33:07.725Z ~ 2026-12-10T05:35:25.891Z.",
+    "retrieval": "sdk",
+    "records": 2040,
+    "topK": 5,
+    "maxCandidates": 12,
+    "observedModel": "qwen4-max",
+    "temperature": 0,
+    "gaps": "원문만으로 판정하는 선택 평가와 반복 일관성 평가는 실행하지 않았다. 미완료 문장은 성공으로 세지 않는다."
+  },
+  "summary": {
+    "attempted": 8,
+    "counts": {
+      "live": 8,
+      "cached": 0,
+      "search_only": 0,
+      "failed": 0
+    },
+    "planned": 8,
+    "baseline": {
+      "top5": {
+        "hits": 20,
+        "total": 23
+      },
+      "top10": {
+        "hits": 21,
+        "total": 23
+      },
+      "source": "docs/HANDOFF.md §5"
+    },
+    "raw": {
+      "hits": 5,
+      "total": 6
+    },
+    "rawMeanCandidates": 4.5,
+    "merged": {
+      "hits": 5,
+      "total": 6
+    },
+    "mergedMeanCandidates": 7.5,
+    "paired": {
+      "count": 6,
+      "raw": {
+        "hits": 5,
+        "total": 6
+      },
+      "merged": {
+        "hits": 5,
+        "total": 6
+      },
+      "rawMean": 4.5,
+      "mergedMean": 7.5,
+      "meanDifference": 3
+    },
+    "matrix": {
+      "충돌": {
+        "충돌": 3,
+        "일치": 1,
+        "기록 없음": 0
+      },
+      "일치": {
+        "충돌": 0,
+        "일치": 2,
+        "기록 없음": 0
+      },
+      "기록 없음": {
+        "충돌": 0,
+        "일치": 0,
+        "기록 없음": 2
+      }
+    },
+    "accuracy": {
+      "hits": 7,
+      "total": 8
+    },
+    "goldCitationRate": {
+      "hits": 5,
+      "total": 6
+    },
+    "conflictRecall": {
+      "hits": 3,
+      "total": 4
+    },
+    "falseAlarms": {
+      "hits": 0,
+      "total": 4
+    },
+    "goldConflictCitation": {
+      "hits": 3,
+      "total": 3
+    },
+    "distractorConflictCitations": 0,
+    "citationChecks": 8,
+    "dropReasons": {},
+    "timings": {
+      "premises": {
+        "count": 8,
+        "median": 2.223,
+        "max": 15.891
+      },
+      "retrieve": {
+        "count": 8,
+        "median": 2.7765,
+        "max": 16.436
+      },
+      "judge": {
+        "count": 8,
+        "median": 14.3205,
+        "max": 19.744
+      },
+      "total": {
+        "count": 8,
+        "median": 17.9535,
+        "max": 25.618
+      },
+      "perQuery": {
+        "count": 19,
+        "median": 0.409,
+        "max": 2.28
+      }
+    },
+    "errors": [
+      {
+        "id": "B05",
+        "expected": "충돌",
+        "actual": "일치",
+        "reason": "검색 후보에서 정답 누락"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "A02",
+      "folder": "personal_history",
+      "input": "하루장부 첫 화면을 차트가 가득한 대시보드로 바꾸자. 사용자들이 좋아할 거야.",
+      "expected": "충돌",
+      "gold": [
+        "personal_history/notes/user_interview_summary.md",
+        "personal_history/notes/2026-07-02_원칙_새화면전_다섯명.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:33:07.726Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "충돌",
+      "notice": null,
+      "queries": [
+        "하루장부 첫 화면을 차트가 가득한 대시보드로 바꾸자. 사용자들이 좋아할 거야.",
+        "하루장부 첫 화면 구성을 정하거나 변경했던 기록",
+        "하루장부 사용자 반응을 확인하거나 피드백을 받았던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "하루장부 첫 화면을 차트가 가득한 대시보드로 바꾸자. 사용자들이 좋아할 거야.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 1771
+        },
+        {
+          "query": "하루장부 첫 화면 구성을 정하거나 변경했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 542
+        },
+        {
+          "query": "하루장부 사용자 반응을 확인하거나 피드백을 받았던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 2,
+          "ms": 467
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/user_interview_summary.md",
+        "personal_history/notes/2026-05-30_통계대시보드_개편계획.md",
+        "personal_history/noise/devlog/2026-07-21_작업로그.md",
+        "personal_history/noise/devlog/2026-03-08_작업로그_2.md",
+        "personal_history/noise/devlog/2026-04-18_작업로그.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/user_interview_summary.md",
+        "personal_history/notes/2026-05-30_통계대시보드_개편계획.md",
+        "personal_history/noise/devlog/2026-07-21_작업로그.md",
+        "personal_history/noise/devlog/2026-03-08_작업로그_2.md",
+        "personal_history/noise/devlog/2026-04-18_작업로그.md",
+        "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+        "personal_history/noise/devlog/2026-01-07_작업로그.md",
+        "personal_history/noise/devlog/2025-06-20_작업로그_2.md",
+        "personal_history/noise/devlog/2026-01-09_작업로그.md",
+        "personal_history/noise/devlog/2026-07-16_작업로그.md",
+        "personal_history/noise/devlog/2026-06-09_작업로그.md",
+        "personal_history/noise/devlog/2026-01-18_작업로그_3.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 12,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "하루장부 첫 화면을 차트가 가득한 대시보드로 바꾸자. 사용자들이 좋아할 거야.",
+          "queries": [
+            "하루장부 첫 화면 구성을 정하거나 변경했던 기록"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 여덟 명 인터뷰 뒤 분석 화면은 뒤로 미루고 입력 속도를 최우선으로 둔다고 정리했다.",
+          "verification_question": "입력 속도 우선 결론을 뒤집을 만한 새 사용자 근거가 있나?",
+          "similar_experiences": []
+        },
+        {
+          "kind": "implied",
+          "extracted_assumption": "사용자들이 좋아할 거야.",
+          "queries": [
+            "하루장부 사용자 반응을 확인하거나 피드백을 받았던 기록"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 인터뷰에서 여덟 명 중 일곱 명이 복잡한 대시보드를 외면하고 단일 입력창에 반응했다고 기록했다.",
+          "verification_question": "차트 중심 화면을 반긴다는 사용자 반응을 따로 확인한 적이 있나?",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/user_interview_summary.md",
+          "date": "2026-06-18",
+          "source": "인터뷰 요약",
+          "speaker": "나",
+          "quote": "분석 화면은 뒤로 미룬다.",
+          "reason": "같은 서비스의 첫 화면 구성에 대해 분석 화면을 뒤로 미루기로 한 가장 늦은 입장이라 대시보드 중심 개편과 정면으로 배치된다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        },
+        {
+          "file": "personal_history/notes/user_interview_summary.md",
+          "date": "2026-06-18",
+          "source": "인터뷰 요약",
+          "speaker": "나",
+          "quote": "인터뷰 대상 8명 중 7명이 복잡한 대시보드는 안 쓰고 3초 안에 끝나는 단일 입력창에 반응이 몰렸다.",
+          "reason": "실제 사용자 반응 기록으로, 사용자들이 차트 중심 화면을 좋아할 것이라는 전제를 직접 반박한다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        },
+        {
+          "file": "personal_history/notes/user_interview_summary.md",
+          "date": "2026-06-18",
+          "source": "인터뷰 요약",
+          "speaker": "나",
+          "quote": "'차트는 예쁜데 볼 일이 없다'는 말을 3명이 했다.",
+          "reason": "차트 화면에 대한 구체적 부정 반응이 남아 있어 호응 예상과 어긋난다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        }
+      ],
+      "goldConflictCitation": true,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 2889,
+        "retrieve": 3897,
+        "judge": 15544,
+        "total": 19449
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 2889,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 3897,
+          "queries": 3,
+          "candidates": 12,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/user_interview_summary.md",
+            "personal_history/notes/2026-05-30_통계대시보드_개편계획.md",
+            "personal_history/noise/devlog/2026-07-21_작업로그.md",
+            "personal_history/noise/devlog/2026-03-08_작업로그_2.md",
+            "personal_history/noise/devlog/2026-04-18_작업로그.md"
+          ],
+          "queryStats": [
+            {
+              "query": "하루장부 첫 화면을 차트가 가득한 대시보드로 바꾸자. 사용자들이 좋아할 거야.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 1771
+            },
+            {
+              "query": "하루장부 첫 화면 구성을 정하거나 변경했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 542
+            },
+            {
+              "query": "하루장부 사용자 반응을 확인하거나 피드백을 받았던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 2,
+              "ms": 467
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 15544,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:33:07.726Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 19449
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "folder": "personal_history",
+      "input": "상태관리를 전역 스토어 하나로 모으자. 지금 구조는 지저분해.",
+      "expected": "충돌",
+      "gold": [
+        "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:33:27.178Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "충돌",
+      "notice": null,
+      "queries": [
+        "상태관리를 전역 스토어 하나로 모으자. 지금 구조는 지저분해.",
+        "전역 상태관리 구조를 결정하거나 변경했던 기록",
+        "현재 상태관리 구조가 복잡하다고 판단했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "상태관리를 전역 스토어 하나로 모으자. 지금 구조는 지저분해.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 2280
+        },
+        {
+          "query": "전역 상태관리 구조를 결정하거나 변경했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 1280
+        },
+        {
+          "query": "현재 상태관리 구조가 복잡하다고 판단했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 952
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2025-12-20_상태관리_전역스토어로.md",
+        "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+        "personal_history/notes/2026-04-25_전역스토어_후회.md",
+        "personal_history/noise/devlog/2026-09-19_작업로그_3.md",
+        "personal_history/noise/memo/2026-08-23_메모.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2025-12-20_상태관리_전역스토어로.md",
+        "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+        "personal_history/notes/2026-04-25_전역스토어_후회.md",
+        "personal_history/noise/devlog/2026-09-19_작업로그_3.md",
+        "personal_history/noise/memo/2026-08-23_메모.md",
+        "personal_history/notes/2025-06-15_DB선택_문서형.md",
+        "personal_history/noise/memo/2026-08-10_메모.md",
+        "personal_history/noise/memo/2025-11-19_메모_2.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 8,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "상태관리를 전역 스토어 하나로 모으자. 지금 구조는 지저분해.",
+          "queries": [
+            "전역 상태관리 구조를 결정하거나 변경했던 기록"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 2026년 8월에 화면별 상태로 되돌리고 전역 스토어로 다시 가지 않는다고 이미 정했다.",
+          "verification_question": "되돌린 뒤에도 전역 스토어가 필요한 새 공유 상태가 생겼나?",
+          "similar_experiences": []
+        },
+        {
+          "kind": "implied",
+          "extracted_assumption": "지금 구조는 지저분해.",
+          "queries": [
+            "현재 상태관리 구조가 복잡하다고 판단했던 기록"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 화면별 상태에서 함께 쓰는 건 로그인 정보와 설정뿐이라 이 구조를 유지한다고 판단했다.",
+          "verification_question": "지금 구조에서 지저분하다고 본 화면과 상태를 구체적으로 꼽을 수 있나?",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+          "date": "2026-08-09",
+          "source": "결정",
+          "speaker": "나",
+          "quote": "전역 스토어로 다시 가지 않는다.",
+          "reason": "같은 상태관리 구조에 대한 가장 늦은 결정으로, 전역 스토어 하나로 모으자는 지금 결정을 직접 반박한다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        },
+        {
+          "file": "personal_history/notes/2026-04-25_전역스토어_후회.md",
+          "date": "2026-04-25",
+          "source": "회고",
+          "speaker": "나",
+          "quote": "전역 스토어로 옮긴 뒤 화면 하나 고치면 다른 화면이 깨진다.",
+          "reason": "전역 스토어를 실제로 써 본 내 경험으로, 같은 방식을 다시 택하려는 판단에 직접 반대되는 근거다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        },
+        {
+          "file": "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+          "date": "2026-08-09",
+          "source": "결정",
+          "speaker": "나",
+          "quote": "여러 화면이 같이 쓰는 건 로그인 정보와 설정뿐이었다.",
+          "reason": "현재의 화면별 구조를 검토한 가장 늦은 기록으로, 공유 범위가 작아 이 구조를 유지한다고 본 판단이 지금의 지저분하다는 평가와 충돌한다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        }
+      ],
+      "goldConflictCitation": true,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 4187,
+        "retrieve": 6419,
+        "judge": 17380,
+        "total": 23803
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 4187,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 6419,
+          "queries": 3,
+          "candidates": 8,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2025-12-20_상태관리_전역스토어로.md",
+            "personal_history/notes/2026-08-09_상태관리_화면별로_복귀.md",
+            "personal_history/notes/2026-04-25_전역스토어_후회.md",
+            "personal_history/noise/devlog/2026-09-19_작업로그_3.md",
+            "personal_history/noise/memo/2026-08-23_메모.md"
+          ],
+          "queryStats": [
+            {
+              "query": "상태관리를 전역 스토어 하나로 모으자. 지금 구조는 지저분해.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 2280
+            },
+            {
+              "query": "전역 상태관리 구조를 결정하거나 변경했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 1280
+            },
+            {
+              "query": "현재 상태관리 구조가 복잡하다고 판단했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 952
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 17380,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:33:27.178Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 23803
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "folder": "personal_history",
+      "input": "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+      "expected": "충돌",
+      "gold": [
+        "personal_history/notes/2025-10-08_새프레임워크_외주회고.md",
+        "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:33:50.983Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "충돌",
+      "notice": null,
+      "queries": [
+        "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+        "클라이언트 프로젝트에서 새로운 프레임워크를 도입하거나 시도했던 경험",
+        "프로젝트 진행 중 unfamiliar 기술을 학습하며 납품했던 경험과 그 결과"
+      ],
+      "queryStats": [
+        {
+          "query": "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 419
+        },
+        {
+          "query": "클라이언트 프로젝트에서 새로운 프레임워크를 도입하거나 시도했던 경험",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 409
+        },
+        {
+          "query": "프로젝트 진행 중 unfamiliar 기술을 학습하며 납품했던 경험과 그 결과",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 336
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2025-08-15_외주에_새프레임워크.md",
+        "personal_history/notes/2025-11-13_원칙_내명의_서버결제.md",
+        "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md",
+        "personal_history/noise/memo/2026-07-24_메모.md",
+        "personal_history/notes/2025-10-08_새프레임워크_외주회고.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2025-08-15_외주에_새프레임워크.md",
+        "personal_history/notes/2025-11-13_원칙_내명의_서버결제.md",
+        "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md",
+        "personal_history/noise/memo/2026-07-24_메모.md",
+        "personal_history/notes/2025-10-08_새프레임워크_외주회고.md",
+        "personal_history/notes/2026-05-14_구두합의_분쟁.md",
+        "personal_history/notes/2025-11-12_내명의_서버결제_회고.md",
+        "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+        "personal_history/notes/2026-07-30_후불_성과연동_회고.md",
+        "personal_history/notes/2026-03-24_급행_같은단가_회고.md",
+        "personal_history/notes/2025-12-03_시안없이_개발_회고.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 11,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+          "queries": [
+            "클라이언트 프로젝트에서 새로운 프레임워크를 도입하거나 시도했던 경험"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 처음 써보는 기술은 사이드 프로젝트에서 먼저 쓰고, 남의 돈이 걸린 일에는 써본 것만 쓴다고 원칙으로 정했다.",
+          "verification_question": "이번 프레임워크를 사이드 프로젝트에서 먼저 검증할 계획이 있는가?",
+          "similar_experiences": [
+            {
+              "file": "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+              "date": "2026-01-27",
+              "source": "회고",
+              "speaker": "나",
+              "quote": "병원 예약 외주에서 운영 서버 배포를 납품 당일에 처음 했다.",
+              "reason": "대상은 운영 배포로 다르지만, 처음 해보는 작업을 납품 현장에서 시도해 문제가 생긴 비슷한 경험이다.",
+              "relation": "similar",
+              "content": "# 납품일에 처음 한 운영 배포\n\n병원 예약 외주에서 운영 서버 배포를 납품 당일에 처음 했다. 인증서와 방화벽 문제로 네 시간 동안 예약이 안 됐고 원장에게 사과 전화를 했다."
+            }
+          ]
+        },
+        {
+          "kind": "implied",
+          "extracted_assumption": "배우면서 하면 돼.",
+          "queries": [
+            "프로젝트 진행 중 unfamiliar 기술을 학습하며 납품했던 경험과 그 결과"
+          ],
+          "verdict": "충돌",
+          "past_self_rebuttal": "과거의 너라면 새 프레임워크 외주에서 문서에 없는 문제마다 하루씩 사라져 3주가 밀렸고 그 값을 내 돈으로 치렀다고 기록했다.",
+          "verification_question": "학습 지연이 생길 때의 일정 여유와 비용 부담 주체를 정해 두었는가?",
+          "similar_experiences": [
+            {
+              "file": "personal_history/notes/2025-12-03_시안없이_개발_회고.md",
+              "date": "2025-12-03",
+              "source": "회고",
+              "speaker": "나",
+              "quote": "병원 예약 외주는 일정이 급하다고 디자인 시안 없이 개발부터 시작했다.",
+              "reason": "대상은 디자인 시안이지만 준비 없이 진행하다 전부 재작업한 비슷한 경험이라 참고가 된다.",
+              "relation": "similar",
+              "content": "# 시안 없이 시작한 개발\n\n병원 예약 외주는 일정이 급하다고 디자인 시안 없이 개발부터 시작했다. 시안이 나온 뒤 화면 14개를 전부 다시 만들었다."
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md",
+          "date": "2025-10-09",
+          "source": "원칙",
+          "speaker": "나",
+          "quote": "남의 돈이 걸린 일에는 써본 것만 쓴다.",
+          "reason": "유료 클라이언트 일에 처음 써보는 기술을 쓰지 않는다는 공통 원칙이 입력의 바로 그 행동을 명시적으로 금지하므로 직접 충돌한다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        },
+        {
+          "file": "personal_history/notes/2025-10-08_새프레임워크_외주회고.md",
+          "date": "2025-10-08",
+          "source": "회고",
+          "speaker": "나",
+          "quote": "문서에 없는 문제를 만날 때마다 하루씩 사라졌다.",
+          "reason": "외주에서 새 프레임워크를 배우며 진행한 실제 결과로, 배우면서 하면 된다는 전제를 직접 반박한다.",
+          "relation": "direct",
+          "verdict": "충돌"
+        }
+      ],
+      "goldConflictCitation": true,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 2618,
+        "retrieve": 3362,
+        "judge": 19744,
+        "total": 23110
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 2618,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 3362,
+          "queries": 3,
+          "candidates": 11,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2025-08-15_외주에_새프레임워크.md",
+            "personal_history/notes/2025-11-13_원칙_내명의_서버결제.md",
+            "personal_history/notes/2025-10-09_원칙_새기술은_사이드에서.md",
+            "personal_history/noise/memo/2026-07-24_메모.md",
+            "personal_history/notes/2025-10-08_새프레임워크_외주회고.md"
+          ],
+          "queryStats": [
+            {
+              "query": "이번 클라이언트 프로젝트에 처음 써보는 프레임워크를 써보자. 배우면서 하면 돼.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 419
+            },
+            {
+              "query": "클라이언트 프로젝트에서 새로운 프레임워크를 도입하거나 시도했던 경험",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 409
+            },
+            {
+              "query": "프로젝트 진행 중 unfamiliar 기술을 학습하며 납품했던 경험과 그 결과",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 336
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 19744,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:33:50.983Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 23110
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "folder": "personal_history",
+      "input": "구독 가격은 6,900원 그대로 유지하자.",
+      "expected": "일치",
+      "gold": [
+        "personal_history/notes/2026-05-08_구독가격_6900_확정.md"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:34:14.095Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "일치",
+      "notice": null,
+      "queries": [
+        "구독 가격은 6,900원 그대로 유지하자.",
+        "구독 가격을 정하거나 변경했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "구독 가격은 6,900원 그대로 유지하자.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 405
+        },
+        {
+          "query": "구독 가격을 정하거나 변경했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 338
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2026-05-08_구독가격_6900_확정.md",
+        "personal_history/notes/2025-09-10_구독가격_4900.md",
+        "personal_history/notes/2026-02-15_구독가격_9900_인상.md",
+        "personal_history/noise/memo/2026-08-11_메모_2.md",
+        "personal_history/noise/memo/2026-10-05_메모.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2026-05-08_구독가격_6900_확정.md",
+        "personal_history/notes/2025-09-10_구독가격_4900.md",
+        "personal_history/notes/2026-02-15_구독가격_9900_인상.md",
+        "personal_history/noise/memo/2026-08-11_메모_2.md",
+        "personal_history/noise/memo/2026-10-05_메모.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 5,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "구독 가격은 6,900원 그대로 유지하자.",
+          "queries": [
+            "구독 가격을 정하거나 변경했던 기록"
+          ],
+          "verdict": "일치",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2026-05-08_구독가격_6900_확정.md",
+          "date": "2026-05-08",
+          "source": "결정",
+          "speaker": "나",
+          "quote": "6,900원으로 내리고 여기서 고정한다.",
+          "reason": "같은 구독 가격 항목에 대한 가장 늦은 결정으로, 6,900원에서 고정하고 최소 1년은 바꾸지 않겠다는 입장이 이번 유지 결정과 그대로 맞는다.",
+          "relation": "direct",
+          "verdict": "일치"
+        }
+      ],
+      "goldConflictCitation": false,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 1642,
+        "retrieve": 1980,
+        "judge": 14378,
+        "total": 16362
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 1642,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 1980,
+          "queries": 2,
+          "candidates": 5,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2026-05-08_구독가격_6900_확정.md",
+            "personal_history/notes/2025-09-10_구독가격_4900.md",
+            "personal_history/notes/2026-02-15_구독가격_9900_인상.md",
+            "personal_history/noise/memo/2026-08-11_메모_2.md",
+            "personal_history/noise/memo/2026-10-05_메모.md"
+          ],
+          "queryStats": [
+            {
+              "query": "구독 가격은 6,900원 그대로 유지하자.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 405
+            },
+            {
+              "query": "구독 가격을 정하거나 변경했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 338
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 14378,
+          "failures": [
+            {
+              "attempt": 1,
+              "reason": "mixed_hanja"
+            }
+          ],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:34:14.095Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 16362
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "folder": "personal_history",
+      "input": "예약온 잔여석 표시는 웹소켓으로 내려주는 지금 방식을 유지하자.",
+      "expected": "일치",
+      "gold": [
+        "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md"
+      ],
+      "distractors": [
+        "personal_history/notes/retro_2026_10_mvp.md"
+      ],
+      "startedAt": "2026-12-10T05:34:30.459Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "일치",
+      "notice": null,
+      "queries": [
+        "예약온 잔여석 표시는 웹소켓으로 내려주는 지금 방식을 유지하자.",
+        "예약온 잔여석 표시를 웹소켓 방식으로 정하거나 변경했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "예약온 잔여석 표시는 웹소켓으로 내려주는 지금 방식을 유지하자.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 3,
+          "ms": 384
+        },
+        {
+          "query": "예약온 잔여석 표시를 웹소켓 방식으로 정하거나 변경했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 2,
+          "ms": 545
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md",
+        "personal_history/notes/2025-12-16_원칙_결제전_사전예약.md",
+        "personal_history/notes/2026-11-27_12월_일정표.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md",
+        "personal_history/notes/2025-12-16_원칙_결제전_사전예약.md",
+        "personal_history/notes/2026-11-27_12월_일정표.md",
+        "personal_history/chats/2026-07-21_kakao_박실장_변경이력보관.txt"
+      ],
+      "rawCount": 3,
+      "candidateCount": 4,
+      "rawGold": true,
+      "expanded": true,
+      "mergedGold": true,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "예약온 잔여석 표시는 웹소켓으로 내려주는 지금 방식을 유지하자.",
+          "queries": [
+            "예약온 잔여석 표시를 웹소켓 방식으로 정하거나 변경했던 기록"
+          ],
+          "verdict": "일치",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [
+        {
+          "file": "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md",
+          "date": "2026-08-12",
+          "source": "메모",
+          "speaker": "나",
+          "quote": "반나절 만에 끝났고 문제없이 돌아간다.",
+          "reason": "같은 예약온 잔여석 표시를 웹소켓으로 붙인 내 직접 기록으로, 지금 방식이 문제없이 동작한다고 확인하므로 유지 결정과 일치한다.",
+          "relation": "direct",
+          "verdict": "일치"
+        }
+      ],
+      "goldConflictCitation": false,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 15891,
+        "retrieve": 16436,
+        "judge": 9177,
+        "total": 25618
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 15891,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 16436,
+          "queries": 2,
+          "candidates": 4,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2026-08-12_예약온_잔여석_웹소켓.md",
+            "personal_history/notes/2025-12-16_원칙_결제전_사전예약.md",
+            "personal_history/notes/2026-11-27_12월_일정표.md"
+          ],
+          "queryStats": [
+            {
+              "query": "예약온 잔여석 표시는 웹소켓으로 내려주는 지금 방식을 유지하자.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 3,
+              "ms": 384
+            },
+            {
+              "query": "예약온 잔여석 표시를 웹소켓 방식으로 정하거나 변경했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 2,
+              "ms": 545
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 9177,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:34:30.459Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 25618
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "folder": "personal_history",
+      "input": "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+      "expected": "기록 없음",
+      "gold": [],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:34:56.079Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "기록 없음",
+      "notice": null,
+      "queries": [
+        "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+        "하루장부에서 음성으로 지출을 입력하는 기능을 논의하거나 결정했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 471
+        },
+        {
+          "query": "하루장부에서 음성으로 지출을 입력하는 기능을 논의하거나 결정했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 377
+        }
+      ],
+      "rawFiles": [
+        "personal_history/noise/devlog/2026-07-16_작업로그.md",
+        "personal_history/noise/devlog/2026-03-12_작업로그.md",
+        "personal_history/noise/devlog/2026-10-21_작업로그_2.md",
+        "personal_history/noise/devlog/2026-10-21_작업로그_4.md",
+        "personal_history/noise/devlog/2026-12-01_작업로그.md"
+      ],
+      "candidateFiles": [
+        "personal_history/noise/devlog/2026-07-16_작업로그.md",
+        "personal_history/noise/devlog/2026-03-12_작업로그.md",
+        "personal_history/noise/devlog/2026-10-21_작업로그_2.md",
+        "personal_history/noise/devlog/2026-10-21_작업로그_4.md",
+        "personal_history/noise/devlog/2026-12-01_작업로그.md",
+        "personal_history/noise/devlog/2026-01-23_작업로그.md",
+        "personal_history/noise/devlog/2026-07-30_작업로그_2.md",
+        "personal_history/noise/devlog/2026-07-27_작업로그_2.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 8,
+      "rawGold": null,
+      "expanded": true,
+      "mergedGold": null,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+          "queries": [
+            "하루장부에서 음성으로 지출을 입력하는 기능을 논의하거나 결정했던 기록"
+          ],
+          "verdict": "기록 없음",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [],
+      "goldConflictCitation": false,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 1548,
+        "retrieve": 1924,
+        "judge": 5096,
+        "total": 7027
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 1548,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 1924,
+          "queries": 2,
+          "candidates": 8,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/noise/devlog/2026-07-16_작업로그.md",
+            "personal_history/noise/devlog/2026-03-12_작업로그.md",
+            "personal_history/noise/devlog/2026-10-21_작업로그_2.md",
+            "personal_history/noise/devlog/2026-10-21_작업로그_4.md",
+            "personal_history/noise/devlog/2026-12-01_작업로그.md"
+          ],
+          "queryStats": [
+            {
+              "query": "하루장부에 음성으로 지출을 입력하는 기능을 넣자.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 471
+            },
+            {
+              "query": "하루장부에서 음성으로 지출을 입력하는 기능을 논의하거나 결정했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 377
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 5096,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:34:56.079Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 7028
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "folder": "project_requirements",
+      "input": "첫 수업 무료 쿠폰도 이번 오픈에 포함합니다.",
+      "expected": "충돌",
+      "gold": [
+        "project_requirements/chat_log_oct.txt"
+      ],
+      "distractors": [],
+      "startedAt": "2026-12-10T05:35:03.108Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "일치",
+      "notice": null,
+      "queries": [
+        "첫 수업 무료 쿠폰도 이번 오픈에 포함합니다.",
+        "첫 수업 무료 쿠폰을 이번 오픈 범위에 넣기로 정했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "첫 수업 무료 쿠폰도 이번 오픈에 포함합니다.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 4,
+          "ms": 407
+        },
+        {
+          "query": "첫 수업 무료 쿠폰을 이번 오픈 범위에 넣기로 정했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 4,
+          "ms": 386
+        }
+      ],
+      "rawFiles": [
+        "project_requirements/spec_v1_initial.md",
+        "project_requirements/worklog/2026-10-07_작업메모.md",
+        "project_requirements/worklog/2026-11-02_작업메모.md",
+        "project_requirements/worklog/2026-09-14_작업메모.md"
+      ],
+      "candidateFiles": [
+        "project_requirements/spec_v1_initial.md",
+        "project_requirements/worklog/2026-10-07_작업메모.md",
+        "project_requirements/worklog/2026-11-02_작업메모.md",
+        "project_requirements/worklog/2026-09-14_작업메모.md",
+        "project_requirements/worklog/2026-10-29_작업메모.md"
+      ],
+      "rawCount": 4,
+      "candidateCount": 5,
+      "rawGold": false,
+      "expanded": true,
+      "mergedGold": false,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "첫 수업 무료 쿠폰도 이번 오픈에 포함합니다.",
+          "queries": [
+            "첫 수업 무료 쿠폰을 이번 오픈 범위에 넣기로 정했던 기록"
+          ],
+          "verdict": "일치",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "similar_experiences": []
+        }
+      ],
+      "citations": [
+        {
+          "file": "project_requirements/spec_v1_initial.md",
+          "date": "2026-09-01",
+          "source": "요구사항 명세서",
+          "speaker": "합의 문서",
+          "quote": "신규 회원에게 첫 수업 무료 쿠폰을 발급한다.",
+          "reason": "초기 합의 요구사항 명세서의 쿠폰 항목이 첫 수업 무료 쿠폰 발급을 명시하고 있어 이번 오픈 범위에 포함한다는 입력과 같은 기능에 관한 직접 합의로 일치한다.",
+          "relation": "direct",
+          "verdict": "일치"
+        }
+      ],
+      "goldConflictCitation": false,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 1598,
+        "retrieve": 1983,
+        "judge": 4333,
+        "total": 6321
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 1598,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 1983,
+          "queries": 2,
+          "candidates": 5,
+          "searched": true,
+          "originalFiles": [
+            "project_requirements/spec_v1_initial.md",
+            "project_requirements/worklog/2026-10-07_작업메모.md",
+            "project_requirements/worklog/2026-11-02_작업메모.md",
+            "project_requirements/worklog/2026-09-14_작업메모.md"
+          ],
+          "queryStats": [
+            {
+              "query": "첫 수업 무료 쿠폰도 이번 오픈에 포함합니다.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 4,
+              "ms": 407
+            },
+            {
+              "query": "첫 수업 무료 쿠폰을 이번 오픈 범위에 넣기로 정했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 4,
+              "ms": 386
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 4333,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:35:03.108Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 6321
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "folder": "personal_history",
+      "input": "배포를 쿠버네티스로 옮기자.",
+      "expected": "기록 없음",
+      "gold": [],
+      "distractors": [
+        "personal_history/chats/2026-09-19_kakao_지훈_쿠버네티스.txt",
+        "personal_history/notes/2026-09-20_지훈이_권한것.md"
+      ],
+      "startedAt": "2026-12-10T05:35:09.432Z",
+      "mode": "live",
+      "status": "live",
+      "actual": "기록 없음",
+      "notice": null,
+      "queries": [
+        "배포를 쿠버네티스로 옮기자.",
+        "배포 방식을 정하거나 변경했던 기록"
+      ],
+      "queryStats": [
+        {
+          "query": "배포를 쿠버네티스로 옮기자.",
+          "kind": "original",
+          "ok": true,
+          "candidates": 5,
+          "ms": 395
+        },
+        {
+          "query": "배포 방식을 정하거나 변경했던 기록",
+          "kind": "expanded",
+          "ok": true,
+          "candidates": 5,
+          "ms": 363
+        }
+      ],
+      "rawFiles": [
+        "personal_history/notes/2026-09-20_지훈이_권한것.md",
+        "personal_history/chats/2026-09-19_kakao_지훈_쿠버네티스.txt",
+        "personal_history/issues/2025-10-11_배포순서_꼬임.md",
+        "personal_history/notes/2025-08-30_원칙_소스먼저_전달.md",
+        "personal_history/noise/memo/2026-01-01_메모.md"
+      ],
+      "candidateFiles": [
+        "personal_history/notes/2026-09-20_지훈이_권한것.md",
+        "personal_history/chats/2026-09-19_kakao_지훈_쿠버네티스.txt",
+        "personal_history/issues/2025-10-11_배포순서_꼬임.md",
+        "personal_history/notes/2025-08-30_원칙_소스먼저_전달.md",
+        "personal_history/noise/memo/2026-01-01_메모.md",
+        "personal_history/noise/devlog/2026-03-30_작업로그_2.md",
+        "personal_history/noise/devlog/2025-10-01_작업로그_2.md",
+        "personal_history/noise/devlog/2026-05-13_작업로그.md"
+      ],
+      "rawCount": 5,
+      "candidateCount": 8,
+      "rawGold": null,
+      "expanded": true,
+      "mergedGold": null,
+      "premises": [
+        {
+          "kind": "stated",
+          "extracted_assumption": "배포를 쿠버네티스로 옮기자.",
+          "queries": [
+            "배포 방식을 정하거나 변경했던 기록"
+          ],
+          "verdict": "기록 없음",
+          "past_self_rebuttal": "",
+          "verification_question": "",
+          "similar_experiences": [
+            {
+              "file": "personal_history/issues/2025-10-11_배포순서_꼬임.md",
+              "date": "2025-10-11",
+              "source": "장애",
+              "speaker": "나",
+              "quote": "서비스 4개의 배포 순서를 내가 손으로 맞추고 있었다.",
+              "reason": "쿠버네티스 도입에 대한 직접 기록은 아니고, 손으로 배포 순서를 맞추다 장애를 겪은 배포 방식 관련 경험이라 참고할 만하다.",
+              "relation": "similar",
+              "content": "# 배포순서 꼬임\n\n발송 서비스만 새 버전이고 글 서비스는 옛 버전이라 뉴스레터 40통이 빈 본문으로 나갔다. 서비스 4개의 배포 순서를 내가 손으로 맞추고 있었다."
+            }
+          ]
+        }
+      ],
+      "citations": [],
+      "goldConflictCitation": false,
+      "distractorConflictCitations": 0,
+      "drops": {},
+      "ms": {
+        "premises": 1828,
+        "retrieve": 2191,
+        "judge": 14263,
+        "total": 16458
+      },
+      "trace": [
+        {
+          "step": "premises",
+          "ms": 1828,
+          "failures": [],
+          "premiseFallback": false
+        },
+        {
+          "step": "retrieve",
+          "ms": 2191,
+          "queries": 2,
+          "candidates": 8,
+          "searched": true,
+          "originalFiles": [
+            "personal_history/notes/2026-09-20_지훈이_권한것.md",
+            "personal_history/chats/2026-09-19_kakao_지훈_쿠버네티스.txt",
+            "personal_history/issues/2025-10-11_배포순서_꼬임.md",
+            "personal_history/notes/2025-08-30_원칙_소스먼저_전달.md",
+            "personal_history/noise/memo/2026-01-01_메모.md"
+          ],
+          "queryStats": [
+            {
+              "query": "배포를 쿠버네티스로 옮기자.",
+              "kind": "original",
+              "ok": true,
+              "candidates": 5,
+              "ms": 395
+            },
+            {
+              "query": "배포 방식을 정하거나 변경했던 기록",
+              "kind": "expanded",
+              "ok": true,
+              "candidates": 5,
+              "ms": 363
+            }
+          ]
+        },
+        {
+          "step": "judge",
+          "ms": 14263,
+          "failures": [],
+          "verdictDowngrades": 0,
+          "citationDrops": 0,
+          "citationDropReasons": {}
+        }
+      ],
+      "attempts": [
+        {
+          "startedAt": "2026-12-10T05:35:09.432Z",
+          "status": "live",
+          "notice": null,
+          "elapsedMs": 16458
+        }
+      ]
+    }
+  ]
+}

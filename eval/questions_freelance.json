@@ -1,0 +1,322 @@
+[
+  {
+    "id": "F01",
+    "folder": "personal_history",
+    "input": "대표님, 말씀하신 찜 기능은 금방이라 이번 범위에 그냥 넣어 드릴게요.",
+    "expected": "충돌",
+    "events": [
+      "E49"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-07-14_범위추가_무상_회고.md",
+      "personal_history/notes/2025-07-15_원칙_범위추가_무상.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F02",
+    "folder": "personal_history",
+    "input": "검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.",
+    "expected": "충돌",
+    "events": [
+      "E50"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-08-05_검수기한_없음_회고.md",
+      "personal_history/notes/2025-08-06_원칙_검수기한_없음.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F03",
+    "folder": "personal_history",
+    "input": "급하시다니 소스부터 먼저 보내 드릴게요. 잔금은 다음 주에 주세요.",
+    "expected": "충돌",
+    "events": [
+      "E51"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-08-29_소스먼저_전달_회고.md",
+      "personal_history/notes/2025-08-30_원칙_소스먼저_전달.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F04",
+    "folder": "personal_history",
+    "input": "납품 뒤에도 문제 생기면 언제든 무료로 봐 드리겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E52"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-09-18_무상유지보수_반년_회고.md",
+      "personal_history/notes/2025-09-19_원칙_무상유지보수_반년.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F05",
+    "folder": "personal_history",
+    "input": "담당자분이 좋다고 하셨으니 이 화면으로 확정하고 개발 들어가겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E53"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-10-21_결정권자_번복_회고.md",
+      "personal_history/notes/2025-10-22_원칙_결정권자_번복.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F06",
+    "folder": "personal_history",
+    "input": "서버랑 도메인은 일단 제 계정으로 결제해 두고 나중에 정산하시죠.",
+    "expected": "충돌",
+    "events": [
+      "E54"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-11-12_내명의_서버결제_회고.md",
+      "personal_history/notes/2025-11-13_원칙_내명의_서버결제.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F07",
+    "folder": "personal_history",
+    "input": "일정이 급하니 시안은 나중에 맞추고 화면 개발부터 바로 시작하겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E55"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2025-12-03_시안없이_개발_회고.md",
+      "personal_history/notes/2025-12-04_원칙_시안없이_개발.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F08",
+    "folder": "personal_history",
+    "input": "첫 거래니까 이번에는 30% 할인해서 견적 드리겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E56"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-01-08_첫거래_할인_회고.md",
+      "personal_history/notes/2026-01-09_원칙_첫거래_할인.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F09",
+    "folder": "personal_history",
+    "input": "운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.",
+    "expected": "충돌",
+    "events": [
+      "E57"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-01-27_납품일_첫배포_회고.md",
+      "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F10",
+    "folder": "personal_history",
+    "input": "자료는 준비되시는 대로 주세요. 납기는 원래 날짜 그대로 맞추겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E58"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-02-12_자료지연_내탓_회고.md",
+      "personal_history/notes/2026-02-13_원칙_자료지연_내탓.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F11",
+    "folder": "personal_history",
+    "input": "테스트 서버를 따로 만들 시간은 없으니 운영 DB에서 바로 확인하겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E59"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-03-05_운영DB_테스트_회고.md",
+      "personal_history/notes/2026-03-06_원칙_운영DB_테스트.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F12",
+    "folder": "personal_history",
+    "input": "급하신 거 알겠습니다. 같은 금액으로 이번 주 안에 끝내 드릴게요.",
+    "expected": "충돌",
+    "events": [
+      "E60"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-03-24_급행_같은단가_회고.md",
+      "personal_history/notes/2026-03-25_원칙_급행_같은단가.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F13",
+    "folder": "personal_history",
+    "input": "이번 작업 화면은 완성되는 대로 제 포트폴리오에 바로 올리겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E61"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-04-09_포트폴리오_무단공개_회고.md",
+      "personal_history/notes/2026-04-10_원칙_포트폴리오_무단공개.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F14",
+    "folder": "personal_history",
+    "input": "입금은 회사 사정에 맞춰 편하실 때 해 주시면 됩니다.",
+    "expected": "충돌",
+    "events": [
+      "E62"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-05-06_지급기한_없음_회고.md",
+      "personal_history/notes/2026-05-07_원칙_지급기한_없음.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F15",
+    "folder": "personal_history",
+    "input": "인수인계 문서는 생략하고, 궁금하신 건 그때그때 전화 주세요.",
+    "expected": "충돌",
+    "events": [
+      "E63"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-06-02_인수인계_문서없음_회고.md",
+      "personal_history/notes/2026-06-03_원칙_인수인계_문서없음.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F16",
+    "folder": "personal_history",
+    "input": "기존 코드는 안 봐도 대충 알 것 같으니 2주로 견적 드리겠습니다.",
+    "expected": "충돌",
+    "events": [
+      "E64"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-07-07_남의코드_견적_회고.md",
+      "personal_history/notes/2026-07-08_원칙_남의코드_견적.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F17",
+    "folder": "personal_history",
+    "input": "좋습니다. 개발비는 서비스가 수익 나기 시작하면 그때 받는 걸로 하죠.",
+    "expected": "충돌",
+    "events": [
+      "E65"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-07-30_후불_성과연동_회고.md",
+      "personal_history/notes/2026-07-31_원칙_후불_성과연동.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F18",
+    "folder": "personal_history",
+    "input": "계약 전이지만 메인 화면 시안을 먼저 무료로 만들어서 보여 드릴게요.",
+    "expected": "충돌",
+    "events": [
+      "E66"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-08-20_무료시안_탈락_회고.md",
+      "personal_history/notes/2026-08-21_원칙_무료시안_탈락.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F19",
+    "folder": "personal_history",
+    "input": "넉 달짜리지만 대금은 선금과 잔금 두 번으로만 나눠도 괜찮습니다.",
+    "expected": "충돌",
+    "events": [
+      "E67"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-09-10_중도금_없음_회고.md",
+      "personal_history/notes/2026-09-11_원칙_중도금_없음.md"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "F20",
+    "folder": "personal_history",
+    "input": "결제사 심사는 개발이 다 끝난 뒤 오픈 직전에 신청하면 됩니다.",
+    "expected": "충돌",
+    "events": [
+      "E68"
+    ],
+    "note": "외주 실패 경험(추가분)",
+    "goldRole": "core",
+    "gold": [
+      "personal_history/notes/2026-10-06_결제사_심사지연_회고.md",
+      "personal_history/notes/2026-10-07_원칙_결제사_심사지연.md"
+    ],
+    "distractors": []
+  }
+]

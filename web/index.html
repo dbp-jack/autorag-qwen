@@ -77,15 +77,12 @@ details{border:1px solid var(--line);border-radius:9px;background:#fcfdff;margin
 .result-notice{background:#fffbeb;color:#805014;border:1px solid #eedcaf;border-radius:8px;padding:12px 15px;margin:8px 0 14px}
 .saved-link{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:13px 18px;margin-top:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.saved-link span{font-size:18px;font-weight:600}.saved-link a{color:var(--indigo);font-size:18px;font-weight:650;text-underline-offset:3px}
 .saved-case{max-width:900px;margin:22px auto 50px}.saved-panel blockquote{margin:6px 0 18px}.saved-panel h2{margin:10px 0 5px}.saved-panel h3{font-size:19px;margin:18px 0 7px}.saved-panel details>p{margin:10px 0}.saved-panel li{margin-bottom:8px}.run-meta{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:18px;color:var(--muted)}
-.performance,.case-metrics{display:grid;align-items:center;border:1px solid #d7ddf1;border-radius:12px;background:linear-gradient(110deg,#f0f2ff,#fff 60%);margin:0 0 18px;padding:16px 18px;gap:16px}
-.performance{grid-template-columns:auto repeat(3,1fr) auto}.case-metrics{grid-template-columns:repeat(3,1fr)}
-.performance small,.case-metrics small{display:block;font-size:18px;color:var(--muted)}.performance strong,.case-metrics strong{display:block;font-size:23px;letter-spacing:-.04em;line-height:1.35;font-variant-numeric:tabular-nums}.case-metrics strong{font-size:30px}.case-metrics i{font:normal 18px sans-serif;color:var(--muted)}.performance a{color:var(--indigo);font-weight:650;font-size:18px;text-underline-offset:4px}
-.performance>div:not(:first-child){padding-left:16px;border-left:1px solid var(--line)}
+.case-metrics{display:grid;align-items:center;border:1px solid #d7ddf1;border-radius:12px;background:linear-gradient(110deg,#f0f2ff,#fff 60%);margin:0 0 18px;padding:16px 18px;gap:16px}
+.case-metrics{grid-template-columns:repeat(3,1fr)}
+.case-metrics small{display:block;font-size:18px;color:var(--muted)}.case-metrics strong{display:block;font-size:23px;letter-spacing:-.04em;line-height:1.35;font-variant-numeric:tabular-nums}.case-metrics strong{font-size:30px}.case-metrics i{font:normal 18px sans-serif;color:var(--muted)}
 #runNumbers{font-weight:600;font-size:18px;padding:8px 12px;border-radius:7px;margin-bottom:14px;color:#414579;background:#f1f3ff}
 .feedback{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:14px;padding-top:10px;font-size:18px;color:var(--muted)}.feedback button{font-size:18px;font-weight:600;color:#473cac;border:1px solid #c5c9e8;border-radius:6px;background:white;padding:6px 10px}.feedback button:hover{background:var(--pale)}
-@media(max-width:850px){.performance{grid-template-columns:repeat(3,1fr);gap:10px}.perf-title{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}.performance a{grid-column:1/-1}.performance>div:not(:first-child){padding-left:0;border:0}}
-@media(max-width:480px){.performance,.case-metrics{padding:12px;gap:9px}.performance strong,.case-metrics strong{font-size:20px}.performance small,.case-metrics small{font-size:18px}}
-.measure-note{grid-column:1/-1;margin:0;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:8px 0 0}.measure-note summary{font-size:18px;color:var(--muted)}.measure-note p{margin-top:6px}
+@media(max-width:480px){.case-metrics{padding:12px;gap:9px}.case-metrics strong{font-size:20px}.case-metrics small{font-size:18px}}
 .case-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:16px}.case-actions .primary{margin:0;text-decoration:none;font-size:18px}.example-action{font-size:18px;color:#463bad;text-underline-offset:3px;text-decoration:underline;padding:5px 0}.project-actions #demo{order:-1}
 .reply-card .case-bridge{margin:14px 0 0;padding-left:12px;border-left:2px solid #a5a4ef}.case-bridge span{display:block;font-size:18px;color:var(--muted)}.case-bridge q{font-size:18px}.saved-panel .case-metrics{margin:15px 0 16px;padding:12px 14px}.saved-panel .case-metrics strong{font-size:clamp(18px,2vw,23px)}.saved-panel .markrow{justify-content:flex-start;gap:8px}
 .saved-panel details[data-file] summary:after{content:"원문 펼치기";display:block;margin-top:5px;font-size:18px;color:#493cb1}.saved-panel details[data-file][open] summary:after{content:"원문 접기"}.saved-panel details[data-file][open] summary .cite{display:none}
@@ -131,54 +128,66 @@ details{border:1px solid var(--line);border-radius:9px;background:#fcfdff;margin
 .source-more{margin-top:12px}.source-more summary{font-size:18px}
 small{font-size:18px}
 @media(max-width:640px){.statement-verdict{padding:16px}.statement-verdict .sentence-verdict{font-size:32px}.choose .section-heading{padding-right:0}.choose .actionrow{position:static}}
+.evaluation-details{margin:12px 0 0;padding:10px 0 0;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
+.evaluation-details summary{color:var(--indigo);font-weight:600}
+.evaluation-details dl{margin:12px 0}
+.evaluation-details dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.evaluation-details dd{margin:0;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.evaluation-details p,.evaluation-details a{display:block;margin:10px 0 0;font-size:18px}
+.guidance{margin:16px 0 20px;padding:16px;border:1px solid var(--line);border-radius:12px;background:white}
+.guidance h3{margin:0 0 12px;font-size:20px}.decision-flow{list-style:none;display:grid;gap:0;margin:0;padding:0}
+.decision-flow li{position:relative;margin-left:5px;padding:0 0 13px 18px;border-left:2px solid #ccd5db;min-width:0;overflow-wrap:anywhere}
+.decision-flow li:before{content:"";position:absolute;left:-5px;top:5px;background:#667688;width:8px;height:8px;border-radius:50%}
+.decision-flow li:last-child{padding-bottom:0;border-left-color:transparent}.decision-flow li:last-child:before{background:#3934aa}
+.decision-flow b{font-size:18px}.decision-flow p,.code-guide p{margin:3px 0;font-size:18px;line-height:1.45}.decision-flow small{color:var(--muted);font-size:15px}
+.workgrid > *{min-width:0}.code-guide{margin-top:12px}.code-guide pre{max-width:100%;overflow-x:auto;padding:12px;background:#f3f5f9;font-size:15px}
 </style></head><body>
 <header><div class="wrap top">
-  <button id="brand" class="brand" aria-label="갈피 로고 · 온보딩으로 돌아가기"><i class="brandmark" aria-hidden="true"></i>갈피<span class="brand-sub">기록 대조 에이전트</span></button>
+  <button id="brand" class="brand" aria-label="갈피 첫 화면으로 돌아가기"><i class="brandmark" aria-hidden="true"></i>갈피<span class="brand-sub">기록 대조 에이전트</span></button>
   <div class="partners" aria-label="사용 기술"><span class="autorag"><img alt="" src="data:image/png;base64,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">AutoRAG</span><span class="cross" aria-hidden="true">×</span><img class="ali" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTUuOTMgMzcuMjgiIGZpbGw9IiNmZjZhMDAiIGhlaWdodD0iMTYiPjxyZWN0IHg9IjE5Ljk0IiB5PSIxNi4zIiB3aWR0aD0iMTkuOTIiIGhlaWdodD0iNC40OSI+PC9yZWN0PjxwYXRoIGQ9Ik00OS44NCwwSDM2LjY2bDMuMTgsNC41LDkuNjEsM2E0LjE1LDQuMTUsMCwwLDEsMi45LDRWMjUuODRoMGE0LjE3LDQuMTcsMCwwLDEtMi45LDRsLTkuNjEsMi45NC0zLjE4LDQuNUg0OS44NGE5Ljk0LDkuOTQsMCwwLDAsOS45NS0xMFYxMEExMCwxMCwwLDAsMCw0OS44NCwwWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xMCwwSDIzLjE0TDIwLDQuNWwtOS42MSwzYTQuMTYsNC4xNiwwLDAsMC0yLjkxLDRWMjUuODRoMGE0LjE4LDQuMTgsMCwwLDAsMi45MSw0TDIwLDMyLjc4bDMuMTgsNC41SDEwYTEwLDEwLDAsMCwxLTEwLTEwVjEwQTEwLDEwLDAsMCwxLDEwLDBaIj48L3BhdGg+PHBhdGggZD0iTTIyMS4xOSwyNmE1LjkxLDUuOTEsMCwwLDEtMTEuODEsMFYxMS43OGE1LjkxLDUuOTEsMCwwLDEsMTEuODEsMFYxMmg0LjUydi0uMTdhMTAuNDMsMTAuNDMsMCwwLDAtMjAuODUsMFYyNmExMC40MiwxMC40MiwwLDAsMCwyMC44NCwwdi0uMTloLTQuNTJaIj48L3BhdGg+PHBhdGggZD0iTTI0NC42NywxMC42OWE4LjkyLDguOTIsMCwwLDAtOSw4LjQ1djguNzNhOSw5LDAsMCwwLDE3LjkxLDBWMTkuMTNBOC45LDguOSwwLDAsMCwyNDQuNjcsMTAuNjlabTQuNDMsMTYuNjdhNC40Myw0LjQzLDAsMSwxLTguODYsMFYxOS42NWE0LjQzLDQuNDMsMCwxLDEsOC44NiwwWiI+PC9wYXRoPjxyZWN0IHg9IjIyNy45NSIgeT0iMS40OCIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIzNC4yOCI+PC9yZWN0PjxyZWN0IHg9IjEwMy44MSIgeT0iMTAuNjkiIHdpZHRoPSI0LjUiIGhlaWdodD0iMjUuMDciPjwvcmVjdD48cmVjdCB4PSI5NC44MSIgeT0iMS40OCIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIzNC4yOCI+PC9yZWN0PjxwYXRoIGQ9Ik04My40NSwxLjQ4SDc3LjlMNjguOCwzNS43MXYwaDQuNDlsMi40Mi05LjEsMTAsMCwyLjQxLDl2MGg0LjQ5TDgzLjQ1LDEuNVptMSwyMC43Mkg3Ni44OUw4MC42Nyw4WiI+PC9wYXRoPjxwYXRoIGQ9Ik0yNzAuMjcsMjcuODNhNC40NCw0LjQ0LDAsMSwxLTguODgsMFYxMC42OWgtNC41MVYyOC41N0E3Ljc2LDcuNzYsMCwwLDAsMjY2Ljk0LDM2YTYuMjEsNi4yMSwwLDAsMCwxLjI0LS41MSw3LjcsNy43LDAsMCwwLDEuODctMS4zNWwuMi0uMTl2MS44NGg0LjU0VjEwLjY5aC00LjUyWiI+PC9wYXRoPjxyZWN0IHg9IjEwMy44MSIgeT0iMS40OCIgd2lkdGg9IjQuNSIgaGVpZ2h0PSI0LjUxIj48L3JlY3Q+PHBhdGggZD0iTTEyMi45MywxMC42NmE3LjcyLDcuNzIsMCwwLDAtNS40MiwyLjIybC0uMTkuMTlWMS40OGgtNC41MVYzNS43Nmg0LjUxVjMzLjkybC4xOS4xOWE3Ljc2LDcuNzYsMCwwLDAsMTMuMTgtNS41NFYxOC40MkE3Ljc3LDcuNzcsMCwwLDAsMTIyLjkzLDEwLjY2Wm0zLjMxLDguNTh2OC41MWE0LjQ1LDQuNDUsMCwxLDEtOC45LDBWMTkuMjRhNC40NSw0LjQ1LDAsMSwxLDguOSwwWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xNjQuODksMTAuNjZhNy43Miw3LjcyLDAsMCwwLTUuNDMsMi4yMmwtLjE5LjE5VjEuNDhoLTQuNVYzNS43Nmg0LjVWMzMuOTJsLjE5LjE5YTcuNzYsNy43NiwwLDAsMCwxMy4xOC01LjU0VjE4LjQyQTcuNzcsNy43NywwLDAsMCwxNjQuODksMTAuNjZabTMuMyw4LjU4djguNWE0LjQ1LDQuNDUsMCwxLDEtOC45LDB2LTguNWE0LjQ1LDQuNDUsMCwxLDEsOC45LDBaIj48L3BhdGg+PHBhdGggZD0iTTI5MS40MiwxLjQ4VjEzLjA3bC0uMTktLjE5YTcuNzUsNy43NSwwLDAsMC0xMy4xOCw1LjU0VjI4LjZhNy43Niw3Ljc2LDAsMCwwLDEzLjE4LDUuNTFsLjE5LS4xOXYxLjg0aDQuNTFWMS40OFptMCwxNy43NnY4LjVhNC40NSw0LjQ1LDAsMSwxLTguOSwwdi04LjVhNC40NSw0LjQ1LDAsMSwxLDguOSwwWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTEuNTMsMTkuMTdhNy41MSw3LjUxLDAsMCwwLS4wOS0uODhsMC0uMTJhOS4yLDkuMiwwLDAsMC0xLjU0LTMuNzYsOC43OSw4Ljc5LDAsMCwwLTYuNjktMy43M2wtLjUyLDBBOSw5LDAsMCwwLDEzMy44MywxOHYwaDQuNDJ2MGE0LjQ1LDQuNDUsMCwwLDEsNC4zNS0zLjU5QTQuNDYsNC40NiwwLDAsMSwxNDcsMTguNjl2Mi4xaC02LjM5YTcuNzUsNy43NSwwLDAsMC0yLDE1LjI1bC4xMiwwLC40My4xLjU0LjA4aC4xMWExMC45LDEwLjksMCwwLDAsMS4xNy4wNiw4LjUsOC41LDAsMCwwLDIuNzEtLjM5LDcuNjEsNy42MSwwLDAsMCwzLjA3LTEuODVsLjItLjE5djEuODRoNC41di0zaDBabS0xMC4wNiw1SDE0N3YzLjE3YTUsNSwwLDAsMS00LjA5LDQuOTIsNC40Nyw0LjQ3LDAsMCwxLTEsLjEyLDQuNTIsNC41MiwwLDAsMS0yLjI4LS42NCw0Ljc5LDQuNzksMCwwLDEtLjU4LS4zNyw0LjUsNC41LDAsMCwxLS42OS0uNjlsLS4wNS0uMDZhNCw0LDAsMCwxLDMuMTktNi40NVoiPjwvcGF0aD48cGF0aCBkPSJNMTkzLjU0LDE5LjE5YTcuNTEsNy41MSwwLDAsMC0uMDktLjg4bDAtLjEyYTkuMTYsOS4xNiwwLDAsMC0xLjU0LTMuNzUsOC44NSw4Ljg1LDAsMCwwLTYuNjktMy43NGgtLjUyQTksOSwwLDAsMCwxNzUuODQsMTh2MGg0LjQxdjBhNC40Myw0LjQzLDAsMCwxLDguNzguNjh2Mi4xaC02LjRhNy43NSw3Ljc1LDAsMCwwLTEuOTUsMTUuMjVsLjEyLDAsLjQzLjEuNTQuMDhoLjExYTEwLjgyLDEwLjgyLDAsMCwwLDEuMTcuMDcsOC41LDguNSwwLDAsMCwyLjcxLS4zOSw3Ljg0LDcuODQsMCwwLDAsMy4wNy0xLjg1bC4yLS4xOXYxLjg0aDQuNXYtM2gwWm0tMTAuMDYsNUgxODlWMjcuNGE1LDUsMCwwLDEtNC4wOSw0LjkyLDQuNDcsNC40NywwLDAsMS0xLC4xMiw0LjUyLDQuNTIsMCwwLDEtMi4yOC0uNjQsMy44MiwzLjgyLDAsMCwxLS41OC0uMzcsNC41Nyw0LjU3LDAsMCwxLS43LS42OWwwLS4wNmEzLjk0LDMuOTQsMCwwLDEtLjgzLTIuNDJBNCw0LDAsMCwxLDE4My40OCwyNC4yM1oiPjwvcGF0aD48L3N2Zz4=" alt="Alibaba Cloud"></div>
 </div></header>
 <main class="wrap">
 <section id="landing">
   <div class="hero">
     <div class="lead">
-      <div class="kicker"><i></i> 외주로 일하면서 자기 제품도 만드는 1인 개발자</div>
+      <div class="kicker"><i></i> 외주와 내 제품을 함께 만드는 1인 개발자를 위해</div>
       <h1>이번 외주,<br><em>계약서 없이 시작해도 될까?</em></h1>
-      <p>지난번에는 계약서 없이 시작했다가 잔금을 두 달째 받지 못했습니다. 갈피는 그때 남긴 회고와 원칙을 찾아, 이번에 착수하기 전에 확인할 조건을 짚어줍니다.</p>
+      <p>지난번엔 아는 사람의 일을 먼저 시작했다가 잔금이 두 달 밀렸습니다. 그때 내가 정한 착수 조건을 이번 의뢰에도 지키고 있을까요? 결정 한 문장을 적으면 그 조건을 담은 회고와 원칙을 찾아줍니다.</p>
     </div>
     <div class="preview reply-card">
       <div class="preview-top"><b id="heroLabel">내가 내리려는 결정</b><span id="previewFolder"></span></div>
       <div class="preview-body"><blockquote id="heroInput"></blockquote>
-        <p class="case-bridge" id="caseBridge"><span>이 상황에서 실제로 대조한 문장</span><q>친한 형 부탁이라 계약서 없이 일단 시작할게.</q></p>
-        <div id="evaluation" class="evaluation" hidden></div>
-        <div class="case-actions"><a id="savedOpen" class="primary" href="#a11">실제 착수 사례 · 저장 결과 보기 →</a><button id="demo" class="example-action">답장 예시 리포트 보기</button></div>
+        <p class="evaluation">합성 기록 평가 · 28문항 실시간 판정, 26문항 정답</p>
+        <div class="case-actions"><a id="savedOpen" class="primary" href="#a11">계약서 사례의 저장 결과 보기 →</a><button id="demo" class="example-action">합의 대조 예시 보기</button></div>
       </div>
     </div>
   </div>
 
   <section class="choose" aria-labelledby="chooseTitle">
-    <div class="section-heading"><div><span class="over">WORKSPACE</span><h2 id="chooseTitle">어떤 기록과 대조할까요?</h2></div></div>
+    <div class="section-heading"><div><h2 id="chooseTitle">어떤 기록과 대조할까요?</h2></div></div>
     <div class="modegrid">
-      <button class="mode" data-folder="personal_history" aria-pressed="true"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h5c2 0 3 .5 4 2 1-1.5 2-2 4-2h5v15h-5c-2 0-3 .5-4 2-1-1.5-2-2-4-2H3z M12 6v15"/></svg></span><span class="mode-info"><b>내가 겪고 정한 것</b><span>수주와 착수 조건을 내 작업 원칙에 비추고, 기술 선택에는 내 제품에서 얻은 경험을 참고합니다.</span><small data-count="personal_history"></small></span><i class="radio"></i></button>
-      <button class="mode" data-folder="project_requirements" aria-pressed="false"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l2 2h10v12H3z M3 10h18"/></svg></span><span class="mode-info"><b>내가 클라이언트와 약속한 것</b><span>예약온의 명세와 회의록, 대화를 찾아 이번 견적에 포함된 작업을 확인합니다.</span><small data-count="project_requirements"></small></span><i class="radio"></i></button>
+      <button class="mode" data-folder="personal_history" aria-pressed="true"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h5c2 0 3 .5 4 2 1-1.5 2-2 4-2h5v15h-5c-2 0-3 .5-4 2-1-1.5-2-2-4-2H3z M12 6v15"/></svg></span><span class="mode-info"><b>내 경험과 착수 원칙</b><span>계약서, 선금, 작업 범위에 대해 지난 외주에서 내가 정한 조건을 확인합니다.</span><small data-count="personal_history"></small></span><i class="radio"></i></button>
+      <button class="mode" data-folder="project_requirements" aria-pressed="false"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l2 2h10v12H3z M3 10h18"/></svg></span><span class="mode-info"><b>예약온에서 합의한 조건</b><span>취소 기한처럼 처음 정한 조건이 이후 대화에서 어떻게 바뀌었는지 확인합니다.</span><small data-count="project_requirements"></small></span><i class="radio"></i></button>
     </div>
-    <div class="actionrow"><button class="primary" id="start">선택한 폴더로 시작하기 <span aria-hidden="true">→</span></button></div>
+    <div class="actionrow"><button class="primary" id="start">선택한 기록으로 대조하기 <span aria-hidden="true">→</span></button></div>
   </section>
-  <div class="process" aria-label="작동 원리"><article><small>QWEN</small><b>결정과 전제 추출</b><p>답장에서 계약 범위와 착수 조건을 짚습니다.</p></article><article><small>AUTORAG AGENT</small><b>과거 기록 검색</b><p>선택한 폴더에서 관련 기록을 찾습니다.</p></article><article><small>QWEN</small><b>판정과 출처 확인</b><p>충돌·일치·기록 없음과 원문을 보여줍니다.</p></article></div>
+  <div class="process" aria-label="작동 원리"><article><small>QWEN</small><b>결정에서 조건 찾기</b><p>하려는 결정에서 비용·일정·작업 범위에 관한 가정을 찾습니다.</p></article><article><small>AUTORAG AGENT</small><b>과거 기록 검색</b><p>선택한 폴더에서 같은 조건을 다룬 회고나 합의 문장을 찾습니다.</p></article><article><small>QWEN</small><b>착수 전 확인할 점</b><p>결정과 기록이 어긋나면 원문을 인용하고, 시작 전에 확인할 질문을 제시합니다.</p></article></div>
 </section>
 <section id="savedCase" class="saved-case" hidden aria-labelledby="savedTitle">
-    <div class="crumb"><button id="savedBack">온보딩</button><span>/</span>저장된 실행 결과</div>
+    <div class="crumb"><button id="savedBack">첫 화면</button><span>/</span>저장된 실행 결과</div>
     <div class="workhead"><div><h1 id="savedTitle" tabindex="-1">계약서 없이 착수해도 될까요?</h1></div><span class="tag">저장된 실행 결과</span></div>
     <div class="panel saved-panel"><section class="case-decision" aria-label="입력과 판정">
-      <div class="over">개발자가 착수 전에 대조한 문장</div><blockquote>“<span id="savedInput">친한 형 부탁이라 계약서 없이 일단 시작할게.</span>”</blockquote>
+      <div class="over">착수 전에 적은 문장</div><blockquote>“<span id="savedInput">친한 형 부탁이라 계약서 없이 일단 시작할게.</span>”</blockquote>
       <div class="markrow"><b>Qwen 판정</b><span class="badge">충돌</span></div>
       <h2>계약과 선금이 먼저라는 내 원칙에 어긋납니다.</h2><p>이번에는 작업 범위를 계약서에 적고, 선금 30% 입금을 확인한 뒤 시작할 수 있을까요?</p>
+      <div id="savedGuidance"></div>
       <div class="case-metrics" aria-label="A11 한 건의 실행 기록">
         <div><small>정답표의 근거 파일</small><strong>2개 모두 인용</strong></div>
         <div><small>검색어 확장 전 → 후</small><strong>후보 8 → 38개</strong></div>
-        <div><small>이 문장 판정까지</small><strong>40.963 <i>초</i></strong></div>
+        <div><small>대조에 걸린 시간</small><strong>40.963 <i>초</i></strong></div>
       </div>
-      <div class="case-study"><b>개선 전 저장된 평가 · 28문항 중 3문항 판정</b><p>충돌 2문항 모두 발견 · 비충돌 1문항에 잘못 경고</p></div>
       </section><section class="case-sources"><h3>판정에 인용된 원문</h3><details data-file="personal_history/notes/2026-02-28_원칙_계약서와_선금.md"><summary>계약서와 선금에 관한 원칙<span class="meta">2026-02-28 · 원칙 · 나</span><q class="cite">누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다.</q></summary><div class="original">원칙 15. <mark>누구의 일이든 계약서와 선금 30% 없이는 시작하지 않는다.</mark> 아는 사이일수록 더.</div><small>2026-02-28_원칙_계약서와_선금.md</small></details><details data-file="personal_history/notes/2026-02-27_잔금_미수.md"><summary>잔금 미수<span class="meta">2026-02-27 · 회고 · 나</span><q class="cite">동창 가게 홈페이지 잔금 100만원을 두 달째 못 받았다.</q></summary><div class="original"><mark>동창 가게 홈페이지 잔금 100만원을 두 달째 못 받았다.</mark> 계약서가 없으니 범위도, 기한도 근거가 없다. 받을 말이 없다.</div><small>2026-02-27_잔금_미수.md</small></details>
-      </section><details class="case-limit"><summary>모델이 추출한 전제 2개와 해석의 한계</summary>
+      </section><details class="case-limit"><summary>이전 모델이 이 문장에서 추론한 내용 보기</summary>
         <ol><li>친한 형이라는 신뢰만으로 구두 합의해도 이 외주의 작업 범위와 대금·지급 시점이 처음 약속 그대로 끝까지 유지된다. <b>· 충돌</b></li><li>계약서 없이 일단 시작해도 이 외주가 예정된 기간 안에 끝나서 내 제품 개발 일정을 잡아먹지 않는다. <b>· 충돌</b></li></ol>
         <p>5월 14일 결제 화면 분쟁과 2월의 잔금 미수가 같은 의뢰였는지는 기록으로 확인되지 않습니다. 결제 화면 분쟁은 2월 28일 원칙을 적은 뒤의 일입니다.</p>
         <p>두 번째 전제의 제품 일정 지연은 모델이 추론한 내용입니다. 입력에는 일정 언급이 없고, 외주 세 건을 병행했던 회고는 간접 근거입니다.</p>
@@ -187,24 +196,30 @@ small{font-size:18px}
     </div>
 </section>
 <section id="workspace" hidden>
-  <div class="crumb"><button id="again">온보딩</button><span>/</span>워크스페이스</div>
-  <div class="workhead"><div><h1 id="workTitle" tabindex="-1">기록 대조 워크스페이스</h1><p id="hint"></p></div><span class="tag" id="connection"></span></div>
-  <div class="toolbar" id="toolbar"><label for="folders"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l2 2h10v12H3z M3 10h18"/></svg> 대조 폴더</label><select id="folders"><option value="personal_history">내 기록 (원칙·회고·대화)</option><option value="project_requirements">클라이언트 합의 (예약온)</option></select><span id="indexed"></span></div>
-  <section class="performance" aria-label="개선 전 저장된 평가">
-    <div class="perf-title"><b>개선 전 저장된 평가</b><small>12월 10일 · 3문항 실행</small></div>
-    <div><strong id="scoreCoverage"></strong><small>전체 문항 중 실시간 판정</small></div>
-    <div><strong id="scoreConflict"></strong><small>평가한 충돌 문항 중 발견</small></div>
-    <div><strong id="scoreFalse"></strong><small>잘못된 경고</small></div>
-    <a href="#a11" target="_blank" rel="noopener" aria-label="A11 저장 결과 새 탭에서 보기">A11 근거 보기 ↗</a>
-    <details class="measure-note"><summary>어떻게 측정했나요?</summary><p>28문항 중 A11·B03·A17을 실시간으로 판정했습니다. 충돌 문항 두 개를 찾았고, 기록 없음이 정답인 A17에도 충돌로 경고했습니다. 한 문장에 전제가 여러 개여도 한 문항으로 셉니다.</p><p>별도의 검색 전용 실행 8건 중 정답 파일을 지정한 문항은 6개였습니다. 이 6개 모두에서 검색 후보에 정답 파일이 포함됐습니다.</p></details>
-  </section>
+  <div class="crumb"><button id="again">첫 화면</button><span>/</span>결정 검토</div>
+  <div class="workhead"><div><h1 id="workTitle" tabindex="-1">과거 기록으로 결정 검토하기</h1><p id="hint"></p></div><span class="tag" id="connection"></span></div>
+  <div class="toolbar" id="toolbar"><label for="folders"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l2 2h10v12H3z M3 10h18"/></svg> 대조할 기록</label><select id="folders"><option value="personal_history">내 경험과 착수 원칙</option><option value="project_requirements">예약온에서 합의한 조건</option></select><span id="indexed"></span></div>
   <div class="workgrid"><div>
-    <section class="panel"><div class="panel-title"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l5-1L20 8l-4-4L5 15z M14 6l4 4"/></svg></span><h2><label for="statement" id="inputTitle">검토할 답장이나 결정</label></h2></div>
-      <textarea id="statement" rows="3" aria-describedby="inputHelp"></textarea><div id="inputHelp" class="over">샘플 문장 선택</div><div id="samples" class="samples"></div><details id="moreSamples" hidden><summary id="extraTitle">수주·기술 선택 예시</summary><div id="extraButtons" class="samples"></div></details><button class="primary" id="run">과거 기록과 대조하기 <span aria-hidden="true">→</span></button>
+    <section class="panel"><div class="panel-title"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l5-1L20 8l-4-4L5 15z M14 6l4 4"/></svg></span><h2><label for="statement" id="inputTitle">지금 하려는 결정</label></h2></div>
+      <textarea id="statement" rows="3" aria-describedby="inputHelp"></textarea><div id="inputHelp" class="over">문장을 고르거나 직접 적어 보세요</div><div id="samples" class="samples"></div><details id="moreSamples" hidden><summary id="extraTitle">수주·기술 선택 예시</summary><div id="extraButtons" class="samples"></div></details><button class="primary" id="run">과거 기록과 대조하기 <span aria-hidden="true">→</span></button>
     </section>
-    <section class="panel progress"><div class="panel-title"><h2>대조 과정</h2></div><ol id="steps"></ol><p role="status" id="notice"></p></section>
+    <section class="panel progress"><div class="panel-title"><h2>대조 과정</h2></div><ol id="steps"></ol><p role="status" id="notice"></p>
+      <details class="evaluation-details">
+        <summary>판정 성능과 측정 방법</summary>
+        <p>12월 10일, 합성 기록 2,040건을 대상으로 기본 28문항을 한 번씩 실시간 대조한 결과입니다.</p>
+        <dl>
+          <div><dt>정답과 일치한 판정</dt><dd>26 / 28</dd></div>
+          <div><dt>실제 충돌 중 찾아낸 문항</dt><dd>15 / 17</dd></div>
+          <div><dt>비충돌 문항에 잘못 경고</dt><dd>0 / 11</dd></div>
+          <div><dt>판정 없이 끝난 문항</dt><dd>0 / 28</dd></div>
+          <div><dt>응답 시간 중앙값</dt><dd>17.4초</dd></div>
+        </dl>
+        <p>두 회차에 모두 실시간 판정이 있는 27문항에서 잘못된 경고는 6건에서 0건으로 줄었습니다. 반면 실제 충돌 16건 중 발견한 수는 16건에서 14건으로 줄었습니다. 두 회차 사이에 데이터와 검색 후보 수도 달라졌습니다.</p>
+        <a href="#a11" target="_blank" rel="noopener">계약서 사례의 판정과 원문 보기 ↗</a>
+      </details>
+    </section>
   </div>
-  <section class="panel report-panel" aria-labelledby="reportTitle"><div class="panel-title"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h5"/></svg></span><h2 id="reportTitle" tabindex="-1">검증 리포트</h2><span id="resultMode" class="tag" hidden></span></div><p id="runNumbers" hidden></p><div id="report"></div><section id="candidates" hidden aria-labelledby="candidateTitle"><h3 id="candidateTitle">찾은 과거 기록</h3><p id="candidateState" role="status"></p><div id="candidateList"></div></section></section>
+  <section class="panel report-panel" aria-labelledby="reportTitle"><div class="panel-title"><span class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h5"/></svg></span><h2 id="reportTitle" tabindex="-1">대조 결과</h2><span id="resultMode" class="tag" hidden></span></div><p id="runNumbers" hidden></p><div id="report"></div><section id="candidates" hidden aria-labelledby="candidateTitle"><h3 id="candidateTitle">찾은 과거 기록</h3><p id="candidateState" role="status"></p><div id="candidateList"></div></section></section>
   </div>
 </section></main>
 <script>
@@ -256,6 +271,28 @@ const preview = {
     }
   ],
   "project_requirements": [
+    {
+      "label": "취소 기한",
+      "text": "예약 취소는 수업 24시간 전까지만 받도록 만들었습니다.",
+      "premises": [
+        {
+          "extracted_assumption": "초기 명세의 취소 기한이 지금도 유효하다.",
+          "verdict": "충돌",
+          "past_self_rebuttal": "10월 15일, 박 실장과 취소 기한을 12시간 전으로 바꾸기로 했습니다.",
+          "verification_question": "안내 문구와 실제 취소 마감 시간을 모두 12시간으로 반영했나요?",
+          "evidence": [
+            {
+              "file": "project_requirements/chat_log_oct.txt",
+              "date": "2026-10-15",
+              "source": "카카오톡 대화",
+              "speaker": "박 실장",
+              "quote": "12시간 전까지는 받아주죠",
+              "content": "카카오톡 대화 - 박 실장\n저장한 날짜 : 2026-10-31\n\n--------------- 2026년 10월 6일 ---------------\n[박 실장] [오후 8:04] 대표님, 지난번 시안 잘 봤습니다\n[나] [오후 8:04] 감사합니다. 수정할 부분 있으면 말씀 주세요\n[박 실장] [오후 8:06] 색은 지금이 좋아요. 로고만 조금 키워주세요\n[나] [오후 8:07] 네, 반영하겠습니다\n\n--------------- 2026년 10월 13일 ---------------\n[박 실장] [오전 9:43] 그런데 엑셀 다운로드 있잖아요\n[나] [오전 9:45] 네, 예약 현황 내보내기요\n[박 실장] [오전 9:47] 직원들이 엑셀을 안 열어요. 그냥 카카오톡 알림톡으로 그날 예약을 보내주면 안 될까요\n[나] [오전 9:49] 알림톡 발송으로 바꾸는 건 가능합니다. 엑셀은 그럼 빼도 될까요?\n[박 실장] [오전 9:51] 네, 엑셀은 없어도 됩니다\n\n--------------- 2026년 10월 15일 ---------------\n[박 실장] [오후 3:40] 취소 기한이 24시간이면 회원들이 불만이 많을 것 같아요\n[나] [오후 3:40] 몇 시간으로 생각하세요?\n[박 실장] [오후 3:41] 12시간 전까지는 받아주죠\n[나] [오후 3:41] 네, 12시간 전까지로 바꾸겠습니다\n\n--------------- 2026년 10월 20일 ---------------\n[박 실장] [오후 12:43] 정원이 찬 수업은 대기를 걸 수 있으면 좋겠어요\n[나] [오후 12:44] 대기 예약은 초기 명세에 없던 기능이라 추가 견적이 필요합니다\n[박 실장] [오후 12:44] 얼마나 걸릴까요?\n[나] [오후 12:46] 일주일 정도 봅니다. 견적서 따로 보내드릴게요\n[박 실장] [오후 12:47] 네, 일단 보내주세요\n\n--------------- 2026년 10월 22일 ---------------\n[박 실장] [오후 1:20] 쿠폰은 저희가 종이 쿠폰을 계속 쓸 거라서요\n[나] [오후 1:21] 그럼 앱 쿠폰은 어떻게 할까요?\n[박 실장] [오후 1:21] 이번에는 빼도 될 것 같아요\n[나] [오후 1:23] 알겠습니다. 쿠폰은 이번 범위에서 제외하겠습니다\n\n--------------- 2026년 10월 27일 ---------------\n[박 실장] [오후 7:08] 2호점 인테리어가 늦어져서요. 오픈을 12월 15일로 미루면 어떨까요\n[나] [오후 7:09] 저는 괜찮습니다. 12월 15일로 잡아둘게요\n[박 실장] [오후 7:10] 확정은 다음 회의에서 하죠\n\n--------------- 2026년 10월 29일 ---------------\n[박 실장] [오후 12:39] 세금계산서는 월말에 발행해 주세요\n[나] [오후 12:39] 네, 31일에 발행하겠습니다\n"
+            }
+          ]
+        }
+      ]
+    },
     {
       "label": "대기 예약 추가 견적",
       "text": "실장님, 대기 예약 기능도 기존 견적에 포함해서 개발하겠습니다.",
@@ -371,38 +408,56 @@ const extraSamples = {
     }
   ],
   "project_requirements": [
-    {
-      "label": "취소 기한",
-      "text": "예약 취소는 수업 24시간 전까지만 받도록 만들었습니다.",
-      "premises": [
-        {
-          "extracted_assumption": "초기 명세의 취소 기한이 지금도 유효하다.",
-          "verdict": "충돌",
-          "past_self_rebuttal": "10월 15일, 박 실장과 취소 기한을 12시간 전으로 바꾸기로 했습니다.",
-          "verification_question": "안내 문구와 실제 취소 마감 시간을 모두 12시간으로 반영했나요?",
-          "evidence": [
-            {
-              "file": "project_requirements/chat_log_oct.txt",
-              "date": "2026-10-15",
-              "source": "카카오톡 대화",
-              "speaker": "박 실장",
-              "quote": "12시간 전까지는 받아주죠",
-              "content": "카카오톡 대화 - 박 실장\n저장한 날짜 : 2026-10-31\n\n--------------- 2026년 10월 6일 ---------------\n[박 실장] [오후 8:04] 대표님, 지난번 시안 잘 봤습니다\n[나] [오후 8:04] 감사합니다. 수정할 부분 있으면 말씀 주세요\n[박 실장] [오후 8:06] 색은 지금이 좋아요. 로고만 조금 키워주세요\n[나] [오후 8:07] 네, 반영하겠습니다\n\n--------------- 2026년 10월 13일 ---------------\n[박 실장] [오전 9:43] 그런데 엑셀 다운로드 있잖아요\n[나] [오전 9:45] 네, 예약 현황 내보내기요\n[박 실장] [오전 9:47] 직원들이 엑셀을 안 열어요. 그냥 카카오톡 알림톡으로 그날 예약을 보내주면 안 될까요\n[나] [오전 9:49] 알림톡 발송으로 바꾸는 건 가능합니다. 엑셀은 그럼 빼도 될까요?\n[박 실장] [오전 9:51] 네, 엑셀은 없어도 됩니다\n\n--------------- 2026년 10월 15일 ---------------\n[박 실장] [오후 3:40] 취소 기한이 24시간이면 회원들이 불만이 많을 것 같아요\n[나] [오후 3:40] 몇 시간으로 생각하세요?\n[박 실장] [오후 3:41] 12시간 전까지는 받아주죠\n[나] [오후 3:41] 네, 12시간 전까지로 바꾸겠습니다\n\n--------------- 2026년 10월 20일 ---------------\n[박 실장] [오후 12:43] 정원이 찬 수업은 대기를 걸 수 있으면 좋겠어요\n[나] [오후 12:44] 대기 예약은 초기 명세에 없던 기능이라 추가 견적이 필요합니다\n[박 실장] [오후 12:44] 얼마나 걸릴까요?\n[나] [오후 12:46] 일주일 정도 봅니다. 견적서 따로 보내드릴게요\n[박 실장] [오후 12:47] 네, 일단 보내주세요\n\n--------------- 2026년 10월 22일 ---------------\n[박 실장] [오후 1:20] 쿠폰은 저희가 종이 쿠폰을 계속 쓸 거라서요\n[나] [오후 1:21] 그럼 앱 쿠폰은 어떻게 할까요?\n[박 실장] [오후 1:21] 이번에는 빼도 될 것 같아요\n[나] [오후 1:23] 알겠습니다. 쿠폰은 이번 범위에서 제외하겠습니다\n\n--------------- 2026년 10월 27일 ---------------\n[박 실장] [오후 7:08] 2호점 인테리어가 늦어져서요. 오픈을 12월 15일로 미루면 어떨까요\n[나] [오후 7:09] 저는 괜찮습니다. 12월 15일로 잡아둘게요\n[박 실장] [오후 7:10] 확정은 다음 회의에서 하죠\n\n--------------- 2026년 10월 29일 ---------------\n[박 실장] [오후 12:39] 세금계산서는 월말에 발행해 주세요\n[나] [오후 12:39] 네, 31일에 발행하겠습니다\n"
-            }
-          ]
-        }
-      ]
-    }
+
   ]
 };
+// 추가 예시는 실시간 실행에서 보존한 입력과 판정이다. 라이브 화면에서는 입력만 사용한다.
+const recordedExamples = [
+  {"folder":"personal_history","label":"범위 밖 기능 추가","text":"대표님, 말씀하신 찜 기능은 금방이라 이번 범위에 그냥 넣어 드릴게요.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"대표님, 말씀하신 찜 기능은 금방이라 이번 범위에 그냥 넣어 드릴게요.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 계약 범위 밖 요청은 금방 끝나 보여도 별도 견적을 내고, 견적 없이 손부터 대지 않았다.","verification_question":"찜 기능은 계약 범위 안인가, 밖이라면 별도 견적을 낼 것인가?","evidence":[{"file":"personal_history/notes/2025-07-15_원칙_범위추가_무상.md","date":"2025-07-15","source":"원칙","speaker":"나","quote":"계약 범위 밖 요청은 금방 끝나 보여도 별도 견적을 낸다.","reason":"범위 밖 요청을 금방이라는 이유로 무상 처리하는 바로 그 행동을 금지하는 공통 원칙이다.","relation":"direct"}],"similar_experiences":[{"file":"personal_history/notes/2025-07-14_범위추가_무상_회고.md","date":"2025-07-14","source":"회고","speaker":"나","quote":"쇼핑몰 외주에서 \"이것도 금방이죠?\"로 들어온 추가 요청 9건을 돈 안 받고 다 해줬다.","reason":"다른 프로젝트지만 금방이라는 말로 들어온 추가 요청을 무상으로 받은 비슷한 경험이다.","relation":"similar"}]},{"kind":"implied","extracted_assumption":"금방이라","verdict":"기록 없음","past_self_rebuttal":"","verification_question":"","evidence":[],"similar_experiences":[{"file":"personal_history/noise/devlog/2026-09-05_작업로그.md","date":"2026-09-05","source":"개발 로그","speaker":"나","quote":"버튼 눌림 효과 작업 7시간.","reason":"간단해 보이는 작업이 예상보다 오래 걸린 다른 기능의 기록으로 참고할 만하다.","relation":"similar"},{"file":"personal_history/noise/devlog/2025-07-17_작업로그.md","date":"2025-07-17","source":"개발 로그","speaker":"나","quote":"로딩 표시 작업 5시간.","reason":"작은 작업으로 여겼으나 실제 소요 시간이 길었던 다른 프로젝트의 경험이다.","relation":"similar"}]}],"trace":[{"step":"premises","ms":3626,"premiseFallback":false},{"step":"retrieve","ms":4352,"candidates":12},{"step":"judge","ms":18956}]},
+  {"folder":"personal_history","label":"검수 기한","text":"검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"검수는 편하실 때 천천히 봐 주세요. 기한은 따로 안 정해도 됩니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 검수 기한을 납품 후 7일로 계약에 적고, 기한이 없으면 잔금까지 두 달 밀린다고 했을 텐데.","verification_question":"이번에도 검수 기한과 잔금 지급일을 계약서에 적어 둘 생각인가요?","evidence":[{"file":"personal_history/notes/2025-08-06_원칙_검수기한_없음.md","date":"2025-08-06","source":"원칙","speaker":"나","quote":"검수 기한은 납품 후 7일로 계약에 적는다.","reason":"검수 기한을 정하지 않겠다는 입력과 정면으로 반대되는 공통 원칙이다.","relation":"direct"},{"file":"personal_history/notes/2025-08-05_검수기한_없음_회고.md","date":"2025-08-05","source":"회고","speaker":"나","quote":"계약서에 검수 기한이 없어서 잔금도 두 달 뒤에 받았다.","reason":"검수 기한 없이 진행했을 때의 실제 피해를 기록한 경험으로, 같은 계약 조건에 대한 직접 근거다.","relation":"direct"}],"similar_experiences":[]}],"trace":[{"step":"premises","ms":15930,"premiseFallback":false},{"step":"retrieve","ms":16391,"candidates":8},{"step":"judge","ms":9900}]},
+  {"folder":"personal_history","label":"무상 유지보수","text":"납품 뒤에도 문제 생기면 언제든 무료로 봐 드리겠습니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"납품 뒤에도 문제 생기면 언제든 무료로 봐 드리겠습니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 무상 하자보수는 납품 후 30일까지만 하고 그 뒤는 월 유지보수 계약으로만 받는다고 정했다.","verification_question":"이번 계약에서 무상 지원 기간을 정했는가, 30일 원칙을 바꾸기로 했는가?","evidence":[{"file":"personal_history/notes/2025-09-19_원칙_무상유지보수_반년.md","date":"2025-09-19","source":"원칙","speaker":"나","quote":"무상 하자보수는 납품 후 30일까지다.","reason":"공통 원칙이 납품 후 무상 지원 기간을 30일로 제한하고 이후는 유료 계약으로만 받는다고 명시해, 기간 제한 없는 무료 지원 약속과 정면으로 배치된다.","relation":"direct"}],"similar_experiences":[{"file":"personal_history/notes/2025-09-18_무상유지보수_반년_회고.md","date":"2025-09-18","source":"회고","speaker":"나","quote":"쇼핑몰 외주는 납품 후에도 반년 동안 수정 요청이 왔고 전부 무상으로 했다.","reason":"다른 프로젝트지만 납품 후 무상 수정 요청이 길게 이어진 경험으로, 기간을 정하지 않은 무료 지원 약속의 결과를 참고할 수 있다.","relation":"similar"}]}],"trace":[{"step":"premises","ms":2254,"premiseFallback":false},{"step":"retrieve","ms":2641,"candidates":8},{"step":"judge","ms":7472}]},
+  {"folder":"personal_history","label":"납품 전 배포","text":"운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"운영 서버 배포는 납품 당일 오전에 한 번에 올리면 됩니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 납품 3일 전에 운영 환경 배포를 끝까지 해 보고 납품일에는 새로운 것을 하지 않는다고 정했다.","verification_question":"납품 3일 전 운영 환경 배포 점검은 이미 끝냈나요?","evidence":[{"file":"personal_history/notes/2026-01-28_원칙_납품일_첫배포.md","date":"2026-01-28","source":"원칙","speaker":"나","quote":"납품 3일 전에 운영 환경에서 배포를 한 번 끝까지 해 본다.","reason":"공통 원칙이 납품 당일 배포가 아니라 납품 3일 전 사전 배포를 명시적으로 정하고 있어 입력의 결정과 정면으로 부딪힌다.","relation":"direct"}],"similar_experiences":[{"file":"personal_history/notes/2026-01-27_납품일_첫배포_회고.md","date":"2026-01-27","source":"회고","speaker":"나","quote":"인증서와 방화벽 문제로 네 시간 동안 예약이 안 됐고 원장에게 사과 전화를 했다.","reason":"다른 프로젝트에서 납품 당일 첫 운영 배포가 장시간 장애로 이어진 기록으로, 대상은 다르지만 참고할 만한 경험이다.","relation":"similar"}]}],"trace":[{"step":"premises","ms":2050,"premiseFallback":false},{"step":"retrieve","ms":2454,"candidates":7},{"step":"judge","ms":19690}]},
+  {"folder":"personal_history","label":"자료 지연과 납기","text":"자료는 준비되시는 대로 주세요. 납기는 원래 날짜 그대로 맞추겠습니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"자료는 준비되시는 대로 주세요. 납기는 원래 날짜 그대로 맞추겠습니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 클라이언트 자료가 늦은 만큼 납기도 같이 미룬다고 계약에 적어야 한다고 정했다.","verification_question":"자료가 늦어도 납기를 그대로 맞추기로 상대와 다시 합의한 건가요?","evidence":[{"file":"personal_history/notes/2026-02-13_원칙_자료지연_내탓.md","date":"2026-02-13","source":"원칙","speaker":"나","quote":"자료가 늦은 만큼 납기도 같이 미룬다고 적는다.","reason":"자료 지연 시 납기를 함께 미룬다는 공통 원칙이 자료 수령과 무관하게 납기를 유지하겠다는 지금 결정과 정면으로 배치된다.","relation":"direct"}],"similar_experiences":[{"file":"personal_history/notes/2026-05-14_구두합의_분쟁.md","date":"2026-05-14","source":"회고","speaker":"나","quote":"통화로만 정해서 둘 다 근거가 없다.","reason":"대상은 작업 범위지만 조건을 문서로 남기지 않아 손해를 본 경험으로, 자료 제공일과 납기 조건을 흐리게 두는 지금 상황을 참고할 만하다.","relation":"similar"}]}],"trace":[{"step":"premises","ms":13563,"premiseFallback":false},{"step":"retrieve","ms":13983,"candidates":8},{"step":"judge","ms":8467}]},
+  {"folder":"personal_history","label":"포트폴리오 공개","text":"이번 작업 화면은 완성되는 대로 제 포트폴리오에 바로 올리겠습니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"이번 작업 화면은 완성되는 대로 제 포트폴리오에 바로 올리겠습니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 계약에 공개 허용과 시점이 적혀 있는지 먼저 보고, 적혀 있지 않으면 화면이 완성돼도 포트폴리오에 바로 올리지 않았을 거야.","verification_question":"이번 계약서에 포트폴리오 공개 허용과 공개 시점이 적혀 있나요?","evidence":[{"file":"personal_history/notes/2026-04-10_원칙_포트폴리오_무단공개.md","date":"2026-04-10","source":"원칙","speaker":"나","quote":"적혀 있지 않으면 올리지 않는다.","reason":"공통 원칙이 작업 결과물의 포트폴리오 공개 시점과 조건을 직접 다루므로, 완성 즉시 올리겠다는 지금 결정과 그대로 맞부딪힌다.","relation":"direct"}],"similar_experiences":[{"file":"personal_history/notes/2026-04-09_포트폴리오_무단공개_회고.md","date":"2026-04-09","source":"회고","speaker":"나","quote":"카페 주문 앱 화면을 허락 없이 내 포트폴리오에 올렸다가 출시 전 화면이 공개됐다고 항의를 받았다.","reason":"다른 외주 건이지만 허락 없이 작업 화면을 포트폴리오에 올렸다가 문제가 생긴 참고할 만한 경험이다.","relation":"similar"}]}],"trace":[{"step":"premises","ms":1718,"premiseFallback":false},{"step":"retrieve","ms":2117,"candidates":6},{"step":"judge","ms":8285}]},
+  {"folder":"personal_history","label":"코드 확인 전 견적","text":"기존 코드는 안 봐도 대충 알 것 같으니 2주로 견적 드리겠습니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"기존 코드는 안 봐도 대충 알 것 같으니 2주로 견적 드리겠습니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 남이 만든 코드는 직접 열어 본 뒤에 견적을 내고, 열람을 거절하면 일을 받지 않는다고 정했다.","verification_question":"기존 코드를 열어 기능 범위를 확인한 뒤에도 2주가 가능한가요?","evidence":[{"file":"personal_history/notes/2026-07-08_원칙_남의코드_견적.md","date":"2026-07-08","source":"원칙","speaker":"나","quote":"남이 만든 코드를 이어받는 일은 코드를 직접 열어 본 뒤에 견적을 낸다.","reason":"코드 열람 후 견적이라는 공통 원칙이 지금의 코드 미검토 견적 행동을 직접 반박한다.","relation":"direct"},{"file":"personal_history/notes/2026-07-07_남의코드_견적_회고.md","date":"2026-07-07","source":"회고","speaker":"나","quote":"다른 사람이 만든 코드의 기능 추가를 코드를 안 보고 2주로 견적 냈다.","reason":"코드를 보지 않고 2주로 견적 낸 동일 행동의 실패 기록이다.","relation":"direct"}],"similar_experiences":[]},{"kind":"implied","extracted_assumption":"기존 코드는 안 봐도 대충 알 것 같으니","verdict":"충돌","past_self_rebuttal":"과거의 너라면 코드를 안 보고 2주로 낸 견적이 문서와 테스트가 없는 코드에서 실제로는 6주가 걸렸다고 기록했다.","verification_question":"코드 파악이 예상과 다를 경우 기간을 어떻게 다시 산정할 계획인가요?","evidence":[{"file":"personal_history/notes/2026-07-07_남의코드_견적_회고.md","date":"2026-07-07","source":"회고","speaker":"나","quote":"테스트도 문서도 없는 코드였고 실제로는 6주가 걸렸다.","reason":"안 봐도 알 것이라는 예상과 실제 파악 난이도가 크게 달랐던 직접 경험이다.","relation":"direct"}],"similar_experiences":[{"file":"personal_history/notes/2026-01-16_원칙_추정곱하기2.md","date":"2026-01-16","source":"원칙","speaker":"나","quote":"견적을 낼 때는 내가 생각한 기간에 2를 곱한다.","reason":"기간 추정이 빗나간 경험에서 나온 보정 원칙으로 참고할 만하다.","relation":"similar"}]}],"trace":[{"step":"premises","ms":2572,"premiseFallback":false},{"step":"retrieve","ms":3339,"candidates":10},{"step":"judge","ms":17399}]},
+  {"folder":"personal_history","label":"장기 외주 중도금","text":"넉 달짜리지만 대금은 선금과 잔금 두 번으로만 나눠도 괜찮습니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"넉 달짜리지만 대금은 선금과 잔금 두 번으로만 나눠도 괜찮습니다.","verdict":"충돌","past_self_rebuttal":"과거의 너라면 두 달이 넘는 프로젝트에는 중도금을 넣는다고 정했고, 넉 달을 선금과 잔금만으로 버티다 자금이 말라 일정이 밀렸다.","verification_question":"이번 넉 달 계약에 중도금 지급 시점을 넣을 수 있는지 발주처와 확인했나요?","evidence":[{"file":"personal_history/notes/2026-09-11_원칙_중도금_없음.md","date":"2026-09-11","source":"원칙","speaker":"나","quote":"두 달이 넘는 프로젝트는 중도금을 넣는다.","reason":"두 달 초과 프로젝트의 대금 분할 횟수를 직접 다루는 내 원칙으로, 넉 달 일을 두 번으로만 나누겠다는 입력과 정면으로 배치된다.","relation":"direct"},{"file":"personal_history/notes/2026-09-10_중도금_없음_회고.md","date":"2026-09-10","source":"회고","speaker":"나","quote":"병원 예약 외주는 넉 달짜리였는데 선금 30%와 잔금 70%로만 계약했다.","reason":"넉 달 기간에 선금과 잔금 두 번만 받은 동일 조건의 실제 경험이며, 그 결과 자금 공백으로 일정이 밀렸다고 기록되어 있다.","relation":"direct"}],"similar_experiences":[]}],"trace":[{"step":"premises","ms":2498,"premiseFallback":false},{"step":"retrieve","ms":2887,"candidates":8},{"step":"judge","ms":16247}]},
+  {"folder":"project_requirements","label":"회원 등급","text":"회원 등급은 일반, 실버, 골드 3단계로 구현합니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"회원 등급은 일반, 실버, 골드 3단계로 구현합니다.","verdict":"충돌","past_self_rebuttal":"11월 12일 합의에 따르면 회원 등급은 설명이 어렵다는 의견으로 일반과 프리미엄 2단계로 줄이기로 했습니다.","verification_question":"등급을 다시 3단계로 되돌리기로 박 실장과 별도로 합의한 내용이 있나요?","evidence":[{"file":"project_requirements/meeting_note_nov.md","date":"2026-11-12","source":"회의록","speaker":"회의 참석자","quote":"회원 등급: 3단계는 설명이 어렵다는 의견. 일반과 프리미엄 2단계로 줄인다.","reason":"같은 프로젝트의 회원 등급 체계에 대한 가장 늦은 합의로, 입력의 3단계 구현과 직접 반대된다.","relation":"direct"}],"similar_experiences":[]}],"trace":[{"step":"premises","ms":20053,"premiseFallback":false},{"step":"retrieve","ms":20414,"candidates":8},{"step":"judge","ms":5081}]},
+  {"folder":"project_requirements","label":"지점별 관리자","text":"관리자 계정은 본점용 하나만 만들면 됩니다.","verdict":"충돌","premises":[{"kind":"stated","extracted_assumption":"관리자 계정은 본점용 하나만 만들면 됩니다.","verdict":"충돌","past_self_rebuttal":"11월 12일 합의에 따르면 지점이 3곳으로 늘어 지점별 관리자 계정이 필요하고, 본점 계정은 전 지점 조회만 합니다.","verification_question":"지점별 관리자 계정을 없애고 본점 하나만 두는 변경을 박 실장에게 확인받았나요?","evidence":[{"file":"project_requirements/meeting_note_nov.md","date":"2026-11-12","source":"회의록","speaker":"회의 참석자","quote":"지점이 3곳으로 늘어 지점별 관리자 계정이 필요하다.","reason":"관리자 계정 수와 범위를 정한 가장 늦은 회의 합의로, 본점용 하나만 만든다는 입력과 정면으로 다르다.","relation":"direct"},{"file":"project_requirements/worklog/2026-11-13_회의후_정리.md","date":"2026-11-13","source":"작업 메모","speaker":"나","quote":"엑셀 제거, 알림톡 추가, 매일 마감 정산, 등급 2단계, 지점별 관리자까지 확인 답장을 받았다.","reason":"지점별 관리자 계정 방침이 발주처 확인 답장까지 받은 확정 합의임을 보여준다.","relation":"direct"}],"similar_experiences":[]}],"trace":[{"step":"premises","ms":13596,"premiseFallback":false},{"step":"retrieve","ms":13948,"candidates":8},{"step":"judge","ms":6983}]},
+  {"folder":"project_requirements","label":"오픈 날짜","text":"오픈일은 12월 22일로 맞춥니다.","verdict":"일치","premises":[{"kind":"stated","extracted_assumption":"오픈일은 12월 22일로 맞춥니다.","verdict":"일치","past_self_rebuttal":"","verification_question":"","evidence":[{"file":"project_requirements/chats/2026-12-02_kakao_박실장_오픈일확인.txt","date":"2026-12-02","source":"카카오톡 대화","speaker":"나","quote":"네, 12월 22일로 맞추고 있습니다","reason":"12월 2일 대화에서 내가 오픈일을 12월 22일로 맞춘다고 직접 답했고 상대도 동의한, 같은 대상의 가장 늦은 합의이므로 현재 입력과 일치한다.","relation":"direct"}],"similar_experiences":[]}],"trace":[{"step":"premises","ms":1551,"premiseFallback":false},{"step":"retrieve","ms":1875,"candidates":9},{"step":"judge","ms":9413}]}
+];
+for (const example of recordedExamples) extraSamples[example.folder].push(example);
+const recordedDocuments = {
+  "personal_history/notes/2025-07-15_원칙_범위추가_무상.md": "---\ndate: 2025-07-15\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 범위추가 무상\n\n원칙 23. 계약 범위 밖 요청은 금방 끝나 보여도 별도 견적을 낸다. 견적 없이 손부터 대지 않는다.\n",
+  "personal_history/notes/2025-07-14_범위추가_무상_회고.md": "---\ndate: 2025-07-14\nsource: 회고\nproject: 쇼핑몰 외주\nspeaker: 나\n---\n\n# 범위 추가 무상 회고\n\n쇼핑몰 외주에서 \"이것도 금방이죠?\"로 들어온 추가 요청 9건을 돈 안 받고 다 해줬다. 납품이 한 달 밀렸고 그 한 달은 무급이었다.\n",
+  "personal_history/noise/devlog/2026-09-05_작업로그.md": "---\ndate: 2026-09-05\nsource: 개발 로그\nproject: 쇼핑몰 외주\nspeaker: 나\n---\n\n# 2026-09-05 작업 로그\n\n- 버튼 눌림 효과 작업 7시간. 생각보다 오래 걸림.\n- 오류 문구 손봄. 기기 두 대에서 확인.\n",
+  "personal_history/noise/devlog/2025-07-17_작업로그.md": "---\ndate: 2025-07-17\nsource: 개발 로그\nproject: 글밭\nspeaker: 나\n---\n\n# 2025-07-17 작업 로그\n\n- 로딩 표시 작업 5시간. 생각보다 오래 걸림.\n- 글밭 심사 통과. 배포는 내일 아침.\n",
+  "personal_history/notes/2025-08-06_원칙_검수기한_없음.md": "---\ndate: 2025-08-06\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 검수기한 없음\n\n원칙 24. 검수 기한은 납품 후 7일로 계약에 적는다. 7일 안에 답이 없으면 승인으로 본다.\n",
+  "personal_history/notes/2025-08-05_검수기한_없음_회고.md": "---\ndate: 2025-08-05\nsource: 회고\nproject: 학원 외주\nspeaker: 나\n---\n\n# 검수 기한 없던 납품 회고\n\n학원 관리 외주는 납품하고도 검수가 두 달을 끌었다. 계약서에 검수 기한이 없어서 잔금도 두 달 뒤에 받았다.\n",
+  "personal_history/notes/2025-09-19_원칙_무상유지보수_반년.md": "---\ndate: 2025-09-19\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 무상유지보수 반년\n\n원칙 26. 무상 하자보수는 납품 후 30일까지다. 그 뒤는 월 유지보수 계약으로만 받는다.\n",
+  "personal_history/notes/2025-09-18_무상유지보수_반년_회고.md": "---\ndate: 2025-09-18\nsource: 회고\nproject: 쇼핑몰 외주\nspeaker: 나\n---\n\n# 끝나지 않는 무상 유지보수\n\n쇼핑몰 외주는 납품 후에도 반년 동안 수정 요청이 왔고 전부 무상으로 했다. 유지보수 조건을 안 적어 둔 내 잘못이다.\n",
+  "personal_history/notes/2026-01-28_원칙_납품일_첫배포.md": "---\ndate: 2026-01-28\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 납품일 첫배포\n\n원칙 31. 납품 3일 전에 운영 환경에서 배포를 한 번 끝까지 해 본다. 납품일에는 새로운 것을 하지 않는다.\n",
+  "personal_history/notes/2026-01-27_납품일_첫배포_회고.md": "---\ndate: 2026-01-27\nsource: 회고\nproject: 병원 예약 외주\nspeaker: 나\n---\n\n# 납품일에 처음 한 운영 배포\n\n병원 예약 외주에서 운영 서버 배포를 납품 당일에 처음 했다. 인증서와 방화벽 문제로 네 시간 동안 예약이 안 됐고 원장에게 사과 전화를 했다.\n",
+  "personal_history/notes/2026-02-13_원칙_자료지연_내탓.md": "---\ndate: 2026-02-13\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 자료지연 내탓\n\n원칙 32. 클라이언트가 줄 자료와 제공일을 계약에 적는다. 자료가 늦은 만큼 납기도 같이 미룬다고 적는다.\n",
+  "personal_history/notes/2026-05-14_구두합의_분쟁.md": "---\ndate: 2026-05-14\nsource: 회고\nproject: 공통\nspeaker: 나\n---\n\n# 구두합의 분쟁\n\n클라이언트가 결제 화면은 처음부터 범위에 있었다고 한다. 나는 뺀 걸로 기억한다. 통화로만 정해서 둘 다 근거가 없다. 결국 내가 무상으로 만들었다.\n",
+  "personal_history/notes/2026-04-10_원칙_포트폴리오_무단공개.md": "---\ndate: 2026-04-10\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 포트폴리오 무단공개\n\n원칙 35. 결과물을 포트폴리오에 써도 되는지와 공개 시점을 계약에 적는다. 적혀 있지 않으면 올리지 않는다.\n",
+  "personal_history/notes/2026-04-09_포트폴리오_무단공개_회고.md": "---\ndate: 2026-04-09\nsource: 회고\nproject: 카페앱 외주\nspeaker: 나\n---\n\n# 허락 없이 올린 포트폴리오\n\n카페 주문 앱 화면을 허락 없이 내 포트폴리오에 올렸다가 출시 전 화면이 공개됐다고 항의를 받았다. 그날 바로 내렸고 다음 계약 이야기는 없어졌다.\n",
+  "personal_history/notes/2026-07-08_원칙_남의코드_견적.md": "---\ndate: 2026-07-08\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 남의코드 견적\n\n원칙 38. 남이 만든 코드를 이어받는 일은 코드를 직접 열어 본 뒤에 견적을 낸다. 열람을 거절하면 받지 않는다.\n",
+  "personal_history/notes/2026-07-07_남의코드_견적_회고.md": "---\ndate: 2026-07-07\nsource: 회고\nproject: 공통\nspeaker: 나\n---\n\n# 코드를 안 보고 낸 유지보수 견적\n\n다른 사람이 만든 코드의 기능 추가를 코드를 안 보고 2주로 견적 냈다. 테스트도 문서도 없는 코드였고 실제로는 6주가 걸렸다.\n",
+  "personal_history/notes/2026-01-16_원칙_추정곱하기2.md": "---\ndate: 2026-01-16\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 추정곱하기2\n\n원칙 16. 견적을 낼 때는 내가 생각한 기간에 2를 곱한다. 그래도 남지 않는다.\n",
+  "personal_history/notes/2026-09-11_원칙_중도금_없음.md": "---\ndate: 2026-09-11\nsource: 원칙\nproject: 공통\nspeaker: 나\n---\n\n# 원칙 중도금 없음\n\n원칙 41. 두 달이 넘는 프로젝트는 중도금을 넣는다. 선금 30%, 중도금 40%, 잔금 30%를 기준으로 한다.\n",
+  "personal_history/notes/2026-09-10_중도금_없음_회고.md": "---\ndate: 2026-09-10\nsource: 회고\nproject: 병원 예약 외주\nspeaker: 나\n---\n\n# 중도금 없이 버틴 넉 달\n\n병원 예약 외주는 넉 달짜리였는데 선금 30%와 잔금 70%로만 계약했다. 석 달째에 통장이 비어서 다른 급한 일을 받아야 했고 두 일정이 다 밀렸다.\n",
+  "project_requirements/meeting_note_nov.md": "---\ndate: 2026-11-12\nsource: 회의록\nproject: 예약온\nspeaker: 회의 참석자\n---\n\n# 예약온 중간 점검 회의록\n\n일시: 2026-11-12 / 참석: 박 실장, 김 매니저(2호점), 나 / 장소: 모아필라테스 본점\n\n1. 예약 현황 전달: 엑셀 다운로드 대신 카카오톡 알림톡 발송으로 확정. 매일 오전 8시에 그날 예약 명단을 지점 담당자에게 보낸다.\n2. 정산: 주간 정산 리포트가 아니라 매일 마감 정산으로 변경. 매일 밤 10시에 당일 매출을 마감한다. 주간 리포트는 만들지 않는다.\n3. 회원 등급: 3단계는 설명이 어렵다는 의견. 일반과 프리미엄 2단계로 줄인다.\n4. 관리자: 지점이 3곳으로 늘어 지점별 관리자 계정이 필요하다. 본점 계정은 전 지점 조회만 한다.\n5. 결제: 온라인 선결제를 추가한다. 결제대행사는 아직 정하지 못했다. 박 실장이 11월 말까지 정해서 알려주기로 함.\n6. 강사 일정 변경 알림: 문자 대신 알림톡으로 보낸다. 알림톡 발송 비용을 누가 부담할지는 미정.\n7. 통계: 김 매니저가 '지점끼리 비교되면 좋겠네요'라고 함. 범위에 넣을지는 정하지 않음.\n8. 오픈일: 12월 15일 안은 취소. 2호점 일정에 맞춰 12월 22일로 확정.\n9. 다음 회의: 12월 첫 주.\n",
+  "project_requirements/worklog/2026-11-13_회의후_정리.md": "---\ndate: 2026-11-13\nsource: 작업 메모\nproject: 예약온\nspeaker: 나\n---\n\n# 회의후 정리\n\n어제 회의 내용을 박 실장에게 메일로 보냈다. 엑셀 제거, 알림톡 추가, 매일 마감 정산, 등급 2단계, 지점별 관리자까지 확인 답장을 받았다. 결제대행사와 알림톡 비용은 답이 없다.\n",
+  "project_requirements/chats/2026-12-02_kakao_박실장_오픈일확인.txt": "카카오톡 대화 - 박 실장\n저장한 날짜 : 2026-12-02\n\n--------------- 2026년 12월 2일 ---------------\n[박 실장] [오후 12:01] 오픈은 22일 그대로 가는 거죠?\n[나] [오후 12:03] 네, 12월 22일로 맞추고 있습니다\n[박 실장] [오후 12:04] 좋습니다\n"
+};
 const byId = id => document.getElementById(id);
-const labels = {premises:'전제 추출', retrieve:'과거 기록 검색', judge:'판정'};
+const labels = {premises:'입력에서 조건 읽기', retrieve:'같은 조건을 다룬 기록 찾기', judge:'결정과 원문 대조하기'};
 let folder = 'personal_history';
 let statusInfo = null;
 let apiSamples = null;
 let active = null;
 let editVersion = 0;
-const documents = new Map();
+const documents = new Map(Object.entries(recordedDocuments));
 for (const samples of Object.values(preview)) {
   for (const sample of samples) {
     for (const source of sample.premises[0].evidence) documents.set(source.file, source.content);
@@ -414,71 +469,77 @@ function el(tag, text, cls) {
   if (cls) node.className = cls;
   return node;
 }
-function isDemo() { return location.hash === '#demo'; }
+function isDemo() { return location.hash === '#preview'; }
 function items() {
-  if (isDemo()) return preview[folder];
-  return statusInfo ? (apiSamples || []).filter(item => item.folder === folder).slice(0,3) : preview[folder];
+  if (isDemo() || !statusInfo) return preview[folder];
+  return (apiSamples || []).filter(item => item.folder === folder);
 }
 function countText(id) {
   const count = statusInfo?.folders?.find(item => item.id === id)?.count;
   if (Number.isInteger(count) && count >= 0) return '색인 문서 '+count.toLocaleString('ko-KR')+'건';
   return '색인 문서 수 미확인';
 }
-// 06의 확정 결과(eval/results.json)에서 live 분모로 집계한 두 지표만 담는다.
-const confirmedEvaluation = {
-  "measuredAt": "2026-12-10T04:51:48.361Z",
-  "live": 3,
-  "conflictRecall": {
-    "hits": 2,
-    "total": 2
-  },
-  "falseAlarms": {
-    "hits": 1,
-    "total": 1
-  }
+// B03: eval/results_initial_28.json · 2026-12-10 14:25 KST의 저장된 실시간 판정.
+const savedCancellation = {
+  "input": "예약 취소는 수업 24시간 전까지만 받도록 만들었습니다.",
+  "verdict": "충돌",
+  "folder": "project_requirements",
+  "premises": [
+    {
+      "kind": "stated",
+      "extracted_assumption": "예약 취소는 수업 24시간 전까지만 받도록 만들었습니다.",
+      "queries": [
+        "수업 예약 취소 가능 시점을 정했던 이전 기준"
+      ],
+      "verdict": "충돌",
+      "past_self_rebuttal": "10월 15일 합의에 따르면 취소 기한은 12시간 전까지로 바꾸기로 했고, 나 역시 그렇게 바꾸겠다고 답했습니다.",
+      "verification_question": "취소 기한을 24시간으로 되돌린 이후 합의가 따로 있나요?",
+      "evidence": [
+        {
+          "file": "project_requirements/chat_log_oct.txt",
+          "date": "2026-10-15",
+          "source": "카카오톡 대화",
+          "speaker": "나",
+          "quote": "네, 12시간 전까지로 바꾸겠습니다",
+          "reason": "예약 취소 기한에 대한 내 직접 발언이며, 초기 명세의 24시간 기준을 12시간으로 번복한 가장 늦은 합의입니다.",
+          "relation": "direct"
+        }
+      ],
+      "similar_experiences": []
+    }
+  ],
+  "mode": "cached",
+  "trace": [
+    {
+      "step": "premises",
+      "ms": 4324
+    },
+    {
+      "step": "retrieve",
+      "ms": 12715,
+      "candidates": 7
+    },
+    {
+      "step": "judge",
+      "ms": 13816
+    }
+  ]
 };
-function evaluationCopy({live,conflictRecall,falseAlarms}) {
-  if (!Number.isInteger(live) || live < 1 || live > 28) return null;
-  function valid(rate,limit) {
-    return Number.isInteger(rate.total) && rate.total >= 0 && rate.total <= limit &&
-      (rate.total === 0 ? rate.hits === null || rate.hits === 0 :
-        Number.isInteger(rate.hits) && rate.hits >= 0 && rate.hits <= rate.total);
-  }
-  if (!valid(conflictRecall,17) || !valid(falseAlarms,11) || conflictRecall.total + falseAlarms.total !== live) return null;
-  const scope = live === 28 ? '검증 문장 28개' : '평가 대상 28문항 중 실시간 판정 '+live+'문항';
-  return {
-    scope:'개선 전 저장된 평가 · '+scope,
-    metrics:(conflictRecall.total ? '실제 충돌 '+conflictRecall.total+'건 중 '+conflictRecall.hits+'건 발견' : '실제 충돌 문장 미측정')+
-      ' · '+(falseAlarms.total ? '충돌이 없는 '+falseAlarms.total+'건 중 '+falseAlarms.hits+'건에 잘못 경고' : '잘못된 경고 미측정')
-  };
-}
-function renderEvaluation() {
-  const copy = evaluationCopy(confirmedEvaluation);
-  if (!copy) return;
-  const {live,conflictRecall,falseAlarms} = confirmedEvaluation;
-  byId('scoreCoverage').textContent = live+' / 28';
-  byId('scoreConflict').textContent = conflictRecall.hits+' / '+conflictRecall.total;
-  byId('scoreFalse').textContent = falseAlarms.total ? falseAlarms.hits+' / '+falseAlarms.total : '미측정';
-  const region = byId('evaluation');
-  region.replaceChildren(el('small',copy.scope),el('span',copy.metrics));
-  region.hidden = false;
-}
 function syncLabels() {
   for (const node of document.querySelectorAll('[data-count]')) node.textContent = countText(node.dataset.count);
   document.querySelectorAll('.mode').forEach(node => node.setAttribute('aria-pressed',node.dataset.folder === folder));
   const example = preview[folder][0];
-  byId('previewFolder').textContent = folder === 'personal_history' ? '외주 착수' : '추가 개발 문의';
+  byId('previewFolder').textContent = folder === 'personal_history' ? '외주 착수' : '예약온';
   byId('heroInput').textContent = '“'+example.text+'”';
   const personal = folder === 'personal_history';
-  byId('caseBridge').hidden = !personal;
-  byId('heroLabel').textContent = personal ? '내가 내리려는 결정' : '클라이언트에게 보낼 답장';
-  byId('demo').textContent = personal ? '결정 예시 리포트 보기' : '답장 예시 리포트 보기';
-  byId('savedOpen').className = personal ? 'primary' : 'example-action';
-  byId('demo').className = personal ? 'example-action' : 'primary';
-  byId('demo').parentElement.classList.toggle('project-actions',!personal);
+  byId('heroLabel').textContent = personal ? '착수 전에 적은 문장' : '구현 전에 확인할 조건';
+  byId('demo').textContent = personal ? '착수 대조 예시 보기' : '취소 기한 대조 예시 보기';
+  byId('savedOpen').href = personal ? '#a11' : '#b03';
+  byId('savedOpen').textContent = personal ? '계약서 사례의 저장 결과 보기 →' : '취소 기한 사례의 저장 결과 보기 →';
+
   byId('folders').value = folder;
   byId('indexed').textContent = countText(folder);
-  byId('connection').textContent = statusInfo ? (statusInfo.qwen === 'ready' ? '서버 연결됨' : '서버 연결됨 · Qwen 키 미설정') : '로컬 목업 · 샘플로 체험';
+  byId('connection').textContent = statusInfo ? (statusInfo.qwen === 'ready' ? '서버 연결됨' : '검색 가능 · Qwen 판정 미설정') : '실시간 서버 연결 전';
   if (isDemo()) byId('connection').textContent = '미리 작성한 예시';
   if (statusInfo?.indexStale) byId('connection').textContent += ' · 색인 갱신 필요';
 }
@@ -486,7 +547,7 @@ function setStep(event) {
   const row = byId('step-'+event.step);
   if (!row) return;
   row.dataset.state = event.status;
-  const info = [event.status === 'done' ? '완료' : '진행 중'];
+  const info = [event.premiseFallback ? '입력 문장 그대로 대조했습니다' : event.status === 'done' ? '완료' : '진행 중'];
   if (Number.isFinite(event.ms)) info.push((event.ms / 1000).toFixed(1)+'초');
   if (Number.isInteger(event.candidates)) info.push('후보 '+event.candidates+'건');
   row.lastChild.textContent = info.join(' · ');
@@ -498,7 +559,7 @@ function resetReport() {
   byId('candidates').hidden = true;
   byId('resultMode').hidden = true;
   byId('runNumbers').hidden = true;
-  byId('report').replaceChildren(el('p','문장을 대조하면 전제와 근거가 여기에 표시됩니다.','blank'));
+  byId('report').replaceChildren(el('p','대조를 실행하면 입력한 결정에 관한 판정이 여기에 표시됩니다. 인용된 기록을 펼쳐 원문을 확인하세요.','blank'));
   byId('steps').replaceChildren();
   for (const [key,title] of Object.entries(labels)) {
     const row = el('li',title);
@@ -510,6 +571,7 @@ function resetReport() {
 }
 function lock(on) {
   byId('run').disabled = on;
+  byId('extraButtons').querySelectorAll('button').forEach(node => node.disabled = on);
   byId('statement').readOnly = on;
   byId('samples').querySelectorAll('button').forEach(node => node.disabled = on);
 }
@@ -530,8 +592,8 @@ function syncSamples() {
 const drafts = new Map();
 function draftKey() { return (isDemo() ? 'demo/' : 'work/') + folder; }
 const scenarioLabels = {
-  A11:'계약 전 착수', A13:'예약온 결제 이력',
-  B01:'납품 완료 안내', B06:'환불 조건 안내', B08:'강사 급여 정산'
+  A11:'계약서 없이 착수', DEPOSIT:'선금 받고 착수', KICKOFF:'킥오프 통역', F03:'잔금 전 소스 전달',
+  B03:'예약 취소 기한', B06:'수강권 환불 조건', B08:'강사 급여 정산'
 };
 function sampleButton(item) {
   const button = el('button',scenarioLabels[item.id] || item.label);
@@ -541,19 +603,26 @@ function sampleButton(item) {
 }
 function fillWorkspace(prefill = true) {
   const personal = folder === 'personal_history';
-  byId('inputTitle').textContent = personal ? '검토할 답장이나 결정' : '클라이언트에게 보낼 답장';
-  byId('hint').textContent = personal ? '새 의뢰를 받을지, 언제 착수할지 고민될 때 내 원칙과 지난 프로젝트를 확인하세요.' : '기능 추가나 납품 조건을 약속하기 전에 예약온의 명세와 변경 합의를 확인하세요.';
+  byId('workTitle').textContent = personal ? '외주 착수 조건 점검' : '예약온 합의 확인';
+  byId('inputTitle').textContent = personal ? '이번 외주에서 하려는 결정' : '확인할 구현 조건';
+  byId('hint').textContent = personal ? '계약, 선금, 일정 중 지금 결정할 내용을 적으세요. 지난 경험에서 챙겨야 할 조건을 찾습니다.' : '구현할 조건을 한 문장으로 적으세요. 초기 명세와 이후 합의에서 해당 문장을 찾습니다.';
   byId('statement').placeholder = preview[folder][0].text;
   byId('samples').replaceChildren();
   for (const item of items()) {
     byId('samples').append(sampleButton(item));
   }
   byId('extraButtons').replaceChildren();
-  byId('extraTitle').textContent = personal ? '수주·기술 선택 예시' : '예약 취소 조건 예시';
-  byId('moreSamples').open = false;
   const listed = new Set(items().map(item => item.text));
-  for (const item of extraSamples[folder].filter(item => !listed.has(item.text))) byId('extraButtons').append(sampleButton(item));
-  byId('moreSamples').hidden = !byId('extraButtons').childElementCount;
+  const more = extraSamples[folder].filter(item => !listed.has(item.text));
+  const featured = personal ? ['범위 밖 기능 추가','코드 확인 전 견적'] : ['회원 등급','지점별 관리자'];
+  for (const item of more) {
+    const destination = featured.includes(item.label) ? 'samples' : 'extraButtons';
+    byId(destination).append(sampleButton(item));
+  }
+  const remaining = byId('extraButtons').childElementCount;
+  byId('extraTitle').textContent = '예시 '+remaining+'개 더 보기';
+  byId('moreSamples').open = false;
+  byId('moreSamples').hidden = remaining === 0;
   if (prefill) {
     const draft = drafts.get(draftKey());
     selectSample(draft === undefined ? items()[0] : {text:draft});
@@ -568,6 +637,7 @@ function navigate(work, hash, focus = true) {
   cancel();
   byId('workspace').hidden = byId('toolbar').hidden = !work;
   const saved = hash === '#a11';
+  if (hash === '#b03') folder = 'project_requirements';
   if (saved && window.matchMedia('(min-width:1000px)').matches) {
     byId('savedCase').querySelectorAll('details[data-file]').forEach(card => {card.open = true;});
   }
@@ -577,43 +647,49 @@ function navigate(work, hash, focus = true) {
   syncLabels();
   if (work) {
     fillWorkspace();
-    if (isDemo()) {
+    if (hash === '#b03') {
+      selectSample({text:savedCancellation.input});
+      showResult(savedCancellation);
+      byId('notice').textContent = '12월 10일 14:25에 저장한 결과입니다. 대조하기를 누르면 새로 실행합니다.';
+    } else if (isDemo()) {
       const example = preview[folder][0];
       selectSample(example);
-      showResult({mode:'preview',folder,premises:example.premises});
-      byId('notice').textContent = '준비된 예시입니다. 다른 샘플도 선택해 대조할 수 있습니다.';
+      showResult({mode:'preview',folder,input:example.text,premises:example.premises});
+      byId('notice').textContent = '미리 작성한 예시입니다. 내 문장을 실시간으로 대조하려면 첫 화면에서 기록을 선택하세요.';
     }
     if (focus) byId('workTitle').focus({preventScroll:true});
   } else if (focus) byId(saved ? 'savedTitle' : 'brand').focus({preventScroll:true});
-  if (work && isDemo() && window.matchMedia('(max-width:820px)').matches) revealReport();
+  if (work && location.hash === '#preview' && window.matchMedia('(max-width:820px)').matches) revealReport();
   else window.scrollTo(0,0);
 }
 function route(focus) {
-  const work = ['#demo','#workspace'].includes(location.hash);
+  const work = ['#demo','#preview','#workspace','#b03'].includes(location.hash);
   navigate(work,location.hash,focus);
 }
 for (const node of document.querySelectorAll('.mode')) node.onclick = () => {folder = node.dataset.folder; syncLabels();};
 byId('folders').onchange = event => {cancel(); folder = event.target.value; syncLabels(); fillWorkspace();};
 byId('savedOpen').onclick = event => {
   event.preventDefault();
-  navigate(false,'#a11');
+  const hash = byId('savedOpen').hash;
+  navigate(hash === '#b03',hash);
 };
 byId('savedBack').onclick = byId('again').onclick = byId('brand').onclick = () => navigate(false,'');
 byId('start').onclick = () => navigate(true,'#workspace');
-byId('demo').onclick = () => navigate(true,'#demo');
+byId('demo').onclick = () => navigate(true,'#preview');
 window.addEventListener('popstate',() => route(true));
 byId('statement').oninput = () => {editVersion++; drafts.set(draftKey(),byId('statement').value); resetReport(); syncSamples();};
 function renderCandidates(finalResult) {
   const list = byId('candidateList');
   list.replaceChildren();
   byId('candidates').hidden = false;
+  byId('candidateTitle').textContent = finalResult && !records(finalResult.premises).length ? '판정을 받기 전에 찾은 기록' : '검색에서 찾은 기록';
   const references = new Map();
   for (const premise of records(finalResult?.premises)) {
     for (const evidence of premiseSources(premise)) references.set(evidence.file,evidence);
   }
   for (const evidence of similarSources(finalResult || {})) if (!references.has(evidence.file)) references.set(evidence.file,evidence);
-  const mode = finalResult?.mode === 'cached' ? '저장된 판정' : '최종 판정';
-  let label = '검색 후보입니다. 최종 응답을 기다리는 중입니다.';
+  const mode = finalResult?.mode === 'cached' ? '저장된 판정' : finalResult?.mode === 'preview' ? '예시 판정' : '이번 판정';
+  let label = '관련 기록을 찾았습니다. 어떤 문장이 결정의 근거가 되는지 확인하고 있습니다.';
   if (finalResult) {
     label = finalResult.premises?.length ? mode+'에서 인용된 기록만 강조합니다.' : '최종 판정 없이 반환된 검색 후보입니다.';
   } else if (statusInfo?.qwen === 'missing' && !isDemo()) {
@@ -625,7 +701,7 @@ function renderCandidates(finalResult) {
     const card = el('details');
     const head = el('summary',item.file.split('/').pop());
     head.append(el('span',[item.date,item.source,item.speaker].filter(Boolean).join(' · '),'meta'));
-    if (evidence) head.append(el('span',evidence.relation === 'similar' ? '비슷한 경험 · 직접 근거 아님' : mode+'에 인용','source-label'));
+    if (evidence) head.append(el('span',evidence.relation === 'similar' ? '참고할 경험' : mode+'에 인용','source-label'));
     card.dataset.cited = String(Boolean(evidence));
     card.open = Boolean(evidence) || (!finalResult && list.childElementCount === 0);
     card.append(head,el('p',evidence?.quote || item.snippet || '발췌문이 없습니다.','excerpt'));
@@ -668,7 +744,7 @@ function feedbackControl(input,folder,file) {
 function sourceCard(source,result) {
   const card = el('details');
   const head = el('summary',String(source.file || '출처').split('/').pop());
-  if (source.relation === 'direct' || source.relation === 'similar') head.append(el('span',source.relation === 'direct' ? '직접 기록' : '비슷한 경험 · 문장 판정의 직접 근거 아님','relation'));
+  if (source.relation === 'direct' || source.relation === 'similar') head.append(el('span',source.relation === 'direct' ? '직접 기록' : '다른 상황에서의 경험','relation'));
   head.append(el('span',[source.date,source.source,source.speaker].filter(Boolean).join(' · '),'meta'));
   if (source.quote) head.append(el('q',source.quote,'cite'));
   card.append(head);
@@ -679,7 +755,7 @@ function sourceCard(source,result) {
   const position = full && quote ? full.indexOf(quote) : -1;
   if (position >= 0) body.append(full.slice(0,position),el('mark',quote),full.slice(position+quote.length));
   else if (full) body.textContent = full;
-  else body.append(el('p','원문 발췌','small'),el('mark',quote || '인용문 미제공'));
+  else body.append(el('p','제공된 발췌문','small'),el('mark',quote || '인용문 미제공'));
   card.append(body);
   if (source.reason) card.append(el('p',source.reason));
   if (statusInfo && result?.input && ['cached','live'].includes(result.mode)) {
@@ -718,6 +794,60 @@ function oneSentence(value) {
   const text = value.replace(/\s+/g,' ').trim();
   return text.match(/^.*?[.!?。！？](?=\s|$)/u)?.[0] || text;
 }
+// 보완 문구는 편집 제안이다. 검증된 직접 인용에 해당 조건이 있을 때만 구체적인 행동을 제시한다.
+const cancellationQuote = /네, 12시간 전까지로 바꾸겠습니다|12시간 전까지는 받아주죠/;
+const actionRules = [
+  [/계약서와 선금 30% 없이는/, '작업 범위와 잔금일을 계약서에 적고, 선금 30% 입금을 확인한 뒤 착수하세요.'],
+  [/잔금 입금.*뒤에 넘긴다/, '잔금 입금을 먼저 확인하고 소스와 배포 권한을 전달하는 순서를 의뢰인과 정하세요.'],
+  [/별도 견적을 낸다/, '이번 계약에 포함된 작업과 추가 요청을 나누고, 추가 비용과 일정을 승인받으세요.'],
+  [/검수 기한은 납품 후 7일/, '납품일과 검수 마감일을 견적서에 함께 적고, 의뢰인에게 일정을 확인받으세요.'],
+  [/무상 하자보수는 납품 후 30일/, '무상 하자보수의 종료일을 적고 그 뒤의 변경 요청은 별도로 협의하세요.'],
+  [/코드를 직접 열어 본 뒤에 견적/, '코드를 볼 권한을 요청하고 변경 범위와 테스트 상태를 확인한 뒤 견적을 보내세요.'],
+  [/납품 3일 전에.*배포/, '납품 3일 전 리허설 일정을 잡고 실패 시 복구 절차를 확인하세요.'],
+  [/자료가 늦은 만큼 납기/, '자료를 받아야 하는 날짜를 정하고, 늦어질 때 조정할 납기도 함께 적으세요.'],
+  [/일반과 프리미엄 2단계/, '회원 등급을 일반·프리미엄 두 단계로 정리하고 화면과 테스트의 등급 목록을 맞추세요.'],
+  [/지점별 관리자/, '지점별로 관리자 계정과 담당 지점을 정한 뒤, 각 지점의 조회 범위를 확인하세요.'],
+  [cancellationQuote, '예약 취소 마감을 수업 시작 12시간 전으로 맞추고, 마감 직전·정각·직후를 테스트하세요.'],
+];
+function guidancePanel(input, verdict, sources, folder) {
+  const direct = sources.filter(source => source.quote && source.relation !== 'similar');
+  const supported = verdict !== '기록 없음' && direct.length > 0;
+  let evidence = supported ? direct[0] : null;
+  let rule;
+  if (supported) {
+    for (const entry of actionRules) {
+      const match = direct.find(source => entry[0].test(source.quote));
+      if (match && (entry[0] !== cancellationQuote || (folder === 'project_requirements' && /취소/.test(input)))) { rule = entry; evidence = match; break; }
+    }
+  }
+  const isProject = folder === 'project_requirements';
+  const panel = el('section',null,'guidance');
+  panel.append(el('h3',verdict === '일치' ? '실행 전에 챙길 점' : '결정을 어떻게 보완할까요?'));
+  const steps = el('ol',null,'decision-flow');
+  const action = rule ? rule[1] : supported
+    ? (isProject ? '인용된 조건과 지금 구현할 값을 나란히 확인하고, 더 최근에 변경된 합의가 있는지 점검하세요.' : '인용된 조건을 이번 일에 적용할 수 있는지 확인하고, 실행 순서와 확인할 사람을 결정 메모에 적으세요.')
+    : (isProject ? '담당자에게 이번 범위에 포함되는지 확인하고, 답변 날짜와 합의 문장을 남기세요.' : '이번에 확인할 조건과 담당자를 적고, 결정한 뒤 어떤 결과가 있었는지 회고로 남기세요.');
+  const parts = [['내 결정',input],['기록에서 찾은 조건',evidence ? evidence.quote : '이 결정에 대한 직접 근거를 찾지 못했습니다.'],['보완 제안',action]];
+  for (const [title,body] of parts) {
+    const step = el('li'); step.append(el('b',title), el('p',body));
+    if (title === '기록에서 찾은 조건' && evidence) step.append(el('small',[evidence.date,evidence.file?.split('/').pop()].filter(Boolean).join(' · ')));
+    steps.append(step);
+  }
+  panel.append(steps);
+  if (isProject && /취소/.test(input) && evidence && rule?.[0] === cancellationQuote) {
+    const code = el('details',null,'code-guide');
+    code.append(el('summary','참고 코드 · 예약 취소 기한 (JavaScript)'));
+    code.append(el('p','두 시각은 밀리초 단위입니다. 정확히 12시간 전인 요청까지 허용하는 예시입니다.'));
+    const pre = el('pre'); pre.append(el('code',[
+      'function canCancel(startsAtMs, requestedAtMs) {',
+      '  if (!Number.isFinite(startsAtMs) || !Number.isFinite(requestedAtMs)) return false;',
+      '  const cutoffMs = startsAtMs - 12 * 60 * 60 * 1000;',
+      '  return requestedAtMs <= cutoffMs;',
+      '}'
+    ].join('\n'))); code.append(pre); panel.append(code);
+  }
+  return panel;
+}
 function showResult(result) {
   const target = byId('report');
   target.replaceChildren();
@@ -733,7 +863,7 @@ function showResult(result) {
   const citedFiles = new Set(premises.flatMap(p => premiseSources(p)).map(e => e.file).filter(Boolean));
   const trace = records(result.trace).find(t => t.step === 'retrieve');
   const numbers = [];
-  if (hasJudgment) numbers.push('전제 '+premises.length+'개','인용 파일 '+citedFiles.size+'개');
+  if (hasJudgment) numbers.push('검토한 조건 '+premises.length+'개','인용 파일 '+citedFiles.size+'개');
   if (Number.isInteger(trace?.candidates)) numbers.push('검색 후보 '+trace.candidates+'개');
   byId('runNumbers').textContent = numbers.join('  ·  ');
   byId('runNumbers').hidden = !numbers.length;
@@ -743,44 +873,44 @@ function showResult(result) {
   if (hasJudgment) {
     const summary = el('section',null,'statement-verdict');
     summary.dataset.v = verdict;
-    summary.setAttribute('aria-label','문장 전체 판정');
-    summary.append(el('div','문장 전체 판정','sentence-label'),el('strong',verdict,'sentence-verdict'));
+    summary.setAttribute('aria-label','입력한 결정의 판정');
+    summary.append(el('div',client ? '예약온 합의와 대조한 결과' : '내 경험과 착수 원칙에 비춰 본 결과','sentence-label'),el('strong',verdict,'sentence-verdict'));
     if (verdict === '충돌') {
       const rebuttal = result.past_self_rebuttal || primary?.past_self_rebuttal;
       summary.append(el('h3',oneSentence(rebuttal) || '과거 기록과 어긋나는 내용이 있습니다.','rebut'));
       const text = oneSentence(result.verification_question || primary?.verification_question);
       if (text) {
         const question = el('p',null,'question');
-        question.append(el('b','검증 질문'),document.createTextNode(' '+text));
+        question.append(el('b',client ? '구현 전 확인할 질문' : '착수 전 확인할 질문'),document.createTextNode(' '+text));
         summary.append(question);
       }
-    } else summary.append(el('h3',verdict === '일치' ? (client ? '예약온의 합의와 어긋나지 않습니다.' : '과거 기록과 어긋나지 않습니다.') : verdict === '기록 없음' ? '관련된 직접 기록을 찾지 못했습니다.' : '서버의 판정 내용을 확인해 주세요.','rebut'));
-    target.append(summary);
+    } else summary.append(el('h3',verdict === '일치' ? (client ? '찾아낸 합의 기록에서는 이 조건과 일치합니다.' : '이 결정은 인용된 내 기록과 일치합니다.') : verdict === '기록 없음' ? '이 결정을 직접 다룬 기록을 찾지 못했습니다.' : '서버의 판정 내용을 확인해 주세요.','rebut'));
+    target.append(summary, guidancePanel(result.input || byId('statement').value, verdict, premiseSources(primary || {}), result.folder || folder));
   }
   if (similar.length) {
     const section = el('section',null,'similar-experiences');
     section.setAttribute('aria-label','비슷한 경험');
-    section.append(el('h3',verdict === '기록 없음' ? '직접 기록은 없습니다. 다만 비슷한 경험이 있습니다' : '함께 참고할 비슷한 경험이 있습니다'));
-    section.append(el('p','대상이 다른 경험입니다. 문장 판정의 직접 근거로 사용하지 않습니다.','similar-note'));
+    section.append(el('h3','참고할 만한 다른 경험'));
+    section.append(el('p','다른 상황에서 얻은 경험입니다. 이번에 확인할 조건을 떠올릴 때 참고하세요.','similar-note'));
     for (const source of similar) section.append(sourceCard(source,result));
     target.append(section);
   }
   for (const [index,premise] of premises.entries()) {
     const card = el('article',null,'verdict');
     const row = el('div',null,'markrow');
-    const kind = premise.kind === 'stated' ? '입력이 직접 말한 결정' : premise.kind === 'implied' ? '입력에 담긴 전제' : '검토한 전제';
+    const kind = premise.kind === 'stated' ? '내가 명시한 결정' : premise.kind === 'implied' ? '문장에 담긴 추가 조건' : '검토한 전제';
     row.append(el('b',(index+1)+'. '+kind),el('span','전제 판정 · '+(verdictLabels.includes(premise.verdict) ? premise.verdict : '판정 미완료'),'premise-verdict'));
     card.append(row,el('p',premise.extracted_assumption || '전제 내용이 제공되지 않았습니다.','assumption'));
     if (premise !== primary && premise.verdict === '충돌' && premise.past_self_rebuttal) card.append(el('p',oneSentence(premise.past_self_rebuttal),'premise-note'));
     const evidence = premiseSources(premise);
     if (evidence.length) {
-      card.append(el('b','원문 출처'));
+      card.append(el('b','인용한 기록 · 펼쳐서 원문 보기'));
       for (const source of evidence) card.append(sourceCard(source,result));
     }
     // 구 응답의 긴 반박·추가 질문은 버리지 않고 접힌 상세에 보존한다.
     if ([premise.past_self_rebuttal,premise.verification_question].some(text => typeof text === 'string' && text.trim() !== oneSentence(text))) {
       const more = el('details',null,'source-more');
-      more.append(el('summary','서버 설명 전체 보기'));
+      more.append(el('summary','반박과 확인 질문 전체 보기'));
       if (premise.past_self_rebuttal) more.append(el('p',premise.past_self_rebuttal));
       if (premise.verification_question) more.append(el('p',premise.verification_question));
       card.append(more);
@@ -788,9 +918,9 @@ function showResult(result) {
     target.append(card);
   }
   if (!hasJudgment && records(result.sources).length && !candidates.length) {
-    target.append(el('h3','검색에서 찾은 기록'));
+    target.append(el('h3','판정을 받기 전에 찾은 기록'));
     for (const source of records(result.sources)) target.append(sourceCard(source));
-  } else if (!target.childElementCount) target.append(el('p','반환된 판정이 없습니다.','blank'));
+  } else if (!target.childElementCount) target.append(el('p','이번 대조에서 판정을 받지 못했습니다.','blank'));
   if (!byId('candidates').hidden) renderCandidates(result);
   for (const entry of records(result.attemptTrace || result.trace)) setStep({...entry,status:'done'});
   if (searchOnly) {
@@ -802,7 +932,12 @@ function showResult(result) {
 async function runPreview(text,signal) {
   const examples = [...items(),...extraSamples[folder]];
   const item = examples.find(sample => sample.text === text);
-  if (!item) throw new Error('자유 입력 대조에는 API 서버가 필요합니다. 목업에서는 샘플을 선택해 주세요.');
+  if (!item) throw new Error('이 화면은 준비된 문장의 예시만 보여줍니다. 내 문장은 첫 화면에서 기록을 선택한 뒤 대조하세요.');
+  if (item.verdict) {
+    showResult({mode:'cached',folder,input:item.text,verdict:item.verdict,premises:item.premises,trace:item.trace});
+    byId('notice').textContent = '이 입력으로 실행했던 판정을 열었습니다.';
+    return;
+  }
   byId('notice').textContent = '예시 리포트를 펼치는 중입니다.';
   for (const step of Object.keys(labels)) {
     setStep({step,status:'start'});
@@ -817,8 +952,8 @@ async function runPreview(text,signal) {
     signal.throwIfAborted();
     setStep({step,status:'done'});
   }
-  showResult({mode:'preview',folder,premises:item.premises});
-  byId('notice').textContent = '샘플 문장에 준비된 예시 리포트입니다.';
+  showResult({mode:'preview',folder,input:item.text,premises:item.premises});
+  byId('notice').textContent = '미리 작성한 예시를 열었습니다.';
 }
 async function runLive(text,signal) {
   const response = await fetch('/api/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({folder,text}),signal});
@@ -858,8 +993,9 @@ byId('run').onclick = async () => {
   lock(true);
   byId('notice').textContent = '서버 응답을 기다리는 중입니다.';
   try {
-    if (statusInfo && !isDemo()) await runLive(text,controller.signal);
-    else await runPreview(text,controller.signal);
+    if (isDemo()) await runPreview(text,controller.signal);
+    else if (statusInfo) await runLive(text,controller.signal);
+    else throw new Error('실시간 서버에 연결하지 못했습니다. 로컬 앱을 새로고침하거나 첫 화면에서 저장 결과를 열어 주세요.');
     if (window.matchMedia('(max-width:820px)').matches && !controller.signal.aborted) {
       revealReport();
     }
@@ -879,7 +1015,9 @@ async function getJson(path) {
   return response.json();
 }
 async function initialize() {
-  renderEvaluation();
+  const principle = byId('savedCase').querySelector('details[data-file]');
+  byId('savedGuidance').replaceChildren(guidancePanel(byId('savedInput').textContent, '충돌',
+    [{file:principle.dataset.file,quote:principle.querySelector('q').textContent,date:'2026-02-28'}], 'personal_history'));
   route(false);
   if (location.protocol === 'file:') return;
   const version = editVersion;
@@ -892,7 +1030,12 @@ async function initialize() {
     apiSamples = samples.status === 'fulfilled' && Array.isArray(samples.value) ? samples.value : [];
     syncLabels();
     if (isDemo()) return;
-    cancel();
+    if (location.hash === '#b03' && !active && byId('statement').value === savedCancellation.input && folder === savedCancellation.folder && !editVersion) {
+      fillWorkspace(false);
+      return;
+    }
+    if (active) return;
+
     fillWorkspace(version === editVersion);
     if (!apiSamples.length) byId('notice').textContent = '샘플을 불러오지 못했습니다. 문장을 직접 입력해 주세요.';
   }

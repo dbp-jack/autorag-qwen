@@ -255,6 +255,12 @@ POST /api/check    ← { folder, text }
 - `mode`는 `live`(방금 실행) 또는 `cached`(저장된 실행 결과)다. `cached`면 화면에 표시한다.
 - 위 예시의 문장과 숫자는 형식을 보여주려고 쓴 것이다. 실제 실행 결과가 아니다.
 
+- 2026-12-10 추가 계약: `premises[].kind`는 첫 항목 `"stated"`, 입력에 명시된 추가 주장만 둘째 `"implied"`다.
+- `premises[].evidence[].relation`은 `"direct"`; 기존 근거 필드와 이름은 보존하며 직접 근거가 없으면 `기록 없음`이다.
+- `premises[].similar_experiences`는 기존 근거와 같은 객체 형식에 `relation: "similar"`을 가진 배열(항상 존재, 없으면 `[]`, 최대 2개); 두 근거 배열을 합쳐 전제당 최대 2개다.
+- 결과 최상위 `verdict`는 `"충돌" | "일치" | "기록 없음" | null`; 첫 `stated` 판정이 기준이며, 첫 판정이 기록 없음이고 `implied`가 직접 근거로 충돌할 때만 충돌로 올린다(`null`은 판정 실패).
+- `trace`의 `judge.verdictDowngrades`는 직접 근거 부족으로 내린 전제 수, 각 단계의 `failures: [{attempt, reason}]`는 재요청·최종 실패 사유, `premises.premiseFallback: true`는 추출 재시도 실패 후 원문 전제 사용이다. 반박은 120자·한 문장, 질문은 80자·한 개다.
+
 ## 8. 확인하지 못한 것
 
 - Qwen API의 주소, 모델명, 호출 한도. 키는 12:50 오프닝에서 배포된다.
