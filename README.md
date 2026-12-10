@@ -1,10 +1,12 @@
 # 갈피 · 과거 기록 대조 에이전트
 
+<img src="docs/pitch/visuals/galpi-brand.png" alt="갈피 로고" width="144">
+
 **계약서 없이 시작하려는 순간, 두 달째 못 받은 잔금 기록을 다시 읽으면 결정이 달라질까요?**
 
 갈피는 보내려는 말과 결정을 내가 남긴 회고·원칙, 고객과 합의한 명세·대화에 대조합니다. 어긋나는 조건이 있으면 원문을 보여주고, 착수 전에 확인할 질문을 건넵니다.
 
-[**공개 데모 열기**](https://galpi-autorag.vercel.app/) · [최종 시연 영상 · 2분 56초](https://galpi-autorag.vercel.app/galpi-demo.mp4) · [저장소 영상 파일](docs/pitch/galpi-demo-3min.mp4) · [로컬에서 실행](#로컬-준비)
+[**공개 데모 열기**](https://galpi-autorag.vercel.app/) · [**소개 영상 재생 · 3분 00초**](https://galpi-autorag.vercel.app/galpi-demo.mp4) · [저장소 영상 파일](docs/pitch/galpi-demo-3min.mp4) · [로컬에서 실행](#로컬-준비)
 
 [![갈피 로고와 개인 기록·프로젝트 합의 선택 화면](docs/pitch/captures/decision-onboarding.jpg)](https://galpi-autorag.vercel.app/)
 
@@ -12,7 +14,15 @@
 
 **공개 데모**에서는 폴더를 골라 내 문장을 입력하면 BM25 검색이 원문 후보를 최대 5개 보여줍니다. 공개 환경은 Qwen 설정 대기 중으로, 자유 입력 결과에서 검색 후보까지 확인할 수 있습니다. 아래 Qwen·AutoRAG 실행 흐름과 평가 수치는 로컬 앱 기준입니다.
 
+## 갈피로 결정을 대조하는 흐름
+
+![보내려는 말을 갈피에 입력하고 과거 기록을 대조해 착수 조건을 확인하는 흐름](docs/pitch/visuals/galpi-user-flow.png)
+
 ## Qwen과 AutoRAG를 어떻게 썼나요?
+
+![입력은 Qwen의 조건 추출과 AutoRAG의 원문 검색으로 나뉘고, 검색 결과는 Qwen 판정과 서버 원문 검증을 거친다](docs/pitch/visuals/galpi-system-flow.png)
+
+로컬 앱은 Qwen 조건 추출과 AutoRAG 원문 검색을 동시에 시작합니다. 원문 검색 후보를 먼저 보여주고, Qwen이 뽑은 검색어로 찾은 추가 후보를 합칩니다. 최종 판정 뒤에는 서버가 인용 문구를 실제 원문과 확인합니다.
 
 “친한 형 부탁이라 계약서 없이 일단 시작할게”라는 문장이 어떻게 대조되는지 보면 두 도구의 역할이 드러납니다.
 
