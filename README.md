@@ -6,11 +6,9 @@
 
 갈피는 보내려는 말과 결정을 내가 남긴 회고·원칙, 고객과 합의한 명세·대화에 대조합니다. 어긋나는 조건이 있으면 원문을 보여주고, 착수 전에 확인할 질문을 건넵니다.
 
-[**공개 데모 열기**](https://galpi-autorag.vercel.app/) · [**소개 영상 재생 · 3분 00초**](https://galpi-autorag.vercel.app/galpi-demo.mp4) · [저장소 영상 파일](docs/pitch/galpi-demo-3min.mp4) · [로컬에서 실행](#로컬-준비)
+## [▶ 갈피 소개 영상 재생 · 3분](https://galpi-autorag.vercel.app/galpi-demo.mp4)
 
-[![갈피 로고와 개인 기록·프로젝트 합의 선택 화면](docs/pitch/captures/decision-onboarding.jpg)](https://galpi-autorag.vercel.app/)
-
-*갈피 로컬 앱의 온보딩 화면. 화면 안 수치는 촬영 당시의 기록이며 최신 수치는 [로컬 평가](#데이터와-로컬-평가)에 있습니다.*
+[공개 데모 열기](https://galpi-autorag.vercel.app/) · [저장소 영상 파일](docs/pitch/galpi-demo-3min.mp4) · [로컬에서 실행](#로컬-준비)
 
 **공개 데모**에서는 폴더를 골라 내 문장을 입력하면 BM25 검색이 원문 후보를 최대 5개 보여줍니다. 공개 환경은 Qwen 설정 대기 중으로, 자유 입력 결과에서 검색 후보까지 확인할 수 있습니다. 아래 Qwen·AutoRAG 실행 흐름과 평가 수치는 로컬 앱 기준입니다.
 
